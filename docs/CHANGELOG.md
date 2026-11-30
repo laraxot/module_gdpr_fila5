@@ -1,5 +1,5 @@
 ---
-title: "CHANGELOG"
+title: "Changelog"
 type: note
 tags: [documentation]
 created: 2026-09-26

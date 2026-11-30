@@ -1,50 +1,39 @@
 ---
-title: "Architecture Decision Records"
+title: "ADR del modulo Gdpr"
 type: index
-tags: [adr, decisioni]
+tags: [adr, decisioni, gdpr]
 created: 2026-11-18
-updated: 2026-11-23
+updated: 2026-11-26
 ---
 
-# Architecture Decision Records
+# ADR del modulo Gdpr
 
-## Metodo Harness
+Il **perché** delle forme di codice del modulo Gdpr che un agente rischia di "semplificare": come si conserva la prova dei
+consensi (GDPR art. 7), cosa fa la cancellazione dell'account (art. 17) e dove si attacca il banner dei cookie.
 
-Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Un ADR deve rendere leggibili contesto, driver, alternative, decisione, conseguenze e una conferma ripetibile; non è un diario né una spiegazione retroattiva inventata.
-
-Le decisioni vanno verificate contro codice e test correnti. Una modifica sostanziale crea un nuovo ADR e collega il precedente come superseded/deprecated.
-
-Il **perche'** delle scelte di questo pacchetto: una decisione per file, con le alternative scartate.
-Il nome del file e' l'argomento, senza date ne' numeri (la data sta nella frontmatter).
-
-## Formato
-
-```markdown
----
-title: "ADR — <decisione in una riga>"
-type: decision
-status: accepted | superseded | deprecated
-created: AAAA-MM-GG
-updated: AAAA-MM-GG
-issues: []
----
-
-# ADR: <decisione>
-
-## Contesto
-Fatti e vincoli che hanno reso necessaria la scelta (misure, norme, policy, incidenti).
-
-## Decisione
-Cosa si fa, in concreto, e dove sta nel codice.
-
-## Alternative scartate
-Ogni alternativa seria, con il motivo per cui non e' stata scelta.
-
-## Conseguenze
-Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
-```
+Quando leggerli: prima di toccare `consents`/`treatments`, le Action di `app/Actions/Consent` e `app/Actions/Account`, oppure
+`GdprServiceProvider` e `InjectCookieBanner`. Formato e regole (sei sezioni in italiano: Contesto, Driver della decisione, Alternative scartate, Decisione, Conseguenze, Conferma;
+nomi senza date): `Modules/Xot/docs/rules/action-behavioral-contract.md` e `Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
 
 ## Decisioni
 
-- [Asset GDPR pubblicati nella document root](front-office-assets-publication.md)
+- [La prova del consenso è una riga per scelta, mai sovrascritta](0002-consent-proof-is-append-only.md) — solo INSERT alla registrazione, revoca con `revoked_at`, nessun DELETE.
+- [La cancellazione dell'account disattiva l'utente e conserva la prova](0001-account-deletion-deactivates-and-keeps-proof.md) — `deleted_at` + revoca consensi e token; anonimizzare è compito del progetto.
+- [Il banner cookie è cablato dal provider del modulo](0003-cookie-banner-wired-by-the-module.md) — traduzioni, vista e middleware sopra statikbe, flag del tenant valutato a ogni richiesta.
 
+## Stato di copertura (2026-11-26)
+
+- 3 decisioni, tutte `accepted`, con le sei sezioni e `decision-makers`.
+- Conferma: il banner cookie ha un test verde dedicato (`CookieConsentWiringTest`); la prova del consenso ha i group
+  `GDPR-SAVE-INV-1`…`5`; la cancellazione dell'account non ha nessun test nel modulo (la prova sta in User e Fixcity) e la revoca ha
+  un test rosso nell'ultimo esito noto. Dettaglio nel [README dei contratti](../contracts/README.md).
+- Nessun ADR superato e nessun file non-decisione in questa cartella.
+
+## Harness minimo: ownership, evidenza e recupero (2026-11-27)
+
+Questo indice appartiene a **module_gdpr_fila5**: ogni decisione su codice, dominio o tema va nell'ADR del package owner; il root registra soltanto i vincoli di composizione. Un ADR richiede una scelta reale con alternative e conseguenze, più una **Conferma** ripetibile (oppure la dichiarazione esplicita che manca). Non creare ADR fittizi per riempire un indice.
+
+- [Confine LaravelDay/harness Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/adr/0042-laravel-day-harness-adoption-boundary.md); [ownership root](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/adr/0001-harness-minimo-e-ownership.md).
+- **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
+- **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
+- **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).

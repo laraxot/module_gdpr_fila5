@@ -109,6 +109,9 @@ docs/screenshots/
 # da unione con laraxot/dev (pattern mancanti)
 tests/coverage-*.xml
 tests/graphify-out/
+docs/project/visual-comparison/
+docs/visual-comparison/
+ruvector.db
 # Indice vettoriale locale (non versionare)
 ruvector.db
 # Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)

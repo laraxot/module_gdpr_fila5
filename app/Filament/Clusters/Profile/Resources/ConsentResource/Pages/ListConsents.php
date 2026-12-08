@@ -4,25 +4,22 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Filament\Clusters\Profile\Resources\ConsentResource\Pages;
 
-use Filament\Tables\Columns\IconColumn;
-use Filament\Tables\Columns\TextColumn;
 use Modules\Gdpr\Filament\Clusters\Profile\Resources\ConsentResource;
-use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Pages\XotBaseListRecords;
 
 class ListConsents extends XotBaseListRecords
 {
     protected static string $resource = ConsentResource::class;
 
-    public function getTableColumns(): array
-    {
-        return [
-            'id' => IDColumn::make('id'),
-            'treatment_id' => TextColumn::make('treatment.name')->sortable(),
-            'subject_id' => TextColumn::make('subject.name')->sortable(),
-            'is_accepted' => IconColumn::make('is_accepted')->boolean(),
-            'data_creazione' => TextColumn::make('data_creazione')->dateTime()->sortable(),
-            'data_ultima_modifica' => TextColumn::make('data_ultima_modifica')->dateTime()->sortable(),
-        ];
-    }
+    /*
+     * Qui NON si dichiarano gli hook di tabella: i quattro di `XotBaseListRecords`
+     * (`getTableColumns`, `getTableActions`, `getTableFilters`, `getTableBulkActions`) sono
+     * `final` dal 2026-12-02 e restituiscono `[]`. La tabella la costruisce
+     * `XotBaseResource::table()` attraverso la classe `*Table` della Resource.
+     *
+     * Le colonne che stavano qui sono state portate in `Tables/ConsentsTable`, tradotte sui
+     * campi che il modello ha davvero: tre delle sei puntavano a `is_accepted`,
+     * `data_creazione` e `data_ultima_modifica`, che su `Consent` non esistono, e una a una
+     * relazione `subject` che non c'e' (#297).
+     */
 }

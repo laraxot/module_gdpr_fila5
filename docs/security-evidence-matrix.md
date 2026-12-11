@@ -27,7 +27,7 @@ di una voce assente.
 | Certificazioni hosting (ISO 27001, SOC 2…) | **da attestare** | Esistono come parole in documenti di roadmap: valgono solo le attestazioni del fornitore. |
 | Certificazioni nostre | **non dichiarabile** | Come sopra: finché non esistono, non si dichiarano. |
 | Password policy | **sì** | Policy attiva forte (min 8, maiuscole/minuscole/numeri/simboli, password non compromesse, scadenza 60 giorni provata per esecuzione in `PasswordExpiryFlowTest`). Dettaglio in #76. |
-| Throttle login/API | **sì** | Filament rateLimit su login/reset/registrazione; limiter API Quaeris per client OAuth (`ResolveRateLimitKeyAction`, #162). |
+| Throttle login/API | **sì** | Filament rateLimit su login/reset/registrazione; limiter API Quaeris per client OAuth (`GetRateLimitKeyAction`, #162). |
 
 ## Domanda GDPR aperta (un solo punto, #112 ultimo bullet)
 

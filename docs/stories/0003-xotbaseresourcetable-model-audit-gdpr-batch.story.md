@@ -203,5 +203,5 @@ Batch di audit meccanico trasversale a piu' moduli, assegnato direttamente (non 
 prodotto in `docs/planning-artifacts/epics.md`, che copre solo Epic 1-3 Quaeris). La story owner in
 `Modules/Xot` (vedi sopra) ha anch'essa `github_issue: null`/`github_discussion: null` — stessa
 motivazione, non duplicata qui. Coerente anche con le altre story narrative gia' presenti in questo
-modulo senza frontmatter/riferimenti GitHub (`gdpr-mixed-type-reduction.story.md`,
-`docs-index-audit.story.md`).
+modulo senza frontmatter/riferimenti GitHub (`0007-gdpr-mixed-type-reduction.story.md`,
+`0006-docs-index-audit.story.md`).

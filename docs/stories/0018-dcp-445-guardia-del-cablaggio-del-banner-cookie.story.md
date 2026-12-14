@@ -9,11 +9,11 @@ updated: 2026-11-12
 tags: [bmad, story, gdpr, cookie, banner, provider, mirror, guardia]
 qmd: "cookie banner GdprServiceProvider mirror 78c4ef9 prependNamespace InjectCookieBanner CookieConsentWiringTest chiavi grezze cookie-policy"
 related:
-  - ./dcp-136a-cookie-banner-stato-reale-audit-visivo.story.md
-  - ./dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
+  - ./0015-dcp-136a-cookie-banner-stato-reale-audit-visivo.story.md
+  - ./0011-dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
   - ./cookiebar-bootstrap-italia-integration.story.md
   - ../cookie-banner.md
-  - ../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md
+  - ../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md
 issues: []
 discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/94"]
 ---

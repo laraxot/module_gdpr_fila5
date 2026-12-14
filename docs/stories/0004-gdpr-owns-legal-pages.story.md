@@ -35,7 +35,7 @@ related:
 | [#42](https://github.com/laraxot/module_gdpr_fila5/discussions/42) | discussion |
 
 ```bash
-gh -R laraxot/module_gdpr_fila5 issue create --title "12.1 Gdpr possiede Privacy/Terms (no widget KPI)" --body "Canon: laravel/Modules/Gdpr/docs/stories/12.1.gdpr-owns-legal-pages.story.md"
+gh -R laraxot/module_gdpr_fila5 issue create --title "12.1 Gdpr possiede Privacy/Terms (no widget KPI)" --body "Canon: laravel/Modules/Gdpr/docs/stories/0004-gdpr-owns-legal-pages.story.md"
 ```
 
 ## Acceptance Criteria

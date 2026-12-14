@@ -7,7 +7,7 @@ created: 2026-11-19
 updated: 2026-11-19
 related:
   - "../register-widget-copy-ownership.md"
-  - "placeholder-translations-cleanup.story.md"
+  - "0017-placeholder-translations-cleanup.story.md"
 ---
 
 # Registrazione: testi neutri e test su cio' che il modulo possiede

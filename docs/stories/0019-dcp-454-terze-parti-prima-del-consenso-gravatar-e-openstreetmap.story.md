@@ -9,11 +9,11 @@ updated: 2026-11-17
 tags: [bmad, story, gdpr, cookie, consenso, gravatar, openstreetmap, terze-parti, csp, decisione]
 qmd: "terze parti prima del consenso gravatar avatar md5 email tile openstreetmap cookie banner solo tecnici csp informativa UX-04 UX-09 DEC-69 CMT-022"
 related:
-  - ./dcp-445-guardia-del-cablaggio-del-banner-cookie.story.md
-  - ./dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
-  - ./dcp-136a-cookie-banner-stato-reale-audit-visivo.story.md
+  - ./0018-dcp-445-guardia-del-cablaggio-del-banner-cookie.story.md
+  - ./0011-dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
+  - ./0015-dcp-136a-cookie-banner-stato-reale-audit-visivo.story.md
   - ../../../Fixcity/docs/stories/dcp-200-registro-unico-delle-decisioni-aperte.story.md
-  - ../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md
+  - ../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md
 issues: ["https://github.com/laraxot/theme_sixteen_fila5/issues/106"]
 discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/94", "https://github.com/laraxot/theme_sixteen_fila5/discussions/107"]
 ---

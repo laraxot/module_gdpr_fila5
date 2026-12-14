@@ -16,7 +16,7 @@ qmd: "cookie banner stato reale middleware CookieConsentMiddleware cookie_banner
 issues: []
 discussions: []
 related:
-  - ./dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
+  - ./0011-dcp-136-cookie-inventario-informazione-e-guardia-sui-cookie-impostati.story.md
 date_originale_nome_file: 2026-10-14
 ---
 

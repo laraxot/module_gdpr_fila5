@@ -12,7 +12,7 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 test('ValidateUserDataAction returns valid user data', function () {
-    $action = new ValidateUserDataAction();
+    $action = new ValidateUserDataAction;
     $uniqueEmail = 'test'.uniqid().'@example.com';
 
     $formData = [
@@ -24,11 +24,7 @@ test('ValidateUserDataAction returns valid user data', function () {
 
     $result = $action->execute($formData);
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('first_name', $result);
-=======
     Assert::assertArrayHasKey('first_name', $result);
->>>>>>> laraxot/dev
     Assert::assertArrayHasKey('last_name', $result);
     Assert::assertArrayHasKey('email', $result);
     Assert::assertArrayHasKey('password', $result);
@@ -39,11 +35,11 @@ test('ValidateUserDataAction returns valid user data', function () {
     Assert::assertSame('Doe', $result['last_name']);
     Assert::assertSame($uniqueEmail, $result['email']);
     Assert::assertSame('customer_user', $result['type']);
-    Assert::assertNotNull($result['email_verified_at']);
+    Assert::assertNull($result['email_verified_at']);
 });
 
 test('ValidateUserDataAction hashes password', function () {
-    $action = new ValidateUserDataAction();
+    $action = new ValidateUserDataAction;
     $uniqueEmail = 'test'.uniqid().'@example.com';
 
     $formData = [
@@ -55,10 +51,6 @@ test('ValidateUserDataAction hashes password', function () {
 
     $result = $action->execute($formData);
 
-<<<<<<< HEAD
-   Assert::assertIsString($result['password']);
-=======
     Assert::assertIsString($result['password']);
->>>>>>> laraxot/dev
     Assert::assertTrue(Hash::check('plainpassword', $result['password']));
 });

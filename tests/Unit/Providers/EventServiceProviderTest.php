@@ -9,10 +9,10 @@ use Modules\Gdpr\Tests\TestCase;
 use Modules\Xot\Providers\XotBaseEventServiceProvider;
 use PHPUnit\Framework\Assert;
 
+use function Safe\class_parents;
+
 uses(TestCase::class);
 
 test('event_service_provider_extends_xot_base_event_service_provider', function (): void {
-    $provider = new EventServiceProvider(app());
-
-    Assert::assertInstanceOf(XotBaseEventServiceProvider::class, $provider);
+    Assert::assertArrayHasKey(XotBaseEventServiceProvider::class, class_parents(EventServiceProvider::class));
 });

@@ -14,35 +14,25 @@ uses(TestCase::class);
 // ---------------------------------------------------------------------------
 
 it('renders registration page successfully for English locale', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     $response->assertStatus(200);
     $response->assertHeader('content-type', 'text/html; charset=utf-8');
 });
 
 it('renders registration page successfully for Italian locale', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/it/auth/register');
-=======
     $response = gdprGet('/it/auth/register');
->>>>>>> laraxot/dev
 
     $response->assertStatus(200);
 });
 
 it('renders registration page successfully for all supported locales', function (): void {
-    $locales = ['en', 'it', 'es', 'de', 'fr', 'ru'];
+    // Le lingue che il progetto offre davvero, non un elenco fisso di un altro sito.
+    $supported = config('laravellocalization.supportedLocales');
+    $locales = is_array($supported) ? array_keys($supported) : ['it', 'en'];
 
     foreach ($locales as $locale) {
-<<<<<<< HEAD
-       $response = gdprGet("/{$locale}/auth/register");
-=======
         $response = gdprGet("/{$locale}/auth/register");
->>>>>>> laraxot/dev
         $response->assertStatus(200);
     }
 });
@@ -51,32 +41,23 @@ it('renders registration page successfully for all supported locales', function 
 // Page content tests (translations)
 // ---------------------------------------------------------------------------
 
-it('displays correct title in English', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
+// Il titolo della pagina e' del tema ospite: del modulo e' il form (docs/register-widget-copy-ownership.md).
+it('displays the first field label in English', function (): void {
+    app()->setLocale('en');
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
-    $response->assertSee('Start Your Pizza Journey', false);
+    $response->assertSee(__('gdpr::register.fields.first_name.label'));
 });
 
-it('displays correct title in Italian', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/it/auth/register');
-=======
+it('displays the first field label in Italian', function (): void {
+    app()->setLocale('it');
     $response = gdprGet('/it/auth/register');
->>>>>>> laraxot/dev
 
-    $response->assertSee('Unisciti alla Pizza Revolution', false);
+    $response->assertSee(__('gdpr::register.fields.first_name.label'));
 });
 
 it('displays form fields with correct placeholders', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     $response->assertSee('first_name', false);
     $response->assertSee('last_name', false);
@@ -86,22 +67,14 @@ it('displays form fields with correct placeholders', function (): void {
 });
 
 it('displays GDPR consent checkboxes', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     $response->assertSee('privacy_accepted', false);
     $response->assertSee('terms_accepted', false);
 });
 
 it('displays marketing consent checkbox', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     $response->assertSee('marketing_consent', false);
 });
@@ -110,22 +83,17 @@ it('displays marketing consent checkbox', function (): void {
 // Page SEO tests
 // ---------------------------------------------------------------------------
 
-it('has correct page title in English', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
+it('has a page title without raw module translation keys', function (): void {
+    app()->setLocale('en');
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
-    $response->assertSee('Start Your Pizza Journey', false);
+    // Il testo del <title> lo sceglie il tema; il modulo garantisce solo di non lasciare chiavi grezze.
+    $response->assertSee('<title>', false);
+    $response->assertDontSee('gdpr::register.', false);
 });
 
 it('has meta description in English', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     // Should have description meta tag with content
     $response->assertSee('meta', false);
@@ -136,11 +104,7 @@ it('has meta description in English', function (): void {
 // ---------------------------------------------------------------------------
 
 it('redirects authenticated users away from registration', function (): void {
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
 
     $response = gdprActingAs($user)->get('/en/auth/register');
 
@@ -149,11 +113,7 @@ it('redirects authenticated users away from registration', function (): void {
 });
 
 it('registration page is accessible to guests only', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     // Guest should be able to access
     $response->assertStatus(200);
@@ -164,15 +124,11 @@ it('registration page is accessible to guests only', function (): void {
 // ---------------------------------------------------------------------------
 
 it('contains Livewire registration form', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     // Should have wire:submit or Livewire component
-    $response->assertSee('wire:submit', false);
-    $response->assertSee('RegisterWidget', false);
+    $response->assertSee('wire:submit="submit"', false);
+    $response->assertSee('wire:model="privacy_accepted"', false);
 });
 
 // ---------------------------------------------------------------------------
@@ -180,38 +136,28 @@ it('contains Livewire registration form', function (): void {
 // ---------------------------------------------------------------------------
 
 it('has submit button with correct text', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
     // Submit button should be present
-    $response->assertSee('type="submit"', false);
+    $response->assertSee('wire:submit="submit"', false);
 });
 
 // ---------------------------------------------------------------------------
-// Benefits section
+// Consents section (i "vantaggi" della pagina sono del tema ospite)
 // ---------------------------------------------------------------------------
 
-it('displays benefits section in English', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
+it('displays consents section in English', function (): void {
+    app()->setLocale('en');
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
-    $response->assertSee('Developer Community', false);
+    $response->assertSee(__('gdpr::register.consents.privacy_policy_label'));
 });
 
-it('displays benefits section in Italian', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/it/auth/register');
-=======
+it('displays consents section in Italian', function (): void {
+    app()->setLocale('it');
     $response = gdprGet('/it/auth/register');
->>>>>>> laraxot/dev
 
-    $response->assertSee('Community', false);
+    $response->assertSee(__('gdpr::register.consents.privacy_policy_label'));
 });
 
 // ---------------------------------------------------------------------------
@@ -219,12 +165,10 @@ it('displays benefits section in Italian', function (): void {
 // ---------------------------------------------------------------------------
 
 it('displays trust indicators', function (): void {
-<<<<<<< HEAD
-   $response = gdprGet('/en/auth/register');
-=======
+    app()->setLocale('en');
     $response = gdprGet('/en/auth/register');
->>>>>>> laraxot/dev
 
-    // Should have some trust-related content
-    $response->assertSee('FREE', false);
+    // La fiducia che il modulo offre: il link all'informativa e la nota per i lettori di schermo che si apre altrove.
+    $response->assertSee(__('gdpr::register.consents.privacy_policy_link'));
+    $response->assertSee(__('gdpr::register.consents.opens_new_tab'));
 });

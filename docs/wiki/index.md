@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 ---
 title: "Gdpr Module Wiki Index"
 type: index
@@ -69,7 +67,7 @@ Gestione conformità GDPR, privacy policy, consensi utente e cookie.
 
 - NON creare Service classes - usare Actions (vedi [actions-over-services-governance](../../../../docs/wiki/concepts/actions-over-services-governance.md))
 - NON usare `dehydrated(false)` nei trait - blocca salvataggio (vedi Geo CoordinatePicker fix)
-- NON hardcodare privacy text - usare translation files (vedi [laravel-localization](../../../../docs/wiki/concepts/laravel-localization.md))
+- NON hardcodare privacy text - usare translation files (vedi [laravel-localization](../../../Lang/docs/laravel-localization-2.md))
 
 ## False Friends
 
@@ -83,4 +81,3 @@ Gestione conformità GDPR, privacy policy, consensi utente e cookie.
 | [.gitkeep](./concepts/.gitkeep) | Concept | Template iniziale |
 
 Aggiornato: 2026-04-28
->>>>>>> laraxot/dev

@@ -15,15 +15,8 @@ class ValidateUserDataAction
     use QueueableAction;
 
     /**
-     * @param array<string, mixed> $formData
-<<<<<<< HEAD
-    * @param array<string, mixed> $formData
-=======
-     * @param array<string, mixed> $formData
->>>>>>> laraxot/dev
-     * @param array<string, mixed> $formData
-     *
-     * @return array<string, mixed>
+     * @param  array<string, mixed>  $formData
+     * @return array{first_name: string, last_name: string, email: string, password: string, type: string, lang: string, email_verified_at: null}
      */
     public function execute(array $formData): array
     {
@@ -31,7 +24,7 @@ class ValidateUserDataAction
 
         // Prevent duplicate email before hitting DB unique constraint.
         // User model already uses 'user' connection via $connection property
-        if (User::where('email', $email)->exists()) {
+        if (User::query()->where('email', $email)->exists()) {
             throw ValidationException::withMessages(['email' => [__('validation.unique', ['attribute' => 'email'])]]);
         }
 
@@ -44,7 +37,8 @@ class ValidateUserDataAction
             ),
             'type' => 'customer_user',
             'lang' => app()->getLocale(),
-            'email_verified_at' => now(),
+            // Mai verificata alla registrazione (PRD-02, SEC-14): la verifica arriva solo dal link firmato nella mail.
+            'email_verified_at' => null,
         ];
     }
 }

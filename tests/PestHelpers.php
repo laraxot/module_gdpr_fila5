@@ -10,7 +10,6 @@ use Illuminate\Testing\TestResponse;
 use Modules\Gdpr\Database\Factories\ConsentFactory;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Tests\TestCase;
-use Pest\Support\HigherOrderTapProxy;
 use PHPUnit\Framework\Assert;
 
 /**
@@ -20,24 +19,11 @@ use PHPUnit\Framework\Assert;
  */
 function gdprTest(): TestCase
 {
-    $test = test();
-    // @phpstan-ignore-next-line HigherOrderTapProxy is a Pest internal class
-    if ($test instanceof HigherOrderTapProxy) {
-        $test = $test->target;
-    }
-
-    Assert::assertInstanceOf(TestCase::class, $test);
-
-    return $test;
+    return TestCase::$currentTest ?? throw new LogicException('gdprTest() va chiamato durante un test che estende Modules\Gdpr\Tests\TestCase.');
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, string>  $headers
-=======
- * @param array<string, string> $headers
- *
->>>>>>> laraxot/dev
  * @return TestResponse<Response>
  */
 function gdprGet(string $uri, array $headers = []): TestResponse
@@ -46,14 +32,8 @@ function gdprGet(string $uri, array $headers = []): TestResponse
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $data
  * @param  array<string, string>  $headers
-=======
- * @param array<string, mixed>  $data
- * @param array<string, string> $headers
- *
->>>>>>> laraxot/dev
  * @return TestResponse<Response>
  */
 function gdprPost(string $uri, array $data = [], array $headers = []): TestResponse
@@ -67,11 +47,7 @@ function gdprActingAs(Authenticatable $user, ?string $driver = null): TestCase
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $parameters
-=======
- * @param array<string, mixed> $parameters
->>>>>>> laraxot/dev
  */
 function gdprArtisan(string $command, array $parameters = []): int
 {
@@ -84,11 +60,19 @@ function gdprSkipTest(string $message = ''): void
 }
 
 /**
-<<<<<<< HEAD
+ * Salta il test se il progetto non offre questa lingua (laravellocalization.supportedLocales): il modulo Gdpr
+ * e' condiviso e non ogni sito ha de/fr/ru.
+ */
+function gdprSkipUnlessLocaleSupported(string $locale): void
+{
+    $supported = config('laravellocalization.supportedLocales');
+    if (! is_array($supported) || ! array_key_exists($locale, $supported)) {
+        gdprSkipTest('Lingua '.$locale.' non offerta da questo progetto');
+    }
+}
+
+/**
  * @param  array<string, mixed>  $where
-=======
- * @param array<string, mixed> $where
->>>>>>> laraxot/dev
  */
 function assertGdprTableHas(string $table, array $where, ?string $connection = 'gdpr'): void
 {
@@ -102,11 +86,7 @@ function assertGdprTableHas(string $table, array $where, ?string $connection = '
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $where
-=======
- * @param array<string, mixed> $where
->>>>>>> laraxot/dev
  */
 function assertGdprTableMissing(string $table, array $where, ?string $connection = 'gdpr'): void
 {
@@ -120,11 +100,7 @@ function assertGdprTableMissing(string $table, array $where, ?string $connection
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $attributes
-=======
- * @param array<string, mixed> $attributes
->>>>>>> laraxot/dev
  */
 function createGdprConsent(array $attributes = []): Consent
 {
@@ -141,11 +117,7 @@ function gdprAssertDatabaseAvailable(): void
 }
 
 /**
-<<<<<<< HEAD
  * @param  class-string<Throwable>  $exceptionClass
-=======
- * @param class-string<Throwable> $exceptionClass
->>>>>>> laraxot/dev
  */
 function gdprAssertThrows(string $exceptionClass, callable $callback): void
 {
@@ -158,11 +130,7 @@ function gdprAssertThrows(string $exceptionClass, callable $callback): void
 }
 
 /**
-<<<<<<< HEAD
  * @param  class-string<Throwable>  $exceptionClass
-=======
- * @param class-string<Throwable> $exceptionClass
->>>>>>> laraxot/dev
  */
 function gdprAssertDoesNotThrow(string $exceptionClass, callable $callback): void
 {
@@ -178,13 +146,8 @@ function gdprAssertDoesNotThrow(string $exceptionClass, callable $callback): voi
 }
 
 /**
-<<<<<<< HEAD
  * @param  list<string>  $fields
  * @param  array<string>  $fillable
-=======
- * @param list<string>  $fields
- * @param array<string> $fillable
->>>>>>> laraxot/dev
  */
 function assertFillableContains(array $fields, array $fillable): void
 {

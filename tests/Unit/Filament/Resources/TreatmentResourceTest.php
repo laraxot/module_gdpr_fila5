@@ -10,14 +10,16 @@ use Modules\Gdpr\Tests\TestCase;
 use Modules\Xot\Filament\Resources\XotBaseResource;
 use PHPUnit\Framework\Assert;
 
+use function Safe\class_parents;
+
 uses(TestCase::class);
 
 test('treatment_resource_extends_xot_base_resource', function (): void {
-    Assert::assertInstanceOf(XotBaseResource::class, new TreatmentResource());
+    Assert::assertArrayHasKey(XotBaseResource::class, class_parents(TreatmentResource::class));
 });
 
 test('treatment_resource_model_is_treatment', function (): void {
-    $resource = new TreatmentResource();
+    $resource = new TreatmentResource;
 
     Assert::assertSame(Treatment::class, $resource->getModel());
 });

@@ -32,20 +32,12 @@ it('can create and manage gdpr consents', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('consents', [
-=======
     assertGdprTableHas('consents', [
->>>>>>> laraxot/dev
         'id' => $consent->id,
         'subject_id' => $user->id,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertSame($user->id, $consent->subject_id);
-=======
     Assert::assertSame($user->id, $consent->subject_id);
->>>>>>> laraxot/dev
 });
 
 it('can work with gdpr treatments', function (): void {
@@ -59,32 +51,20 @@ it('can work with gdpr treatments', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('treatments', [
-=======
     assertGdprTableHas('treatments', [
->>>>>>> laraxot/dev
         'id' => $treatment->id,
         'name' => 'Email Marketing',
         'active' => true,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertSame('Email Marketing', $treatment->name);
-=======
     Assert::assertSame('Email Marketing', $treatment->name);
->>>>>>> laraxot/dev
     Assert::assertTrue($treatment->active);
     Assert::assertFalse($treatment->required);
 });
 
 it('can link consents to treatments', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
     $treatment = Treatment::create([
         'name' => 'Data Analytics',
         'description' => 'Processing data for analytics',
@@ -100,31 +80,19 @@ it('can link consents to treatments', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('consents', [
-=======
     assertGdprTableHas('consents', [
->>>>>>> laraxot/dev
         'id' => $consent->id,
         'treatment_id' => $treatment->id,
         'subject_id' => $user->id,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertSame($treatment->id, $consent->treatment_id);
-=======
     Assert::assertSame($treatment->id, $consent->treatment_id);
->>>>>>> laraxot/dev
     Assert::assertSame($user->id, $consent->subject_id);
 });
 
 it('can manage gdpr events', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
 
     // Act
     $event = Event::create([
@@ -138,41 +106,30 @@ it('can manage gdpr events', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('gdpr_events', [
-=======
     assertGdprTableHas('gdpr_events', [
->>>>>>> laraxot/dev
         'id' => $event->id,
         'subject_id' => $user->id,
         'action' => 'consent_given',
-        'ip' => '192.168.1.1',
     ]);
+    // Nel database l'indirizzo e' cifrato; il modello lo restituisce in chiaro.
+    Assert::assertNotSame('192.168.1.1', $event->getRawOriginal('ip') ?? $event->getAttributes()['ip']);
 
-<<<<<<< HEAD
-   Assert::assertSame($user->id, $event->subject_id);
-=======
     Assert::assertSame($user->id, $event->subject_id);
->>>>>>> laraxot/dev
     Assert::assertSame('consent_given', $event->action);
     Assert::assertSame('192.168.1.1', $event->ip);
 });
 
 it('can track gdpr audit trail', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
 
     // Act - Create multiple consents
-    $consent1 = Consent::create([
+    Consent::create([
         'subject_id' => $user->id,
         'treatment_id' => null,
     ]);
 
-    $consent2 = Consent::create([
+    Consent::create([
         'subject_id' => $user->id,
         'treatment_id' => null,
     ]);
@@ -196,11 +153,7 @@ it('can track gdpr audit trail', function (): void {
     $userConsents = Consent::where('subject_id', $user->id)->get();
     $userEvents = Event::where('subject_id', $user->id)->get();
 
-<<<<<<< HEAD
-   Assert::assertCount(2, $userConsents);
-=======
     Assert::assertCount(2, $userConsents);
->>>>>>> laraxot/dev
     Assert::assertCount(2, $userEvents);
 });
 
@@ -231,11 +184,7 @@ it('can handle different treatment types', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   Assert::assertSame('Marketing Communications', $treatment1->name);
-=======
     Assert::assertSame('Marketing Communications', $treatment1->name);
->>>>>>> laraxot/dev
     Assert::assertFalse($treatment1->required);
     Assert::assertSame('Service Delivery', $treatment2->name);
     Assert::assertTrue($treatment2->required);
@@ -262,14 +211,11 @@ it('can manage treatment weights', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   Assert::assertSame(1, $treatmentLow->weight);
-=======
     Assert::assertSame(1, $treatmentLow->weight);
->>>>>>> laraxot/dev
     Assert::assertSame(100, $treatmentHigh->weight);
     // Check ordering by weight
-    $treatments = Treatment::orderBy('weight', 'asc')->get();
+    // Solo i due trattamenti creati qui: il database puo' contenere quelli di sistema (privacy_policy, ...).
+    $treatments = Treatment::query()->whereKey([$treatmentLow->getKey(), $treatmentHigh->getKey()])->orderBy('weight', 'asc')->get();
     $first = $treatments->first();
     $last = $treatments->last();
     Assert::assertNotNull($first);
@@ -280,11 +226,7 @@ it('can manage treatment weights', function (): void {
 
 it('can manage consent with treatment relationships', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
     $treatment = Treatment::create([
         'name' => 'Email Consent',
         'description' => 'Consent for email communications',
@@ -300,31 +242,19 @@ it('can manage consent with treatment relationships', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('consents', [
-=======
     assertGdprTableHas('consents', [
->>>>>>> laraxot/dev
         'id' => $consent->id,
         'subject_id' => $user->id,
         'treatment_id' => $treatment->id,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertSame($user->id, $consent->subject_id);
-=======
     Assert::assertSame($user->id, $consent->subject_id);
->>>>>>> laraxot/dev
     Assert::assertSame($treatment->id, $consent->treatment_id);
 });
 
 it('can manage multiple consents per subject', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
     $treatment1 = Treatment::create([
         'name' => 'Treatment 1',
         'description' => 'First treatment',
@@ -342,24 +272,18 @@ it('can manage multiple consents per subject', function (): void {
     ]);
 
     // Act
-    $consents = [
-        Consent::create([
-            'subject_id' => $user->id,
-            'treatment_id' => $treatment1->id,
-        ]),
-        Consent::create([
-            'subject_id' => $user->id,
-            'treatment_id' => $treatment2->id,
-        ]),
-    ];
+    Consent::create([
+        'subject_id' => $user->id,
+        'treatment_id' => $treatment1->id,
+    ]);
+    Consent::create([
+        'subject_id' => $user->id,
+        'treatment_id' => $treatment2->id,
+    ]);
 
     // Assert
     $userConsents = Consent::where('subject_id', $user->id)->get();
-<<<<<<< HEAD
-   Assert::assertCount(2, $userConsents);
-=======
     Assert::assertCount(2, $userConsents);
->>>>>>> laraxot/dev
     $consentTreatmentIds = $userConsents->pluck('treatment_id')->all();
     Assert::assertContains($treatment1->id, $consentTreatmentIds);
     Assert::assertContains($treatment2->id, $consentTreatmentIds);
@@ -367,11 +291,7 @@ it('can manage multiple consents per subject', function (): void {
 
 it('can create events with detailed payloads', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
 
     // Act
     $event = Event::create([
@@ -388,22 +308,14 @@ it('can create events with detailed payloads', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   assertGdprTableHas('gdpr_events', [
-=======
     assertGdprTableHas('gdpr_events', [
->>>>>>> laraxot/dev
         'id' => $event->id,
         'subject_id' => $user->id,
         'action' => 'data_access_request',
-        'ip' => '203.0.113.1',
     ]);
+    Assert::assertSame('203.0.113.1', $event->ip);
 
-<<<<<<< HEAD
-   $payload = json_decode((string) $event->payload, true);
-=======
     $payload = json_decode((string) $event->payload, true);
->>>>>>> laraxot/dev
     Assert::assertIsArray($payload);
     Assert::assertSame('access', $payload['request_type']);
     $categories = $payload['data_categories'];
@@ -434,11 +346,7 @@ it('can handle treatment document references', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   Assert::assertSame('2.1', $treatmentWithDoc->documentVersion);
-=======
     Assert::assertSame('2.1', $treatmentWithDoc->documentVersion);
->>>>>>> laraxot/dev
     Assert::assertSame('/docs/privacy-policy-v2.1.pdf', $treatmentWithDoc->documentUrl);
     Assert::assertNull($treatmentWithoutDoc->documentVersion);
     Assert::assertNull($treatmentWithoutDoc->documentUrl);
@@ -463,11 +371,7 @@ it('can manage treatment active status', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   Assert::assertTrue($activeTreatment->active);
-=======
     Assert::assertTrue($activeTreatment->active);
->>>>>>> laraxot/dev
     Assert::assertFalse($inactiveTreatment->active);
     $activeTreatments = Treatment::where('active', true)->get();
     Assert::assertTrue($activeTreatments->contains('id', $activeTreatment->id));
@@ -476,11 +380,7 @@ it('can manage treatment active status', function (): void {
 
 it('can manage consent timestamps', function (): void {
     // Arrange
-<<<<<<< HEAD
-   $user = UserFactory::new()->createOne();
-=======
     $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
 
     // Act
     $consent = Consent::create([
@@ -489,13 +389,8 @@ it('can manage consent timestamps', function (): void {
     ]);
 
     // Assert
-<<<<<<< HEAD
-   Assert::assertNotNull($consent->created_at);
-=======
     Assert::assertNotNull($consent->created_at);
->>>>>>> laraxot/dev
     Assert::assertNotNull($consent->updated_at);
     // Created and updated should be close to now
-    $now = now();
-    Assert::assertTrue($consent->created_at->between($now->subMinute(), $now->addMinute()));
+    Assert::assertTrue($consent->created_at->between(now()->subMinute(), now()->addMinute()));
 });

@@ -12,108 +12,104 @@ use Modules\Xot\Contracts\ProfileContract;
 /**
  * Modules\Gdpr\Models\Treatment.
  *
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
-<<<<<<< HEAD
-* @property string               $id
-=======
- * @property string               $id
->>>>>>> laraxot/dev
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
- * @property string               $id
- * @property int                  $active
- * @property int                  $required
- * @property string               $name
- * @property string               $description
- * @property string|null          $documentVersion
- * @property string|null          $documentUrl
- * @property int                  $weight
- * @property Carbon|null          $created_at
- * @property Carbon|null          $updated_at
- * @property string|null          $updated_by
- * @property string|null          $created_by
- * @property Carbon|null          $deleted_at
- * @property string|null          $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
+ * @property string $id
+ * @property int $active
+ * @property int $required
+ * @property string $name
+ * @property string $description
+ * @property string|null $documentVersion
+ * @property string|null $documentUrl
+ * @property int $weight
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
  * @property ProfileContract|null $creator
  * @property ProfileContract|null $updater
  *
@@ -145,47 +141,8 @@ class Treatment extends BaseModel
 {
     use HasUuids;
 
-<<<<<<< HEAD
-   public $incrementing = false;
-
-    protected static function booted(): void
-    {
-        if (! app()->environment('testing')) {
-            return;
-        }
-
-        static::creating(function (Treatment $treatment): void {
-            $name = $treatment->name;
-            if (! is_string($name) || '' === $name) {
-                return;
-            }
-
-            if (static::query()->where('name', $name)->exists()) {
-                $treatment->name = $name.'-'.uniqid('', true);
-            }
-        });
-    }
-=======
+    // protected $table = 'treatment';
     public $incrementing = false;
->>>>>>> laraxot/dev
-
-    protected static function booted(): void
-    {
-        if (! app()->environment('testing')) {
-            return;
-        }
-
-        static::creating(function (Treatment $treatment): void {
-            $name = $treatment->name;
-            if (! is_string($name) || '' === $name) {
-                return;
-            }
-
-            if (static::query()->where('name', $name)->exists()) {
-                $treatment->name = $name.'-'.uniqid('', true);
-            }
-        });
-    }
 
     protected $fillable = [
         'id',

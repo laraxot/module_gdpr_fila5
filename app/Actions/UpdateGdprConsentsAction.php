@@ -12,18 +12,18 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Delegates to SaveGdprConsentsAction — adds a new Consent record for each
  * preference so the audit trail is preserved.
+ *
+ * @see docs/contracts/update-gdpr-consents-action.md
+ *
+ * @contract docs/contracts/update-gdpr-consents-action.md
  */
 class UpdateGdprConsentsAction
 {
     use QueueableAction;
 
     /**
-     * @param array<string, bool> $consents
-<<<<<<< HEAD
-    * @param array<string, bool> $consents
-=======
-     * @param array<string, bool> $consents
->>>>>>> laraxot/dev
+     * @param  array<string, bool>  $consents
+     * @param  array<string, bool>  $consents
      */
     public function execute(User $user, array $consents, ?string $ipAddress = null, ?string $userAgent = null): void
     {

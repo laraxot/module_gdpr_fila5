@@ -5,6 +5,7 @@ declare(strict_types=1);
 return [
     'name' => 'Gdpr',
     'description' => 'Modulo per il Gdpr',
+    // 'icon' => 'heroicon-o-clock',
     'icon' => 'gdpr-icon',
     'navigation' => [
         'enabled' => true,
@@ -18,11 +19,7 @@ return [
      * | Configurazioni base per la gestione della privacy e protezione dati
      * |
      */
-<<<<<<< HEAD
-   'enabled' => true,
-=======
     'enabled' => true,
->>>>>>> laraxot/dev
     /*
      * |--------------------------------------------------------------------------
      * | Cookie Policy
@@ -32,28 +29,11 @@ return [
      * |
      */
     'cookie' => [
-<<<<<<< HEAD
-       'consent_lifetime' => 365, // giorni
-=======
-        'consent_lifetime' => 365, // giorni
->>>>>>> laraxot/dev
-        'categories' => [
-            'necessary' => [
-                'name' => 'Necessari',
-                'description' => 'Cookie tecnici essenziali per il funzionamento del sito',
-                'required' => true,
-            ],
-            'analytics' => [
-                'name' => 'Analitici',
-                'description' => 'Cookie per analisi statistiche anonime',
-                'required' => false,
-            ],
-            'marketing' => [
-                'name' => 'Marketing',
-                'description' => 'Cookie per marketing e profilazione',
-                'required' => false,
-            ],
-        ],
+        // `consent_lifetime` (giorni di validita' della scelta) e `policy_path` (pagina della cookie policy) non sono piu' qui:
+        // hanno un'unica definizione in GdprConfigData e si modificano dalla SettingPage del modulo.
+        // Cookie NON tecnici (analitici, marketing) impostati da un modulo: [name, category (analytics|marketing), purpose, duration]
+        // purpose e duration sono chiavi di traduzione o testi. Vuoto = solo cookie tecnici: il banner informa e non chiede consenso.
+        'extra' => [],
     ],
     /*
      * |--------------------------------------------------------------------------
@@ -244,11 +224,7 @@ return [
      * |
      */
     'dpo' => [
-<<<<<<< HEAD
-       'name' => '',
-=======
         'name' => '',
->>>>>>> laraxot/dev
         'email' => '',
         'phone' => '',
     ],

@@ -2,7 +2,7 @@
 title: "Issue #112 — Evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
 status: "external-blocked"
-date: 2026-12-11
+date: 2026-12-16
 ---
 
 # Story — Evidenze di sicurezza: tabella dichiarabile/non dichiarabile (REQ-33)
@@ -51,3 +51,20 @@ domande al fornitore: #105; dipendenze #76 (header), #79/#74 (hosting).
   alla matrice e aggiornare lo stato REQ-33 in `docs/contracts/002-matrice-requisiti-gara.md`.
 - Completamento quando: risposte del fornitore archiviate, tabella allineata alle
   dichiarazioni effettive in offerta, verifica browser CSP/HSTS chiusa con #76.
+
+## Rimisura 2026-12-16 (swarm, worktree isolato)
+
+- Cifratura applicativa riverificata con grep su tutti i moduli: ancora due punti
+  (`Gdpr/Event.php:178,207`, `User/SsoProvider.php:189`), nessun cast `encrypted:*`.
+- `composer audit --locked` eseguito sul lock di `dev`: **58 avvisi su 16 pacchetti**,
+  exit 1. Matrice, REQ-33 (001 e 002) ed evidenze offerta allineati: dichiarabile e'
+  il gate bloccante, non un esito «verde» senza data. Smaltimento: #68.
+- Tolte dalle evidenze le contraddizioni: HTTPS e backup non sono piu' «dichiarabili
+  oggi» e insieme «in piano»; il testo suggerito per l'offerta non garantisce piu' il
+  backup su storage europeo prima di bucket, primo backup esterno e prova di ripristino.
+- Archivio backup: cifrato solo se `BACKUP_ARCHIVE_PASSWORD` e' impostata nell'ambiente
+  vivo (`config/backup.php:103-105`); dal repo non e' verificabile.
+- Richiesta al fornitore: una sola email pronta in
+  `Modules/Quaeris/docs/gara/richieste-scritte-hosting-e-github.md` (punti 6-10 per
+  #112). Invio, risposta scritta e decisione DPO restano esterni: issue non chiudibile
+  dal repository.

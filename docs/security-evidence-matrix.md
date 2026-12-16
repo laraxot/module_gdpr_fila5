@@ -3,7 +3,7 @@ id: gdpr-security-evidence-matrix
 title: "Matrice evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
 status: "evidence-draft"
-date: 2026-12-15
+date: 2026-12-16
 ---
 
 # Matrice evidenze di sicurezza — dichiarabile / non dichiarabile / da fare
@@ -14,16 +14,16 @@ Regola (discussione #108): si dichiara solo ciò che il repo prova o che il forn
 attesta per iscritto; il resto è «da fare» o tace. Una voce dichiarata e falsa è peggio
 di una voce assente.
 
-## Matrice (stato misurato 2026-12-15)
+## Matrice (stato misurato 2026-12-16)
 
 | Voce | Dichiarabile | Evidenza |
 |---|---|---|
 | TLS in transito | **da attestare, con riserva** | `URL::forceScheme('https')` solo se `XotData::forceSSL()` (`Modules/Xot/app/Providers/XotServiceProvider.php:331-333`): dipende dalla configurazione del tenant. `SecurityHeadersMiddleware.php:46` manda HSTS solo su richieste già HTTPS. Il redirect HTTP→HTTPS non è nel codice (commentato in `XotServiceProvider.php:337-339`, «da fare in htaccess»): dipende dal server. Chiedere conferma scritta (vedi template sotto). |
-| Cifratura a riposo DB/disco/backup | **da attestare** | Non visibile dal repo; dipende da hosting e piano backup (#73/#105). |
+| Cifratura a riposo DB/disco/backup | **da attestare** | DB e disco non visibili dal repo: dipendono dall'hosting (#105/#166). L'archivio backup e' cifrato solo se `BACKUP_ARCHIVE_PASSWORD` e' impostata nell'ambiente vivo (`laravel/config/backup.php:103-105`, #73/#170): dal repo non si sa se lo sia, quindi non si dichiara finche' non e' verificato sul server. |
 | Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:189` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
-| Vulnerabilità note delle dipendenze | **sì** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**; verde al 2026-12-10 («No security vulnerability advisories found», commento a `test.yml:126-128`). |
+| Vulnerabilità note delle dipendenze | **sì, il gate; no, l'esito** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**. Rimisurato il 2026-12-16 sul lock di `dev`: **58 avvisi su 16 pacchetti**, exit 1 (il 2026-12-15 erano 3 su 2, il 2026-12-10 zero): il gate e' rosso finche' #68 non smaltisce gli aggiornamenti. In offerta si dichiara il gate, mai «verde» senza data e comando. |
 | Avvisi su vulnerabilità scoperte dopo il rilascio | **non dichiarabile: spento** | Dependabot alerts disattivato sui repository principali (#68): il gate in CI impedisce a una vulnerabilità nota oggi di entrare, ma nessuno avverte di una scoperta domani. |
-| Header CSP/HSTS | **sì, con riserva** | `SecurityHeadersMiddleware` registrato: API in `laravel/bootstrap/app.php:33`, pannelli in `XotBasePanelProvider.php:134`. La verifica nel browser e la prova in produzione restano in #76: finché non è chiusa, in offerta si dice «header configurati», non «verificati». |
+| Header CSP/HSTS | **sì, con riserva** | `SecurityMiddleware` registrato su `web` (`laravel/bootstrap/app.php:28`), `SecurityHeadersMiddleware` su API (`:33`) e pannelli (`XotBasePanelProvider.php:134`). La verifica nel browser e la prova in produzione restano in #76: finché non è chiusa, in offerta si dice «header configurati», non «verificati». |
 | WAF | **non dichiarabile** | Nessuna riga in codice/config/rotte: promessa del fornitore di hosting o lavoro da fare. |
 | Penetration test periodici | **non dichiarabile** | Nessuna evidenza in repo. Da fare se la gara lo richiede davvero (decisione, non default). |
 | Certificazioni hosting (ISO 27001, SOC 2…) | **da attestare** | Esistono come parole in documenti di roadmap: valgono solo le attestazioni del fornitore. |
@@ -65,10 +65,10 @@ Oggetto: attestazioni di sicurezza per offerta gara Viveracqua (programma piatta
 > gara come evidenza. In mancanza di un punto, Vi chiediamo di dichiararlo esplicitamente:
 > una voce assente è negoziabile, una voce falsa no.
 
-Nota (#112, rimisura 2026-12-15): queste sei voci vanno nella **stessa email** delle cinque
-domande su regioni/sub-processor già pronte in
-`Modules/Quaeris/docs/gara/richieste-scritte-hosting-e-github.md` (#166), non in una seconda
-richiesta.
+Nota (#112, rimisura 2026-12-16): le voci 1-5 sono gia' fuse nella **stessa email** delle
+cinque domande su regioni/sub-processor in
+`Modules/Quaeris/docs/gara/richieste-scritte-hosting-e-github.md` (#166, punti 6-9), e la
+voce 6 e' il punto 10 dello stesso testo: una sola richiesta da inviare, non due.
 
 ## Cosa resta da fare
 
@@ -77,3 +77,5 @@ richiesta.
 - Chiudere la verifica browser CSP/HSTS con #76 (test verdi + giro di prova).
 - Decisione DPO sulla cifratura applicativa oltre `Event` (punto sopra).
 - Aprire issue di codice solo per le voci «da fare» che la gara richiede davvero.
+- Smaltire i 58 avvisi `composer audit` del 2026-12-16 (#68): finche' il gate e' rosso,
+  nessuna frase in offerta puo' dire che le dipendenze sono pulite.

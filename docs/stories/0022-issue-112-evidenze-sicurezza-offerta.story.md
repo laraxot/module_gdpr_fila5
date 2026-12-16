@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Issue #112 — Evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
 status: "external-blocked"

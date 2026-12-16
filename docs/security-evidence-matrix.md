@@ -1,4 +1,6 @@
 ---
+document_type: note
+updated: 2026-12-16
 id: gdpr-security-evidence-matrix
 title: "Matrice evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
@@ -18,18 +20,19 @@ di una voce assente.
 
 | Voce | Dichiarabile | Evidenza |
 |---|---|---|
-| TLS in transito | **da attestare, con riserva** | `URL::forceScheme('https')` solo se `XotData::forceSSL()` (`Modules/Xot/app/Providers/XotServiceProvider.php:331-333`): dipende dalla configurazione del tenant. `SecurityHeadersMiddleware.php:46` manda HSTS solo su richieste già HTTPS. Il redirect HTTP→HTTPS non è nel codice (commentato in `XotServiceProvider.php:337-339`, «da fare in htaccess»): dipende dal server. Chiedere conferma scritta (vedi template sotto). |
+| TLS in transito | **da attestare, con riserva** | `URL::forceScheme('https')` solo se `XotData::forceSSL()` (`Modules/Xot/app/Providers/XotServiceProvider.php:347-349`): dipende dalla configurazione del tenant. `SecurityHeadersMiddleware.php:46` manda HSTS solo su richieste già HTTPS. Il redirect HTTP→HTTPS non è nel codice (commentato sotto in `XotServiceProvider.php`, «da fare in htaccess»): dipende dal server. Chiedere conferma scritta (vedi template sotto). |
 | Cifratura a riposo DB/disco/backup | **da attestare** | DB e disco non visibili dal repo: dipendono dall'hosting (#105/#166). L'archivio backup e' cifrato solo se `BACKUP_ARCHIVE_PASSWORD` e' impostata nell'ambiente vivo (`laravel/config/backup.php:103-105`, #73/#170): dal repo non si sa se lo sia, quindi non si dichiara finche' non e' verificato sul server. |
-| Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:189` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
-| Vulnerabilità note delle dipendenze | **sì, il gate; no, l'esito** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**. Rimisurato il 2026-12-16 sul lock di `dev`: **58 avvisi su 16 pacchetti**, exit 1 (il 2026-12-15 erano 3 su 2, il 2026-12-10 zero): il gate e' rosso finche' #68 non smaltisce gli aggiornamenti. In offerta si dichiara il gate, mai «verde» senza data e comando. |
+| Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:234` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
+| Vulnerabilità note delle dipendenze | **sì, il gate; no, l'esito** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**. Rimisurato la sera del 2026-12-16 dopo il bump mirato #68 (swarm 165b): **2 righe di avviso (1 advisoryId unici) su 1 pacchetti**, exit 1 (ogni avviso stampato due volte dalle due fonti; resta solo `tecnickcom/tcpdf` medium, SSRF sui redirect, fix solo da 7.0.0 che `spipu/html2pdf` 5.4.0 non accetta; un pacchetto abbandonato di sviluppo). Prima del bump erano 59 advisory su 17 pacchetti: il gate resta rosso per il solo tcpdf, finche' non si decide eccezione firmata con scadenza o sostituzione del motore PDF. In offerta si dichiara il gate, mai «verde» senza data e comando. |
 | Avvisi su vulnerabilità scoperte dopo il rilascio | **non dichiarabile: spento** | Dependabot alerts disattivato sui repository principali (#68): il gate in CI impedisce a una vulnerabilità nota oggi di entrare, ma nessuno avverte di una scoperta domani. |
-| Header CSP/HSTS | **sì, con riserva** | `SecurityMiddleware` registrato su `web` (`laravel/bootstrap/app.php:28`), `SecurityHeadersMiddleware` su API (`:33`) e pannelli (`XotBasePanelProvider.php:134`). La verifica nel browser e la prova in produzione restano in #76: finché non è chiusa, in offerta si dice «header configurati», non «verificati». |
+| Header CSP/HSTS | **sì, con riserva** | `SecurityMiddleware` registrato su `web` (`laravel/bootstrap/app.php:28`), `SecurityHeadersMiddleware` su API (`:33`) e pannelli (`XotBasePanelProvider.php:134`). HSTS (solo su HTTPS) e CSP provati in suite (`Modules/Xot/tests/Unit/Http/SecurityHeadersTest.php`), throttle 429 provato (`SecurityMiddlewareThrottleTest.php`), `style-src` ammette unpkg per leaflet.css (#76 al 90%). Residuo #76: giro browser su staging/sito reale e cookie di sessione in produzione: in offerta si dice «configurati e provati in suite», non «verificati in produzione». |
 | WAF | **non dichiarabile** | Nessuna riga in codice/config/rotte: promessa del fornitore di hosting o lavoro da fare. |
-| Penetration test periodici | **non dichiarabile** | Nessuna evidenza in repo. Da fare se la gara lo richiede davvero (decisione, non default). |
+| Penetration test periodici | **non dichiarabile** | Nessun test eseguito. Il registro evidenze #191 (`Modules/Quaeris/app/Actions/SecurityOperations/BuildSecurityEvidenceRegisterAction.php`) predispone tipi VA/pen test con scadenza annuale, timer incidenti 24h senza invio e pacchetto audit 20 giorni, ma e' spento di difetto (`security_operations.enabled` falso, `evidence` vuota in `Modules/Quaeris/config/config.php`): predisposizione, non evidenza. Da fare con fornitore se la gara lo richiede (decisione commerciale). |
 | Certificazioni hosting (ISO 27001, SOC 2…) | **da attestare** | Esistono come parole in documenti di roadmap: valgono solo le attestazioni del fornitore. |
-| Certificazioni nostre | **non dichiarabile** | Come sopra: finché non esistono, non si dichiarano. |
+| Certificazioni nostre | **non dichiarabile** | Nessuna. Il registro #191 prevede il tipo ISO 27001 o equivalente, oggi senza evidenze dichiarate: finché non esistono, non si dichiarano. |
 | Password policy | **sì** | Policy attiva forte (min 8, maiuscole/minuscole/numeri/simboli, password non compromesse, scadenza 60 giorni provata per esecuzione in `PasswordExpiryFlowTest`). Dettaglio in #76. |
-| Throttle login/API | **sì** | Filament rateLimit su login/reset/registrazione; limiter API Quaeris per client OAuth (`GetRateLimitKeyAction`, #162). |
+| Throttle login/API | **sì** | Filament rateLimit su login/reset/registrazione; limiter API Quaeris per client OAuth (`GetRateLimitKeyAction`, #162); 429 provato in suite (#76). |
+| MFA | **sì, il vincolo; no, la prova operativa** | TOTP obbligatoria sui pannelli e sulle rotte Quaeris fuori dal pannello (`EnsureMultiFactorChallengePassedMiddleware`, `Modules/Quaeris/routes/web.php`, #84: recovery privilegiati fail-closed, SSO senza MFA locale bloccato se non concordato). Enrollment/recovery su account privilegiati veri e accordo SSO per gestore restano da provare (#191, registro spento di difetto). |
 
 ## Domanda GDPR aperta (un solo punto, #112 ultimo bullet)
 
@@ -74,8 +77,8 @@ voce 6 e' il punto 10 dello stesso testo: una sola richiesta da inviare, non due
 
 - Inviare la richiesta, archiviare la risposta scritta e allineare questa matrice e lo
   stato REQ-33 in `docs/contracts/002-matrice-requisiti-gara.md`.
-- Chiudere la verifica browser CSP/HSTS con #76 (test verdi + giro di prova).
+- Chiudere il residuo #76 (10%): giro browser CSP/HSTS su staging/sito reale e cookie di sessione in produzione; i test in suite sono gia' verdi.
 - Decisione DPO sulla cifratura applicativa oltre `Event` (punto sopra).
 - Aprire issue di codice solo per le voci «da fare» che la gara richiede davvero.
-- Smaltire i 58 avvisi `composer audit` del 2026-12-16 (#68): finche' il gate e' rosso,
+- Smaltire gli avvisi `composer audit` rimisurati la sera del 2026-12-16 (**2 righe di avviso (1 advisoryId unici) su 1 pacchetti**, #68): finche' il gate e' rosso,
   nessuna frase in offerta puo' dire che le dipendenze sono pulite.

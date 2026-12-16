@@ -19,11 +19,15 @@ domande al fornitore: #105; dipendenze #76 (header), #79/#74 (hosting).
 
 - Si dichiara solo ciò che il repo o un'attestazione scritta del fornitore possono provare.
   Il resto va in «da fare» o resta fuori offerta.
-- Cifratura applicativa: verificato un solo punto, `Crypt::encrypt` in
-  `Modules/Gdpr/app/Models/Event.php` (:178 `payload`, :207 `ip`). Nessun altro campo di
-  dominio è cifrato dall'applicazione: i recapiti dei contatti restano in chiaro nel
-  database. Se il GDPR imponga altro è una domanda per il DPO, posta una volta sola nel
-  deliverable — non un fix silenzioso.
+- Cifratura applicativa: verificati due punti (rimisura 2026-12-15) — `Crypt::encrypt`
+  in `Modules/Gdpr/app/Models/Event.php` (:178 `payload`, :207 `ip`) e cast
+  `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:189`
+  (segreto OAuth). Nessun altro campo di dominio è cifrato dall'applicazione: i candidati
+  in chiaro sono `contacts.email`/`mobile_phone`/`token`
+  (`Modules/Quaeris/app/Models/Contact.php:176-179`), cercati in `where(…)` (:313,431) —
+  cifrarli a livello applicativo li renderebbe non cercabili. Se il GDPR imponga altro è
+  una domanda per il DPO, posta una volta sola nel deliverable — non un fix silenzioso.
+  «Un solo punto» era una dichiarazione contestabile in sede di verifica: corretto.
 - CSP/HSTS: il middleware `SecurityHeadersMiddleware` è oggi registrato (API in
   `laravel/bootstrap/app.php:33`, pannelli in `XotBasePanelProvider.php:134`): la nota
   storica in REQ-33 («non registrato») è superata, ma la verifica nel browser resta di #76.

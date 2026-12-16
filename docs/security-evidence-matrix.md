@@ -3,7 +3,7 @@ id: gdpr-security-evidence-matrix
 title: "Matrice evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
 status: "evidence-draft"
-date: 2026-12-11
+date: 2026-12-15
 ---
 
 # Matrice evidenze di sicurezza — dichiarabile / non dichiarabile / da fare
@@ -14,13 +14,15 @@ Regola (discussione #108): si dichiara solo ciò che il repo prova o che il forn
 attesta per iscritto; il resto è «da fare» o tace. Una voce dichiarata e falsa è peggio
 di una voce assente.
 
-## Matrice (stato misurato 2026-12-11)
+## Matrice (stato misurato 2026-12-15)
 
 | Voce | Dichiarabile | Evidenza |
 |---|---|---|
-| TLS in transito | **da attestare** | Nell'app non si vede: dipende da terminazione/hosting. Chiedere conferma scritta (vedi template sotto). |
+| TLS in transito | **da attestare, con riserva** | `URL::forceScheme('https')` solo se `XotData::forceSSL()` (`Modules/Xot/app/Providers/XotServiceProvider.php:331-333`): dipende dalla configurazione del tenant. `SecurityHeadersMiddleware.php:46` manda HSTS solo su richieste già HTTPS. Il redirect HTTP→HTTPS non è nel codice (commentato in `XotServiceProvider.php:337-339`, «da fare in htaccess»): dipende dal server. Chiedere conferma scritta (vedi template sotto). |
 | Cifratura a riposo DB/disco/backup | **da attestare** | Non visibile dal repo; dipende da hosting e piano backup (#73/#105). |
-| Cifratura applicativa puntuale | **sì, circoscritta** | `Crypt::encrypt` solo in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`). Nessun altro campo di dominio è cifrato dall'applicazione. |
+| Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:189` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
+| Vulnerabilità note delle dipendenze | **sì** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**; verde al 2026-12-10 («No security vulnerability advisories found», commento a `test.yml:126-128`). |
+| Avvisi su vulnerabilità scoperte dopo il rilascio | **non dichiarabile: spento** | Dependabot alerts disattivato sui repository principali (#68): il gate in CI impedisce a una vulnerabilità nota oggi di entrare, ma nessuno avverte di una scoperta domani. |
 | Header CSP/HSTS | **sì, con riserva** | `SecurityHeadersMiddleware` registrato: API in `laravel/bootstrap/app.php:33`, pannelli in `XotBasePanelProvider.php:134`. La verifica nel browser e la prova in produzione restano in #76: finché non è chiusa, in offerta si dice «header configurati», non «verificati». |
 | WAF | **non dichiarabile** | Nessuna riga in codice/config/rotte: promessa del fornitore di hosting o lavoro da fare. |
 | Penetration test periodici | **non dichiarabile** | Nessuna evidenza in repo. Da fare se la gara lo richiede davvero (decisione, non default). |
@@ -31,11 +33,14 @@ di una voce assente.
 
 ## Domanda GDPR aperta (un solo punto, #112 ultimo bullet)
 
-`Modules/Gdpr/app/Models/Event.php` è l'unico punto che cifra: sono esenti gli altri campi
-con dati personali (recapiti dei contatti, token) in chiaro nel database. Se il GDPR
-imponga cifratura applicativa anche lì è una decisione del DPO/titolare, non un fix di
-questa issue: va posta una volta sola, con esito scritto, prima di dichiarare qualsiasi
-cifratura oltre i due campi di `Event`.
+`Modules/Gdpr/app/Models/Event.php` e il cast su `SsoProvider.client_secret` sono gli unici
+due punti che cifrano: restano in chiaro nel database i campi di dominio con dati
+personali — candidati dalle tabelle: `contacts.email`, `contacts.mobile_phone`,
+`contacts.token` (`Modules/Quaeris/app/Models/Contact.php:176-179`), usati in ricerche e
+join (`Contact.php:313,317,341-342,431`: `where('email',…)`, `where('token',…)`).
+Cifrarli a livello applicativo li renderebbe non cercabili: è una decisione di progetto
+del DPO/titolare, non un fix di questa issue. Va posta una volta sola, con esito scritto,
+prima di dichiarare qualsiasi cifratura oltre i due punti sopra.
 
 ## Template — richiesta formale al fornitore di hosting
 
@@ -59,6 +64,11 @@ Oggetto: attestazioni di sicurezza per offerta gara Viveracqua (programma piatta
 > La risposta scritta (non una pagina di marketing) verrà allegata alla documentazione di
 > gara come evidenza. In mancanza di un punto, Vi chiediamo di dichiararlo esplicitamente:
 > una voce assente è negoziabile, una voce falsa no.
+
+Nota (#112, rimisura 2026-12-15): queste sei voci vanno nella **stessa email** delle cinque
+domande su regioni/sub-processor già pronte in
+`Modules/Quaeris/docs/gara/richieste-scritte-hosting-e-github.md` (#166), non in una seconda
+richiesta.
 
 ## Cosa resta da fare
 

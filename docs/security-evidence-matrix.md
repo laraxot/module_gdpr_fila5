@@ -1,6 +1,7 @@
 ---
+created: 2026-12-11
 document_type: note
-updated: 2026-12-16
+updated: 2026-12-17
 id: gdpr-security-evidence-matrix
 title: "Matrice evidenze di sicurezza per l'offerta (REQ-33)"
 issue: "https://github.com/laraxot/module_quaeris_fila5/issues/112"
@@ -22,9 +23,9 @@ di una voce assente.
 |---|---|---|
 | TLS in transito | **da attestare, con riserva** | `URL::forceScheme('https')` solo se `XotData::forceSSL()` (`Modules/Xot/app/Providers/XotServiceProvider.php:347-349`): dipende dalla configurazione del tenant. `SecurityHeadersMiddleware.php:46` manda HSTS solo su richieste già HTTPS. Il redirect HTTP→HTTPS non è nel codice (commentato sotto in `XotServiceProvider.php`, «da fare in htaccess»): dipende dal server. Chiedere conferma scritta (vedi template sotto). |
 | Cifratura a riposo DB/disco/backup | **da attestare** | DB e disco non visibili dal repo: dipendono dall'hosting (#105/#166). L'archivio backup e' cifrato solo se `BACKUP_ARCHIVE_PASSWORD` e' impostata nell'ambiente vivo (`laravel/config/backup.php:103-105`, #73/#170): dal repo non si sa se lo sia, quindi non si dichiara finche' non e' verificato sul server. |
-| Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:234` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
-| Vulnerabilità note delle dipendenze | **sì, il gate; no, l'esito** | `.github/workflows/test.yml:140` esegue `composer audit --locked` come passo **bloccante**. Rimisurato la sera del 2026-12-16 dopo il bump mirato #68 (swarm 165b): **2 righe di avviso (1 advisoryId unici) su 1 pacchetti**, exit 1 (ogni avviso stampato due volte dalle due fonti; resta solo `tecnickcom/tcpdf` medium, SSRF sui redirect, fix solo da 7.0.0 che `spipu/html2pdf` 5.4.0 non accetta; un pacchetto abbandonato di sviluppo). Prima del bump erano 59 advisory su 17 pacchetti: il gate resta rosso per il solo tcpdf, finche' non si decide eccezione firmata con scadenza o sostituzione del motore PDF. In offerta si dichiara il gate, mai «verde» senza data e comando. |
-| Avvisi su vulnerabilità scoperte dopo il rilascio | **non dichiarabile: spento** | Dependabot alerts disattivato sui repository principali (#68): il gate in CI impedisce a una vulnerabilità nota oggi di entrare, ma nessuno avverte di una scoperta domani. |
+| Cifratura applicativa puntuale | **sì, circoscritta — due punti** | `Crypt::encrypt` in `Modules/Gdpr/app/Models/Event.php:178` (`payload`) e `:207` (`ip`); cast `'client_secret' => 'encrypted'` in `Modules/User/app/Models/SsoProvider.php:909` (segreto OAuth, non dato personale). Nessun altro. Non contare `LimeQuestion::$encrypted`/`LimeParticipantAttributeName::$encrypted`: sono colonne LimeSurvey, non cifratura fatta da noi. |
+| Vulnerabilità note delle dipendenze | **sì, il gate; gate verde alla rimisura 2026-12-17** | `.github/workflows/test.yml:172` esegue `composer audit --locked --abandoned=report --format=plain` come passo **bloccante**. Rimisura 2026-12-17 su `dev` attuale (quinto giro #112): **2 righe di avviso (1 advisoryId unici) su 1 pacchetti** (audit exit 0): avvisi valinor e guzzle chiusi: `cuyz/valinor` e' a 2.8.1 nel lock, `guzzlehttp/guzzle` e' a 7.19.1 nel lock; resta solo `tecnickcom/tcpdf` medium ignorato con eccezione firmata fino al 2027-03-16 (html2pdf resta su ^6.11), contato in due righe perche' l'eccezione e' dichiarata in entrambi i blocchi ignore di `composer.json` (composer vecchie e nuove), ma l'advisoryId unico e' uno; piu' un pacchetto abbandonato di sviluppo senza sostituto (`symplify/rule-doc-generator-contracts`, in report con `--abandoned=report`, non blocca). In offerta si dichiara il gate e la data, mai dipendenze pulite. |
+| Avvisi su vulnerabilità scoperte dopo il rilascio | **sì, con riserva** | Dependabot alerts acceso sui tre repo (rimisurato via API la sera del 2026-12-16, #68): base 2 aperti nel manifest legacy Geo, module_quaeris e module_xot zero. La riserva e' il manifest legacy, non l'accensione. |
 | Header CSP/HSTS | **sì, con riserva** | `SecurityMiddleware` registrato su `web` (`laravel/bootstrap/app.php:28`), `SecurityHeadersMiddleware` su API (`:33`) e pannelli (`XotBasePanelProvider.php:134`). HSTS (solo su HTTPS) e CSP provati in suite (`Modules/Xot/tests/Unit/Http/SecurityHeadersTest.php`), throttle 429 provato (`SecurityMiddlewareThrottleTest.php`), `style-src` ammette unpkg per leaflet.css (#76 al 90%). Residuo #76: giro browser su staging/sito reale e cookie di sessione in produzione: in offerta si dice «configurati e provati in suite», non «verificati in produzione». |
 | WAF | **non dichiarabile** | Nessuna riga in codice/config/rotte: promessa del fornitore di hosting o lavoro da fare. |
 | Penetration test periodici | **non dichiarabile** | Nessun test eseguito. Il registro evidenze #191 (`Modules/Quaeris/app/Actions/SecurityOperations/BuildSecurityEvidenceRegisterAction.php`) predispone tipi VA/pen test con scadenza annuale, timer incidenti 24h senza invio e pacchetto audit 20 giorni, ma e' spento di difetto (`security_operations.enabled` falso, `evidence` vuota in `Modules/Quaeris/config/config.php`): predisposizione, non evidenza. Da fare con fornitore se la gara lo richiede (decisione commerciale). |
@@ -39,8 +40,8 @@ di una voce assente.
 `Modules/Gdpr/app/Models/Event.php` e il cast su `SsoProvider.client_secret` sono gli unici
 due punti che cifrano: restano in chiaro nel database i campi di dominio con dati
 personali — candidati dalle tabelle: `contacts.email`, `contacts.mobile_phone`,
-`contacts.token` (`Modules/Quaeris/app/Models/Contact.php:176-179`), usati in ricerche e
-join (`Contact.php:313,317,341-342,431`: `where('email',…)`, `where('token',…)`).
+`contacts.token` (`Modules/Quaeris/app/Models/Contact.php:183-186`), usati in ricerche e
+join (`Contact.php:320,324,341-342,358,438`: `where('email',…)`, `where('token',…)`).
 Cifrarli a livello applicativo li renderebbe non cercabili: è una decisione di progetto
 del DPO/titolare, non un fix di questa issue. Va posta una volta sola, con esito scritto,
 prima di dichiarare qualsiasi cifratura oltre i due punti sopra.
@@ -80,5 +81,4 @@ voce 6 e' il punto 10 dello stesso testo: una sola richiesta da inviare, non due
 - Chiudere il residuo #76 (10%): giro browser CSP/HSTS su staging/sito reale e cookie di sessione in produzione; i test in suite sono gia' verdi.
 - Decisione DPO sulla cifratura applicativa oltre `Event` (punto sopra).
 - Aprire issue di codice solo per le voci «da fare» che la gara richiede davvero.
-- Smaltire gli avvisi `composer audit` rimisurati la sera del 2026-12-16 (**2 righe di avviso (1 advisoryId unici) su 1 pacchetti**, #68): finche' il gate e' rosso,
-  nessuna frase in offerta puo' dire che le dipendenze sono pulite.
+- Mantenere verde il gate `composer audit` rimisurato il 2026-12-17 su `dev` attuale (**2 righe di avviso (1 advisoryId unici) su 1 pacchetti** (audit exit 0), #68, valinor a 2.8.1 nel lock, solo tcpdf eccepite fino al 2027-03-16): nessuna frase in offerta puo' dire che le dipendenze sono pulite finche' resta tcpdf eccepite.

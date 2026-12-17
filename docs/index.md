@@ -70,7 +70,7 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## llm-wiki
 
-- [agents.md](llm-wiki/agents.md)
+- [agents.md](llm-wiki/AGENTS.md)
 
 ## manuals
 
@@ -115,7 +115,7 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 ## wiki
 
 - [README.md](wiki/README.md)
-- [agents.md](wiki/agents.md)
+- [agents.md](wiki/AGENTS.md)
 - [bmad-method.md](wiki/bmad-method.md)
 - [index.md](wiki/index.md)
 - [log.md](wiki/log.md)

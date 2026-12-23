@@ -7,7 +7,6 @@ updated: 2026-10-28
 qmd: "git merge conflict inventory"
 issues: []
 discussions: []
-status: draft
 ---
 
 # Git Conflict Inventory

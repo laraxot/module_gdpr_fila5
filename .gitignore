@@ -61,6 +61,7 @@ Homestead.json
 *.exe
 *:Zone.Identifier
 .DS_Store
+<<<<<<< .merge_file_ZY9Fp5
 # Dependencies
 vendor/
 node_modules/
@@ -82,6 +83,8 @@ cache/
 .git-rewrite/
 .git-blame-ignore-revs
 
+=======
+>>>>>>> .merge_file_je5rNJ
 # Backup files
 *.old
 *.old1
@@ -92,13 +95,17 @@ cache/
 
 # Documentation and cache
 docs/phpstan/
+<<<<<<< .merge_file_ZY9Fp5
 docs/cache/
 cache/
 
+=======
+>>>>>>> .merge_file_je5rNJ
 # Development tools
 .windsurf/
 .cursor/
 
+<<<<<<< .merge_file_ZY9Fp5
 # PHPStan documentation
 docs/phpstan/
 
@@ -107,6 +114,11 @@ resources/views/Components_old
 database/Migrations_old
 database/Seeders_old
 database/Factories_old
+=======
+# Old directories
+resources/views/Components_old
+database/Seeders_old
+>>>>>>> .merge_file_je5rNJ
 database_old
 
 # Other
@@ -118,7 +130,10 @@ laravel
 public_html
 lang/lang/
 _docs/
+<<<<<<< .merge_file_ZY9Fp5
 _docs/
+=======
+>>>>>>> .merge_file_je5rNJ
 
 # Second brain: no-docs-archive (wiki) — non tracciare albero legacy docs/archive/
 docs/archive/
@@ -133,3 +148,27 @@ docs/archive/
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+<<<<<<< .merge_file_ZY9Fp5
+=======
+tests/coverage-*.*
+docs/screenshots/
+# --- entries uniti da laraxot/dev (sync merge) ---
+# da unione con laraxot/dev (pattern mancanti)
+tests/coverage-*.xml
+tests/graphify-out/
+docs/project/visual-comparison/
+docs/visual-comparison/
+ruvector.db
+# Indice vettoriale locale (non versionare)
+ruvector.db
+# Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
+node_modules/
+vendor/
+
+# Lock delle dipendenze e degli agenti: li tiene la app root, mai il pacchetto (ADR Xot 0057)
+pnpm-lock.yaml
+bun.lockb
+
+# Grafo di graphify: output generato e rigenerabile (graphify update .), mai versionato (ADR Xot 0058)
+docs/graphify/
+>>>>>>> .merge_file_je5rNJ

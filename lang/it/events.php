@@ -13,6 +13,7 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
+<<<<<<< .merge_file_aiLgde
     ],
     'actions' => [
         'create' => [
@@ -29,6 +30,41 @@ return [
         ],
         'delete' => [
             'label' => 'Elimina',
+=======
+        'action' => [
+            'label' => 'Azione',
+        ],
+        'subject_id' => [
+            'label' => 'Soggetto',
+        ],
+        'consent_id' => [
+            'label' => 'Consenso',
+        ],
+        'treatment_id' => [
+            'label' => 'Trattamento',
+        ],
+        'consent' => [
+            'id' => [
+                'label' => 'consent.id',
+            ],
+        ],
+    ],
+    'actions' => [
+        'create' => [
+            'label' => 'create',
+        ],
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+        'edit' => [
+            'label' => 'edit',
+        ],
+        'delete' => [
+            'label' => 'delete',
+>>>>>>> .merge_file_hk6lnD
         ],
     ],
 ];

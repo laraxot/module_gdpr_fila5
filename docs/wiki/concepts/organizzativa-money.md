@@ -7,7 +7,10 @@ updated: 2026-09-26
 qmd: "organizzativa money"
 issues: []
 discussions: []
+<<<<<<< .merge_file_HoLj8M
 status: draft
+=======
+>>>>>>> .merge_file_r8PxX2
 ---
 
 ## Organizzativa Money

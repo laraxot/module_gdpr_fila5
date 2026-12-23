@@ -1,3 +1,25 @@
+<<<<<<< .merge_file_LV5tRw
+=======
+---
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "00 index"
+title: "Gdpr — indice della documentazione"
+description: "Documentazione del modulo Gdpr: funzionalita del modulo."
+module: Gdpr
+tags: [gdpr, documentazione, modulo, laraxot]
+status: active
+repository: https://github.com/laraxot/module_gdpr_fila5
+related:
+  - ./00-index.md
+  - ./index.md
+  - ../../../../docs/wiki/audits/docs-redundancy-audit.md
+issues: https://github.com/laraxot/module_gdpr_fila5/issues
+discussions: https://github.com/laraxot/module_gdpr_fila5/discussions
+---
+
+>>>>>>> .merge_file_hhO1VN
 # 📚 **Indice Documentazione Modulo Gdpr**
 
 **Status**: ✅ PHPStan Level 10 Compliant
@@ -14,8 +36,13 @@
 - 🕒 **[Audit Trail](./gdpr-pdf-reports.md)** - Generazione report e tracciabilità eventi.
 
 ## 📊 **Filament & UI**
+<<<<<<< .merge_file_LV5tRw
 - 🛡️ **[Gdpr Resources](./filament-resources-1.md)** - Gestione trattamenti e consensi nell'admin panel.
 - 🍪 **[Cookie Consent](./cookie-consent-1.md)** - Implementazione del banner e della preferenza cookie.
+=======
+- 🛡️ **[Gdpr Resources](./filament-resources.md)** - Gestione trattamenti e consensi nell'admin panel.
+- 🍪 **[Cookie Consent](./cookie-consent.md)** - Implementazione del banner e della preferenza cookie.
+>>>>>>> .merge_file_hhO1VN
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-analysis-gdpr.md)** - Statistiche di conformità e fix.
@@ -35,6 +62,10 @@
 | [PRODUCT_ROADMAP.md](./PRODUCT_ROADMAP.md) | Roadmap |
 | [PRODUCT_STRATEGY.md](./PRODUCT_STRATEGY.md) | Strategy |
 | [PRODUCT_LAUNCH_PLAN.md](./PRODUCT_LAUNCH_PLAN.md) | Launch Plan |
+| [PRD.md](./prd.md) | Product Requirements |
+| [product_roadmap.md](./PRODUCT_ROADMAP.md) | Roadmap |
+| [product_strategy.md](./PRODUCT_STRATEGY.md) | Strategy |
+| [product_launch_plan.md](./PRODUCT_LAUNCH_PLAN.md) | Launch Plan |
 
 ### Development
 | File | Scopo |
@@ -42,6 +73,9 @@
 | [GSD_WORKFLOW.md](./GSD_WORKFLOW.md) | GSD Workflow |
 | [SPRINT_PLANNING.md](./SPRINT_PLANNING.md) | Sprint Planning |
 | [USER_RESEARCH.md](./USER_RESEARCH.md) | User Research |
+| [gsd_workflow.md](./gsd_workflow.md) | GSD Workflow |
+| [sprint_planning.md](./SPRINT_PLANNING.md) | Sprint Planning |
+| [user_research.md](./USER_RESEARCH.md) | User Research |
 
 ## 🔗 **Moduli Correlati**
 - [User](../../user/docs/readme.md) - Soggetti dei consensi.
@@ -55,4 +89,8 @@
 
 ## Dependency Intelligence
 
+<<<<<<< .merge_file_LV5tRw
 - [Dependency intelligence](dependency-intelligence.md)
+=======
+- [Dependency intelligence](dependency-intelligence.md)
+>>>>>>> .merge_file_hhO1VN

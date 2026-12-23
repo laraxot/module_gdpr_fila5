@@ -30,6 +30,7 @@ abstract class TestCase extends XotBaseTestCase
 
     public static ?self $currentTest = null;
 
+<<<<<<< .merge_file_h76E9Q
     /**
      * Connessioni su cui ogni test apre (e annulla) una transazione. Prima c'era solo `sqlite`, ma i modelli Gdpr scrivono
      * su `gdpr` e gli utenti su `user` (MySQL nei progetti): le righe dei test restavano nel database condiviso e al giro
@@ -38,6 +39,10 @@ abstract class TestCase extends XotBaseTestCase
      * @var list<string>
      */
     protected $connectionsToTransact = ['gdpr', 'mysql', 'user', 'sqlite'];
+=======
+    /** @var list<string> */
+    protected $connectionsToTransact = ['sqlite', 'mysql', 'user'];
+>>>>>>> .merge_file_O4B8rw
 
     protected function setUp(): void
     {
@@ -47,7 +52,18 @@ abstract class TestCase extends XotBaseTestCase
 
         self::$currentTest = $this;
 
+<<<<<<< .merge_file_h76E9Q
         config(['auth.providers.users.model' => XotData::make()->getUserClass()]);
+    }
+
+    protected function tearDown(): void
+    {
+        self::$currentTest = null;
+
+        parent::tearDown();
+=======
+        config(['auth.providers.users.model' => User::class]);
+>>>>>>> .merge_file_O4B8rw
     }
 
     protected function tearDown(): void

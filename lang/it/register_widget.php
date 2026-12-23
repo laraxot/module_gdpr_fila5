@@ -3,17 +3,9 @@
 declare(strict_types=1);
 
 return [
-    'sections' => [
-        'Informazioni Personali' => [
-            'label' => 'Informazioni Personali',
-            'heading' => 'Informazioni Personali',
-        ],
-        'Consenso Facoltativo' => [
-            'heading' => 'Consenso Facoltativo',
-        ],
-    ],
     'fields' => [
         'first_name' => [
+<<<<<<< .merge_file_v2UGQN
             'label' => 'First name',
             'placeholder' => '',
             'helper_text' => '',
@@ -36,12 +28,26 @@ return [
         ],
         'third_party_consent' => [
             'description' => '',
+=======
+            'tooltip' => '',
+        ],
+        'last_name' => [
+            'tooltip' => '',
+        ],
+        'email' => [
+            'tooltip' => '',
+        ],
+        'third_party_consent' => [
+>>>>>>> .merge_file_dgFPHG
             'label' => '',
             'tooltip' => '',
             'helper_text' => '',
         ],
         'already_registered' => [
+<<<<<<< .merge_file_v2UGQN
             'description' => '',
+=======
+>>>>>>> .merge_file_dgFPHG
             'label' => '',
             'tooltip' => '',
             'helper_text' => '',
@@ -49,6 +55,7 @@ return [
     ],
     'actions' => [
         'hidePassword' => [
+<<<<<<< .merge_file_v2UGQN
             'tooltip' => 'Nascondi password',
             'icon' => 'hidePassword',
             'label' => 'Nascondi password',
@@ -57,6 +64,12 @@ return [
             'tooltip' => 'Mostra password',
             'icon' => 'showPassword',
             'label' => 'Mostra password',
+=======
+            'icon' => 'hidePassword',
+        ],
+        'showPassword' => [
+            'icon' => 'showPassword',
+>>>>>>> .merge_file_dgFPHG
         ],
     ],
     'label' => 'Register Widget',

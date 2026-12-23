@@ -63,6 +63,21 @@ function gdprSkipTest(string $message = ''): void
 }
 
 /**
+<<<<<<< .merge_file_yAOz4M
+=======
+ * Salta il test se il progetto non offre questa lingua (laravellocalization.supportedLocales): il modulo Gdpr
+ * e' condiviso e non ogni sito ha de/fr/ru.
+ */
+function gdprSkipUnlessLocaleSupported(string $locale): void
+{
+    $supported = config('laravellocalization.supportedLocales');
+    if (! is_array($supported) || ! array_key_exists($locale, $supported)) {
+        gdprSkipTest('Lingua '.$locale.' non offerta da questo progetto');
+    }
+}
+
+/**
+>>>>>>> .merge_file_Ac9GTb
  * @param  array<string, mixed>  $where
  */
 function assertGdprTableHas(string $table, array $where, ?string $connection = 'gdpr'): void
@@ -77,6 +92,7 @@ function assertGdprTableHas(string $table, array $where, ?string $connection = '
 }
 
 /**
+<<<<<<< .merge_file_yAOz4M
  * Valore grezzo (cosi' com'e' nel database, quindi cifrato) di una colonna di `gdpr_events`.
  */
 function gdprRawEventValue(string $eventId, string $column): string
@@ -88,6 +104,8 @@ function gdprRawEventValue(string $eventId, string $column): string
 }
 
 /**
+=======
+>>>>>>> .merge_file_Ac9GTb
  * @param  array<string, mixed>  $where
  */
 function assertGdprTableMissing(string $table, array $where, ?string $connection = 'gdpr'): void

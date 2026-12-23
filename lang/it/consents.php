@@ -13,11 +13,44 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
+<<<<<<< .merge_file_lwfv1e
+=======
+        'treatment' => [
+            'name' => [
+                'label' => 'Trattamento',
+            ],
+        ],
+        'subject_id' => [
+            'label' => 'Soggetto',
+        ],
+        'accepted_at' => [
+            'label' => 'Accettato il',
+        ],
+        'revoked_at' => [
+            'label' => 'Revocato il',
+        ],
+>>>>>>> .merge_file_PMFacX
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
+<<<<<<< .merge_file_lwfv1e
+=======
+            'label' => 'delete',
+        ],
+        'create' => [
+            'label' => 'create',
+        ],
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+        'edit' => [
+            'label' => 'edit',
+>>>>>>> .merge_file_PMFacX
         ],
     ],
 ];

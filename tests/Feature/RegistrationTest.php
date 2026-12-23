@@ -29,7 +29,7 @@ uses(TestCase::class);
  *
  * Flow tested:
  * 1. ValidateGdprConsentAction  — validates privacy + terms acceptance
- * 2. ValidateUserDataAction     — sanitizes & hashes password, sets type/state
+ * 2. ValidateUserDataAction     — sanitizes & hashes password, sets type (email non verificata)
  * 3. CreateUserAction           — persists user to DB
  * 4. CollectGdprConsentsAction  — collects consent booleans into array
  * 5. SaveGdprConsentsAction     — creates Consent records linked to Treatment records
@@ -52,8 +52,12 @@ it('completes full registration with privacy and terms accepted', function (): v
     $validatedData = app(ValidateUserDataAction::class)->execute($formData);
 
     Assert::assertSame('customer_user', $validatedData['type']);
+<<<<<<< .merge_file_xm2NAM
     $hashed = is_string($validatedData['password'] ?? null) ? $validatedData['password'] : '';
     Assert::assertTrue(Hash::check('SecureP@ssw0rd!', $hashed));
+=======
+    Assert::assertTrue(Hash::check('SecureP@ssw0rd!', $validatedData['password']));
+>>>>>>> .merge_file_QmsiyI
     // 3. Create user
     $user = app(CreateUserAction::class)->execute($validatedData);
     Assert::assertInstanceOf(UserContract::class, $user);
@@ -167,13 +171,21 @@ it('always sets customer_user type regardless of input', function (): void {
 
     // Type must be customer_user — cannot be overridden
     Assert::assertSame('customer_user', $result['type']);
+<<<<<<< .merge_file_xm2NAM
     Assert::assertNotNull($result['email_verified_at']);
+=======
+    Assert::assertNull($result['email_verified_at']);
+>>>>>>> .merge_file_QmsiyI
 });
 
 it('hashes password during validation', function (): void {
     $formData = [
         'first_name' => 'Test',
         'last_name' => 'User',
+<<<<<<< .merge_file_xm2NAM
+=======
+        // Indirizzo unico: un test@example.com lasciato da un altro test fa scattare la regola `unique`.
+>>>>>>> .merge_file_QmsiyI
         'email' => 'hash-'.uniqid().'@example.com',
         'password' => 'MyP@ssword123!',
     ];
@@ -264,6 +276,10 @@ it('prevents duplicate user registration with same email', function (): void {
         'email' => $email,
         'password' => 'SecureP@ss2!',
     ];
+<<<<<<< .merge_file_xm2NAM
     // ValidateUserDataAction controlla l'email prima dell'insert: il doppione si ferma alla validazione.
+=======
+    // Il doppione si ferma gia' nella validazione, con un messaggio sul campo email (prima dell'errore del database).
+>>>>>>> .merge_file_QmsiyI
     gdprAssertThrows(ValidationException::class, static fn () => app(ValidateUserDataAction::class)->execute($formData2));
 });

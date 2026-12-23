@@ -25,6 +25,8 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget;
  * Flat form design following modern signup UX best practices.
  * GDPR consents are Livewire public properties so the Blade view
  * can render custom HTML with clickable links to privacy/terms pages.
+ *
+ * @see Modules/Gdpr/docs/register-widget-copy-ownership.md
  */
 class RegisterWidget extends XotBaseWidget
 {
@@ -89,6 +91,19 @@ class RegisterWidget extends XotBaseWidget
      * @return array<string, string>
      */
     protected function validationAttributes(): array
+<<<<<<< .merge_file_IgS5SD
+    {
+        $attributes = [];
+        foreach (['first_name', 'last_name', 'email', 'password', 'password_confirmation'] as $field) {
+            $attributes[$field] = __('gdpr::register.fields.'.$field.'.label');
+        }
+
+        return $attributes;
+    }
+
+    public static function canView(): bool
+=======
+>>>>>>> .merge_file_UrMbqN
     {
         $attributes = [];
         foreach (['first_name', 'last_name', 'email', 'password', 'password_confirmation'] as $field) {
@@ -101,11 +116,6 @@ class RegisterWidget extends XotBaseWidget
     public static function canView(): bool
     {
         return ! Auth::check();
-    }
-
-    protected function getView(): string
-    {
-        return 'filament.widgets.auth.register';
     }
 
     /**
@@ -147,6 +157,8 @@ class RegisterWidget extends XotBaseWidget
         ];
 
         $validatedData = app(ValidateUserDataAction::class)->execute($formData);
+        // `name` e' il nome mostrato in testata, nei commenti e nelle email: senza, la testata mostrava l'indirizzo email.
+        $validatedData['name'] = trim($this->first_name.' '.$this->last_name);
         $this->logRegistrationAttempt($formData);
 
         $user = DB::connection('user')->transaction(function () use ($validatedData) {

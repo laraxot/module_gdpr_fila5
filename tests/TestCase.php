@@ -30,7 +30,7 @@ abstract class TestCase extends XotBaseTestCase
     public static ?self $currentTest = null;
 
     /** @var list<string> */
-    protected $connectionsToTransact = ['sqlite'];
+    protected $connectionsToTransact = ['sqlite', 'mysql', 'user'];
 
     protected function setUp(): void
     {

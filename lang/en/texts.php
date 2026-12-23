@@ -34,7 +34,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_EWJdyb
     'fields' => [
         'id' => [
             'label' => 'Identifier',
@@ -66,6 +65,4 @@ return [
             'label' => 'Delete texts',
         ],
     ],
-=======
->>>>>>> .merge_file_5nQmbm
 ];

@@ -141,7 +141,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_aDJzZm
     'fields' => [
         'id' => [
             'label' => 'Identifier',
@@ -162,6 +161,4 @@ return [
             'description' => '',
         ],
     ],
-=======
->>>>>>> .merge_file_6DVPA9
 ];

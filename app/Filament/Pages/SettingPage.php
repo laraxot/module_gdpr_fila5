@@ -5,10 +5,7 @@ declare(strict_types=1);
 namespace Modules\Gdpr\Filament\Pages;
 
 use Filament\Forms\Components\TextInput;
-<<<<<<< .merge_file_w0qpzf
-=======
 use Filament\Forms\Components\Toggle;
->>>>>>> .merge_file_bzt5Sj
 use Modules\Gdpr\Datas\GdprConfigData;
 use Modules\Xot\Filament\Pages\BaseSettingPage;
 
@@ -23,11 +20,7 @@ use Modules\Xot\Filament\Pages\BaseSettingPage;
 class SettingPage extends BaseSettingPage
 {
     /**
-<<<<<<< .merge_file_w0qpzf
-     * @return array<string, TextInput>
-=======
      * @return array<string, TextInput|Toggle>
->>>>>>> .merge_file_bzt5Sj
      */
     protected function getFormSchema(): array
     {
@@ -38,11 +31,8 @@ class SettingPage extends BaseSettingPage
                 ->minValue(180)
                 ->required(),
 
-<<<<<<< .merge_file_w0qpzf
-=======
             'info_banner' => Toggle::make('info_banner'),
 
->>>>>>> .merge_file_bzt5Sj
             'policy_path' => TextInput::make('policy_path')
                 ->required()
                 ->prefix('/')

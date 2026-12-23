@@ -13,8 +13,6 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
-<<<<<<< .merge_file_9xGXHy
-=======
         'first_name' => [
             'label' => 'Nome',
         ],
@@ -51,14 +49,11 @@ return [
         'name' => [
             'label' => 'name',
         ],
->>>>>>> .merge_file_CT08i1
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-<<<<<<< .merge_file_9xGXHy
-=======
             'label' => 'delete',
         ],
         'create' => [
@@ -72,7 +67,6 @@ return [
         ],
         'edit' => [
             'label' => 'edit',
->>>>>>> .merge_file_CT08i1
         ],
     ],
 ];

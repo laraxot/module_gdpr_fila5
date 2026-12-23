@@ -12,11 +12,8 @@ use Modules\Gdpr\Tests\TestCase;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 use ReflectionMethod;
-<<<<<<< .merge_file_6NoNIt
-=======
 
 use function Safe\json_decode;
->>>>>>> .merge_file_P5wk1n
 
 uses(TestCase::class);
 

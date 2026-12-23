@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Filament\Resources\ProfileResource\Tables;
 
+use Filament\Tables\Columns\Column;
+use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
@@ -32,12 +34,9 @@ use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
  */
 class ProfilesTable extends XotBaseResourceTable
 {
-<<<<<<< .merge_file_dM9TCr
-=======
     /**
      * @return array<int|string, Column>
      */
->>>>>>> .merge_file_7uqP3e
     public function getTableColumns(): array
     {
         /*
@@ -45,10 +44,6 @@ class ProfilesTable extends XotBaseResourceTable
          */
         return [
             'id' => IDColumn::make('id')->searchable()->sortable(),
-<<<<<<< .merge_file_dM9TCr
-            'created_at' => TextColumn::make('created_at')->dateTime(),
-            'updated_at' => TextColumn::make('updated_at')->dateTime(),
-=======
             'type' => TextColumn::make('type')
                 ->label(__('gdpr::profiles.fields.type.label'))
                 ->searchable()
@@ -110,7 +105,6 @@ class ProfilesTable extends XotBaseResourceTable
                 ->label(__('gdpr::profiles.fields.deleted_by.label'))
                 ->searchable()
                 ->toggleable(isToggledHiddenByDefault: true),
->>>>>>> .merge_file_7uqP3e
         ];
     }
 }

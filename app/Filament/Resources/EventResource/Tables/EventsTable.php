@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Filament\Resources\EventResource\Tables;
 
+use Filament\Tables\Columns\Column;
 use Filament\Tables\Columns\TextColumn;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
@@ -18,14 +19,11 @@ use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
  */
 class EventsTable extends XotBaseResourceTable
 {
-<<<<<<< .merge_file_unONwC
-=======
     /**
      * @return array<int|string, Column>
      *
      * @see Modules/Gdpr/docs/manuals/manuale-utente.md
      */
->>>>>>> .merge_file_4HvxiO
     public function getTableColumns(): array
     {
         /*
@@ -33,10 +31,6 @@ class EventsTable extends XotBaseResourceTable
          */
         return [
             'id' => IDColumn::make('id')->searchable()->sortable(),
-<<<<<<< .merge_file_unONwC
-            'created_at' => TextColumn::make('created_at')->dateTime(),
-            'updated_at' => TextColumn::make('updated_at')->dateTime(),
-=======
             'treatment_id' => TextColumn::make('treatment_id')
                 ->label(__('gdpr::events.fields.treatment_id.label'))
                 ->searchable(),
@@ -64,7 +58,6 @@ class EventsTable extends XotBaseResourceTable
                 ->dateTime()
                 ->sortable()
                 ->toggleable(isToggledHiddenByDefault: true),
->>>>>>> .merge_file_4HvxiO
         ];
     }
 }

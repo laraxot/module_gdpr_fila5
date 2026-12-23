@@ -1,5 +1,3 @@
-<<<<<<< .merge_file_LV5tRw
-=======
 ---
 type: note
 created: 2026-09-26
@@ -19,14 +17,13 @@ issues: https://github.com/laraxot/module_gdpr_fila5/issues
 discussions: https://github.com/laraxot/module_gdpr_fila5/discussions
 ---
 
->>>>>>> .merge_file_hhO1VN
 # 📚 **Indice Documentazione Modulo Gdpr**
 
-**Status**: ✅ PHPStan Level 10 Compliant
+[Verifiche di progetto](../../Predict/docs/stories/phpstan-modules-remediation.story.md)
 **Module Version**: 2.3.0
 
 ## 🎯 **Lettura Essenziale**
-1. [README.md](./readme.md) - Panoramica completa e Business Logic dei consensi.
+1. [README.md](./README.md) - Panoramica completa e Business Logic dei consensi.
 2. [roadmap.md](./roadmap.md) - Qualità del codice e obiettivi di conformità.
 3. [philosophy.md](./philosophy.md) - Privacy by Design e Commandment della compliance.
 
@@ -36,13 +33,8 @@ discussions: https://github.com/laraxot/module_gdpr_fila5/discussions
 - 🕒 **[Audit Trail](./gdpr-pdf-reports.md)** - Generazione report e tracciabilità eventi.
 
 ## 📊 **Filament & UI**
-<<<<<<< .merge_file_LV5tRw
-- 🛡️ **[Gdpr Resources](./filament-resources-1.md)** - Gestione trattamenti e consensi nell'admin panel.
-- 🍪 **[Cookie Consent](./cookie-consent-1.md)** - Implementazione del banner e della preferenza cookie.
-=======
 - 🛡️ **[Gdpr Resources](./filament-resources.md)** - Gestione trattamenti e consensi nell'admin panel.
 - 🍪 **[Cookie Consent](./cookie-consent.md)** - Implementazione del banner e della preferenza cookie.
->>>>>>> .merge_file_hhO1VN
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-analysis-gdpr.md)** - Statistiche di conformità e fix.
@@ -89,8 +81,4 @@ discussions: https://github.com/laraxot/module_gdpr_fila5/discussions
 
 ## Dependency Intelligence
 
-<<<<<<< .merge_file_LV5tRw
 - [Dependency intelligence](dependency-intelligence.md)
-=======
-- [Dependency intelligence](dependency-intelligence.md)
->>>>>>> .merge_file_hhO1VN

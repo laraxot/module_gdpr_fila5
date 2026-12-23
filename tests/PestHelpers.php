@@ -63,8 +63,6 @@ function gdprSkipTest(string $message = ''): void
 }
 
 /**
-<<<<<<< .merge_file_yAOz4M
-=======
  * Salta il test se il progetto non offre questa lingua (laravellocalization.supportedLocales): il modulo Gdpr
  * e' condiviso e non ogni sito ha de/fr/ru.
  */
@@ -77,7 +75,6 @@ function gdprSkipUnlessLocaleSupported(string $locale): void
 }
 
 /**
->>>>>>> .merge_file_Ac9GTb
  * @param  array<string, mixed>  $where
  */
 function assertGdprTableHas(string $table, array $where, ?string $connection = 'gdpr'): void
@@ -92,20 +89,6 @@ function assertGdprTableHas(string $table, array $where, ?string $connection = '
 }
 
 /**
-<<<<<<< .merge_file_yAOz4M
- * Valore grezzo (cosi' com'e' nel database, quindi cifrato) di una colonna di `gdpr_events`.
- */
-function gdprRawEventValue(string $eventId, string $column): string
-{
-    $value = DB::connection('gdpr')->table('gdpr_events')->where('id', $eventId)->value($column);
-    Assert::assertIsString($value, "gdpr_events.{$column} deve essere salvato come stringa (cifrata).");
-
-    return $value;
-}
-
-/**
-=======
->>>>>>> .merge_file_Ac9GTb
  * @param  array<string, mixed>  $where
  */
 function assertGdprTableMissing(string $table, array $where, ?string $connection = 'gdpr'): void
@@ -227,4 +210,12 @@ function gdprSkipUnlessLocale(string $locale): void
     if (! is_array($supported) || ! array_key_exists($locale, $supported)) {
         gdprTest()->markTestSkipped("La lingua {$locale} non e' attiva in questo progetto.");
     }
+}
+
+function gdprRawEventValue(string $eventId, string $column): string
+{
+    $value = DB::connection('gdpr')->table('gdpr_events')->where('id', $eventId)->value($column);
+    Assert::assertIsString($value, "gdpr_events.{$column} deve essere salvato come stringa (cifrata).");
+
+    return $value;
 }

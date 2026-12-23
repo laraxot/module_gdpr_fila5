@@ -7,10 +7,7 @@ updated: 2026-09-26
 qmd: "resource table columns"
 issues: []
 discussions: []
-<<<<<<< .merge_file_uCz3yw
 status: draft
-=======
->>>>>>> .merge_file_brqNGU
 ---
 
 # Colonne delle Resource — verifica 2026-09-10

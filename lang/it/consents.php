@@ -13,8 +13,6 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
-<<<<<<< .merge_file_lwfv1e
-=======
         'treatment' => [
             'name' => [
                 'label' => 'Trattamento',
@@ -29,14 +27,11 @@ return [
         'revoked_at' => [
             'label' => 'Revocato il',
         ],
->>>>>>> .merge_file_PMFacX
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-<<<<<<< .merge_file_lwfv1e
-=======
             'label' => 'delete',
         ],
         'create' => [
@@ -50,7 +45,6 @@ return [
         ],
         'edit' => [
             'label' => 'edit',
->>>>>>> .merge_file_PMFacX
         ],
     ],
 ];

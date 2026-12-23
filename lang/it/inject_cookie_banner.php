@@ -3,55 +3,47 @@
 declare(strict_types=1);
 
 return [
-<<<<<<< .merge_file_UdmrPg
     'fields' => [
         'email' => [
-            'label' => 'Email',
+            'label' => 'email',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'password' => [
-            'label' => 'Password',
+            'label' => 'password',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'remember' => [
-            'label' => 'Remember',
+            'label' => 'remember',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
         ],
+        'code' => [
+            'label' => 'code',
+        ],
+        'recoveryCode' => [
+            'label' => 'recoveryCode',
+        ],
     ],
     'actions' => [
         'showPassword' => [
-            'label' => 'Mostra password',
+            'label' => 'showPassword',
             'icon' => 'showPassword',
             'tooltip' => 'Mostra password',
         ],
         'hidePassword' => [
-            'label' => 'Nascondi password',
+            'label' => 'hidePassword',
             'icon' => 'hidePassword',
             'tooltip' => 'Nascondi password',
         ],
         'authenticate' => [
-            'label' => 'Authenticate',
+            'label' => 'Accedi',
             'icon' => 'authenticate',
             'tooltip' => '',
-=======
-    'actions' => [
-        'showPassword' => [
-            'icon' => 'showPassword',
-            'label' => 'showPassword',
-        ],
-        'hidePassword' => [
-            'icon' => 'hidePassword',
-            'label' => 'hidePassword',
-        ],
-        'authenticate' => [
-            'icon' => 'authenticate',
-            'label' => 'Accedi',
         ],
         'download' => [
             'label' => 'download',
@@ -87,30 +79,12 @@ return [
             'label' => 'previous',
         ],
     ],
-    'fields' => [
-        'email' => [
-            'label' => 'email',
-        ],
-        'password' => [
-            'label' => 'password',
-        ],
-        'remember' => [
-            'label' => 'remember',
-        ],
-        'code' => [
-            'label' => 'code',
-        ],
-        'recoveryCode' => [
-            'label' => 'recoveryCode',
-        ],
-    ],
     'steps' => [
         'app' => [
             'label' => 'app',
         ],
         'recovery' => [
             'label' => 'recovery',
->>>>>>> .merge_file_REuGYI
         ],
     ],
 ];

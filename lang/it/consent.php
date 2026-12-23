@@ -104,8 +104,6 @@ return [
         'logout' => [
             'tooltip' => '',
             'icon' => 'logout',
-<<<<<<< .merge_file_0vaXi8
-=======
             'label' => 'logout',
         ],
         'profile' => [
@@ -116,7 +114,6 @@ return [
         ],
         'cancel' => [
             'label' => 'Annulla',
->>>>>>> .merge_file_OL6ez6
         ],
     ],
     'label' => 'Consenso',

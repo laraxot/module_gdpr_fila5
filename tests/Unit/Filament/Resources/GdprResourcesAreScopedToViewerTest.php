@@ -58,6 +58,7 @@ test('ogni risorsa Gdpr con un interessato passa dalla restrizione, o e dichiara
 
     $aperte = [];
     foreach ($resources as $resource) {
+        Assert::assertIsString($resource);
         $name = basename($resource, '.php');
         if (array_key_exists($name, GDPR_RISORSE_SENZA_INTERESSATO)) {
             continue;

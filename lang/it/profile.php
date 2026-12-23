@@ -126,11 +126,6 @@ return [
         'delete' => [
             'label' => 'Elimina profilo',
         ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
-            'label' => 'logout',
-        ],
         'profile' => [
             'label' => 'profile',
         ],

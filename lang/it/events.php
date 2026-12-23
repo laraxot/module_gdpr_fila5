@@ -13,24 +13,6 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
-<<<<<<< .merge_file_aiLgde
-    ],
-    'actions' => [
-        'create' => [
-            'label' => 'Crea',
-        ],
-        'layout' => [
-            'label' => 'Layout',
-        ],
-        'view' => [
-            'label' => 'Visualizza',
-        ],
-        'edit' => [
-            'label' => 'Modifica',
-        ],
-        'delete' => [
-            'label' => 'Elimina',
-=======
         'action' => [
             'label' => 'Azione',
         ],
@@ -64,7 +46,6 @@ return [
         ],
         'delete' => [
             'label' => 'delete',
->>>>>>> .merge_file_hk6lnD
         ],
     ],
 ];

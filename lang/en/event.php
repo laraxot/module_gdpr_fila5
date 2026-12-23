@@ -52,31 +52,22 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Toggle Columns',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Toggle Columns',
         ],
         'reorderRecords' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Reorder',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Reorder',
         ],
         'resetFilters' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Reset filters',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Reset filters',
         ],
         'applyFilters' => [
             'label' => 'Apply filters',
@@ -112,7 +103,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_bXAslH
     'actions' => [
         'create' => [
             'label' => 'Create event',
@@ -157,6 +147,4 @@ return [
             'label' => 'Cancel',
         ],
     ],
-=======
->>>>>>> .merge_file_UOZ0Ad
 ];

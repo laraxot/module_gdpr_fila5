@@ -75,7 +75,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_QvqOMx
     'actions' => [
         'create' => [
             'label' => 'Create profile',
@@ -91,6 +90,4 @@ return [
             'icon' => 'logout',
         ],
     ],
-=======
->>>>>>> .merge_file_FS5cSp
 ];

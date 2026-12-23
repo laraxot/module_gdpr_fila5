@@ -8,20 +8,12 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Models;
 
-use Illuminate\Contracts\Encryption\DecryptException;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 use Modules\Xot\Contracts\ProfileContract;
-use Safe\Exceptions\JsonException;
 
-<<<<<<< .merge_file_HEkAUO
-=======
-use function Safe\json_decode;
-use function Safe\json_encode;
-
->>>>>>> .merge_file_qJDkMO
 /**
  * Modules\Gdpr\Models\Event.
  *
@@ -175,7 +167,6 @@ class Event extends BaseModel
         return $this->belongsTo(Consent::class);
     }
 
-<<<<<<< .merge_file_HEkAUO
     /**
      * IP e contenuto dell'evento sono dati personali: cifrati nel database, in chiaro sul modello.
      * Prima c'erano solo mutator (Crypt::encrypt) senza accessor: in lettura arrivava il testo cifrato.
@@ -183,61 +174,10 @@ class Event extends BaseModel
      * @return array<string, string>
      */
     protected function casts(): array
-=======
-    public function setPayloadAttribute(?string $value): void
-    {
-        $this->attributes['payload'] = Crypt::encrypt(json_encode($value, JSON_THROW_ON_ERROR));
-    }
-
-    /** Inverso di setPayloadAttribute: decifra e restituisce il testo salvato (di solito JSON). */
-    public function getPayloadAttribute(?string $value): ?string
-    {
-        if ($value === null || $value === '') {
-            return $value;
-        }
-
-        try {
-            $decrypted = Crypt::decrypt($value);
-        } catch (DecryptException) {
-            return $value;
-        }
-        if (! is_string($decrypted)) {
-            return null;
-        }
-        try {
-            $decoded = json_decode($decrypted, true);
-        } catch (JsonException) {
-            return $decrypted;
-        }
-
-        return is_string($decoded) ? $decoded : $decrypted;
-    }
-
-    public function setIpAttribute(?string $value): void
->>>>>>> .merge_file_qJDkMO
     {
         return array_merge(parent::casts(), [
             'ip' => 'encrypted',
             'payload' => 'encrypted',
         ]);
-    }
-
-    /**
-     * L'indirizzo si salva cifrato: senza questo accessor il pannello (elenco e dettaglio eventi) mostrava il testo
-     * cifrato. Un valore non decifrabile (chiave cambiata, riga vecchia in chiaro) si mostra com'e'.
-     */
-    public function getIpAttribute(?string $value): ?string
-    {
-        if ($value === null || $value === '') {
-            return $value;
-        }
-
-        try {
-            $decrypted = Crypt::decrypt($value);
-        } catch (DecryptException) {
-            return $value;
-        }
-
-        return is_string($decrypted) ? $decrypted : null;
     }
 }

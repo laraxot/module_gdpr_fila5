@@ -61,8 +61,6 @@ class SaveGdprConsentsAction
                 continue;
             }
             $treatment = Treatment::query()->firstOrCreate(['name' => $treatmentName], $defaults);
-<<<<<<< .merge_file_FFJrGW
-=======
             // Un trattamento gia' in tabella ma senza versione (creato a mano o da un vecchio seeder) lascerebbe la prova
             // senza `document_version`: vale quella di partenza, salvata anche sul trattamento.
             $version = app(SafeStringCastAction::class)->execute($treatment->getAttribute('documentVersion'));
@@ -70,7 +68,6 @@ class SaveGdprConsentsAction
                 $version = (string) $defaults['documentVersion'];
                 $treatment->forceFill(['documentVersion' => $version])->save();
             }
->>>>>>> .merge_file_g1sr2t
 
             Consent::query()->create([
                 'user_id' => $user->id,
@@ -86,11 +83,7 @@ class SaveGdprConsentsAction
                 'user_agent' => $userAgent,
                 // quale testo ha accettato: senza versione non si dimostra cosa e' stato accettato
                 'metadata' => [
-<<<<<<< .merge_file_FFJrGW
-                    'document_version' => app(SafeStringCastAction::class)->execute($treatment->getAttribute('documentVersion')),
-=======
                     'document_version' => $version,
->>>>>>> .merge_file_g1sr2t
                     'document_url' => $treatment->getAttribute('documentUrl'),
                     'locale' => app()->getLocale(),
                 ],

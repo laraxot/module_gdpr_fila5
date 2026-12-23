@@ -23,27 +23,16 @@ use Modules\Xot\Datas\XotData;
  * @property string $user_type
  * @property string|null $user_id
  * @property string|null $type
-<<<<<<< .merge_file_PlKXnZ
- * @property Carbon|null $accepted_at
- * @property Carbon|null $revoked_at
- * @property string|null $revoked_ip_address
- * @property array<string, mixed>|null $metadata
- * @property string|null $ip_address
- * @property string|null $user_agent
  * @property Carbon|null $created_at
  * @property Carbon|null $updated_at
- * @property string|null $updated_by
- * @property string|null $created_by
- * @property Carbon|null $deleted_at
- * @property string|null $deleted_by
-=======
- * @property string|null $accepted_at
- * @property string|null $revoked_at
+ * @property Carbon|null $accepted_at
+ * @property Carbon|null $revoked_at
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
  * @property string|null $ip_address
  * @property string|null $revoked_ip_address
  * @property string|null $user_agent
  * @property array<string, mixed>|null $metadata
->>>>>>> .merge_file_0kekrZ
  * @property ProfileContract|null $creator
  * @property ProfileContract|null $updater
  * @property ProfileContract|null $deleter
@@ -53,8 +42,6 @@ use Modules\Xot\Datas\XotData;
  * @method static Builder<static>|Consent newModelQuery()
  * @method static Builder<static>|Consent newQuery()
  * @method static Builder<static>|Consent query()
-<<<<<<< .merge_file_PlKXnZ
-=======
  * @method static Builder<static>|Consent whereAcceptedAt($value)
  * @method static Builder<static>|Consent whereCreatedAt($value)
  * @method static Builder<static>|Consent whereCreatedBy($value)
@@ -71,7 +58,6 @@ use Modules\Xot\Datas\XotData;
  * @method static Builder<static>|Consent whereIpAddress($value)
  * @method static Builder<static>|Consent whereUserAgent($value)
  * @method static \Modules\Gdpr\Database\Factories\ConsentFactory factory($count = null, $state = [])
->>>>>>> .merge_file_0kekrZ
  *
  * @mixin \Eloquent
  */

@@ -10,10 +10,7 @@ discussions: []
 module: theme
 topic: source
 canonical: ../../../../../Themes/docs/shared-components/source.md
-<<<<<<< .merge_file_Zn5JOh
 status: stub
-=======
->>>>>>> .merge_file_FuLfdu
 ---
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/source.md

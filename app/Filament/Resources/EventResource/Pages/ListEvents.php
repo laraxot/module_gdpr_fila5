@@ -11,9 +11,6 @@ class ListEvents extends XotBaseListRecords
 {
     protected static string $resource = EventResource::class;
 
-<<<<<<< .merge_file_Jx9RNF
-    // Le colonne stanno nella classe Tables della Resource (la copia qui la scavalcava, con colonne piu' vecchie)
-=======
     /*
      * Qui NON si dichiarano gli hook di tabella. `XotBaseListRecords` dichiara
      * `getTableColumns`, `getTableActions`, `getTableFilters` e `getTableBulkActions`, tutti
@@ -24,5 +21,4 @@ class ListEvents extends XotBaseListRecords
      * semplicemente non veniva mai letto. Le colonne scritte in questa pagina sono finite
      * nella classe `*Table`, dove vengono rese (#297).
      */
->>>>>>> .merge_file_lyODup
 }

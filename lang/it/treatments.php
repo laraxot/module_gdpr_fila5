@@ -14,24 +14,6 @@ return [
             'label' => 'Creato il',
         ],
         'active' => [
-<<<<<<< .merge_file_7p9hOw
-            'label' => 'active',
-        ],
-        'required' => [
-            'label' => 'required',
-        ],
-        'documentVersion' => [
-            'label' => 'documentVersion',
-        ],
-        'documentUrl' => [
-            'label' => 'documentUrl',
-        ],
-        'weight' => [
-            'label' => 'weight',
-        ],
-        'updated_at' => [
-            'label' => 'updated_at',
-=======
             'label' => 'Attivo',
         ],
         'required' => [
@@ -48,15 +30,12 @@ return [
         ],
         'updated_at' => [
             'label' => 'Aggiornato il',
->>>>>>> .merge_file_MiOL30
         ],
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-<<<<<<< .merge_file_7p9hOw
-=======
             'label' => 'delete',
         ],
         'create' => [
@@ -70,7 +49,6 @@ return [
         ],
         'edit' => [
             'label' => 'edit',
->>>>>>> .merge_file_MiOL30
         ],
     ],
 ];

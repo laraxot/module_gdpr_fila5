@@ -9,8 +9,8 @@ use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\DB;
 use Modules\Gdpr\Providers\GdprServiceProvider;
+use Modules\User\Models\User;
 use Modules\User\Providers\UserServiceProvider;
-use Modules\Xot\Datas\XotData;
 use Modules\Xot\Tests\XotBaseTestCase;
 use PHPUnit\Framework\Assert;
 
@@ -30,19 +30,8 @@ abstract class TestCase extends XotBaseTestCase
 
     public static ?self $currentTest = null;
 
-<<<<<<< .merge_file_h76E9Q
-    /**
-     * Connessioni su cui ogni test apre (e annulla) una transazione. Prima c'era solo `sqlite`, ma i modelli Gdpr scrivono
-     * su `gdpr` e gli utenti su `user` (MySQL nei progetti): le righe dei test restavano nel database condiviso e al giro
-     * dopo i nomi unici dei trattamenti andavano in "Duplicate entry". Vedi connectionsToTransact().
-     *
-     * @var list<string>
-     */
-    protected $connectionsToTransact = ['gdpr', 'mysql', 'user', 'sqlite'];
-=======
     /** @var list<string> */
-    protected $connectionsToTransact = ['sqlite', 'mysql', 'user'];
->>>>>>> .merge_file_O4B8rw
+    protected $connectionsToTransact = ['gdpr', 'sqlite', 'mysql', 'user'];
 
     protected function setUp(): void
     {
@@ -52,18 +41,7 @@ abstract class TestCase extends XotBaseTestCase
 
         self::$currentTest = $this;
 
-<<<<<<< .merge_file_h76E9Q
-        config(['auth.providers.users.model' => XotData::make()->getUserClass()]);
-    }
-
-    protected function tearDown(): void
-    {
-        self::$currentTest = null;
-
-        parent::tearDown();
-=======
         config(['auth.providers.users.model' => User::class]);
->>>>>>> .merge_file_O4B8rw
     }
 
     protected function tearDown(): void

@@ -76,7 +76,6 @@ return [
             'description' => '',
         ],
         'active' => [
-<<<<<<< .merge_file_tQ8iJA
             'label' => 'Active',
         ],
         'required' => [
@@ -96,27 +95,6 @@ return [
         ],
         'updated_at' => [
             'label' => 'Aggiornato il',
-=======
-            'label' => 'active',
-        ],
-        'required' => [
-            'label' => 'required',
-        ],
-        'documentVersion' => [
-            'label' => 'documentVersion',
-        ],
-        'documentUrl' => [
-            'label' => 'documentUrl',
-        ],
-        'weight' => [
-            'label' => 'weight',
-        ],
-        'created_at' => [
-            'label' => 'created_at',
-        ],
-        'updated_at' => [
-            'label' => 'updated_at',
->>>>>>> .merge_file_houN7S
         ],
     ],
     'legal_bases' => [
@@ -138,30 +116,6 @@ return [
         ],
         'delete' => [
             'label' => 'Elimina trattamento',
-        ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
-            'label' => 'logout',
-        ],
-        'profile' => [
-            'icon' => 'profile',
-            'label' => 'profile',
-        ],
-        'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
-        ],
-        'openColumnManager' => [
-            'label' => 'openColumnManager',
-        ],
-        'resetColumnManager' => [
-            'label' => 'resetColumnManager',
-        ],
-        'createAnother' => [
-            'label' => 'createAnother',
-        ],
-        'cancel' => [
-            'label' => 'cancel',
         ],
         'logout' => [
             'tooltip' => '',

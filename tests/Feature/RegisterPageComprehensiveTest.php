@@ -52,21 +52,13 @@ it('returns 200 for German registration page', function (): void {
 });
 
 it('returns 200 for French registration page', function (): void {
-<<<<<<< .merge_file_qT5tpB
-    gdprSkipUnlessLocale('fr');
-=======
     gdprSkipUnlessLocaleSupported('fr');
->>>>>>> .merge_file_aUp4EX
     $response = gdprGet('/fr/auth/register');
     $response->assertStatus(200);
 });
 
 it('returns 200 for Russian registration page', function (): void {
-<<<<<<< .merge_file_qT5tpB
-    gdprSkipUnlessLocale('ru');
-=======
     gdprSkipUnlessLocaleSupported('ru');
->>>>>>> .merge_file_aUp4EX
     $response = gdprGet('/ru/auth/register');
     $response->assertStatus(200);
 });
@@ -87,79 +79,6 @@ it('redirects authenticated users away from registration', function (): void {
 // (Modules/Gdpr/docs/register-widget-copy-ownership.md).
 // ---------------------------------------------------------------------------
 
-<<<<<<< .merge_file_qT5tpB
-it('displays correct English title on registration page', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('Start Your Pizza Journey', false);
-});
-
-it('displays English CTA title', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('Create Your FREE Account', false);
-});
-
-it('displays English form trust notice', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('No credit card required', false);
-});
-
-it('displays English terms notice', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('Terms and Privacy Policy', false);
-});
-
-it('displays English benefits section', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('Developer Community', false);
-    $response->assertSee('Tutorials', false);
-    $response->assertSee('Networking', false);
-});
-
-it('displays English social proof', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-    $response = gdprGet('/en/auth/register');
-    $response->assertSee('Join', false);
-    $response->assertSee('developers', false);
-});
-
-// ---------------------------------------------------------------------------
-// Italian Page Content Tests
-// ---------------------------------------------------------------------------
-
-it('displays correct Italian title on registration page', function (): void {
-    gdprSkipUnlessPageShows('/it/auth/register', 'Pizza');
-    $response = gdprGet('/it/auth/register');
-    $response->assertSee('Pizza Revolution', false);
-});
-
-it('displays Italian CTA title', function (): void {
-    gdprSkipUnlessPageShows('/it/auth/register', 'Pizza');
-    $response = gdprGet('/it/auth/register');
-    $response->assertSee('account gratuito', false);
-});
-
-it('displays Italian form trust notice', function (): void {
-    gdprSkipUnlessPageShows('/it/auth/register', 'Pizza');
-    $response = gdprGet('/it/auth/register');
-    $response->assertSee('Nessuna carta', false);
-});
-
-it('displays Italian terms notice', function (): void {
-    $response = gdprGet('/it/auth/register');
-    $response->assertSee('Termini', false);
-});
-
-it('displays Italian benefits section', function (): void {
-    gdprSkipUnlessPageShows('/it/auth/register', 'Pizza');
-    $response = gdprGet('/it/auth/register');
-    $response->assertSee('Community', false);
-});
-=======
 it('displays the field labels of the registration form', function (string $locale): void {
     gdprSkipUnlessLocaleSupported($locale);
     app()->setLocale($locale);
@@ -179,7 +98,6 @@ it('displays the consent texts of the registration form', function (string $loca
     $response->assertSee(__('gdpr::register.consents.terms_label'));
     $response->assertSee(__('gdpr::register.consents.marketing_label'));
 })->with(['en', 'it', 'de', 'es']);
->>>>>>> .merge_file_aUp4EX
 
 // ---------------------------------------------------------------------------
 // Form Fields Tests
@@ -232,11 +150,7 @@ it('displays marketing consent checkbox', function (): void {
 });
 
 it('displays GDPR sections', function (): void {
-<<<<<<< .merge_file_qT5tpB
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
-=======
     app()->setLocale('en');
->>>>>>> .merge_file_aUp4EX
     $response = gdprGet('/en/auth/register');
     $response->assertSee(__('gdpr::register.fields.first_name.label'));
     $response->assertSee(__('gdpr::register.fields.email.label'));

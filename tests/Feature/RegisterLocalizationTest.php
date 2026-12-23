@@ -187,22 +187,14 @@ it('detects German locale from URL', function (): void {
 });
 
 it('detects French locale from URL', function (): void {
-<<<<<<< .merge_file_6dQJOB
-    gdprSkipUnlessLocale('fr');
-=======
     gdprSkipUnlessLocaleSupported('fr');
->>>>>>> .merge_file_EiHLQf
     $response = gdprGet('/fr/auth/register');
     $response->assertSee('lang="fr"', false);
     $response->assertStatus(200);
 });
 
 it('detects Russian locale from URL', function (): void {
-<<<<<<< .merge_file_6dQJOB
-    gdprSkipUnlessLocale('ru');
-=======
     gdprSkipUnlessLocaleSupported('ru');
->>>>>>> .merge_file_EiHLQf
     $response = gdprGet('/ru/auth/register');
     $response->assertSee('lang="ru"', false);
     $response->assertStatus(200);

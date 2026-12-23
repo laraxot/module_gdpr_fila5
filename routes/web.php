@@ -14,9 +14,5 @@ use Modules\Xot\Http\Middleware\EnsureMultiFactorChallengePassedMiddleware;
 // SSO non deve poterla eseguire saltando il secondo fattore obbligatorio.
 Route::match(['get', 'post'], '/{lang}/account/delete', [DeleteAccountAction::class, '__invoke'])
     ->where('lang', '[a-z]{2}')
-<<<<<<< .merge_file_rVS0DJ
-    ->middleware('auth')
-=======
     ->middleware(['auth', EnsureMultiFactorChallengePassedMiddleware::class])
->>>>>>> .merge_file_gh9JTZ
     ->name('account.delete');

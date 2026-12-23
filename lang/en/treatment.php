@@ -105,7 +105,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_TeP7cb
     'actions' => [
         'create' => [
             'label' => 'Create treatment',
@@ -154,6 +153,4 @@ return [
             'label' => 'Cancel',
         ],
     ],
-=======
->>>>>>> .merge_file_DTaAIw
 ];

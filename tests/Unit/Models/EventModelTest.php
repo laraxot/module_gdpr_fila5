@@ -51,7 +51,6 @@ test('event_is_uuid', function (): void {
     Assert::assertArrayHasKey(HasUuids::class, $traits);
 });
 
-<<<<<<< .merge_file_ajPm6X
 test('event_encrypts_ip_and_payload_in_the_database_and_reads_them_in_clear', function (): void {
     $event = Event::create([
         'subject_id' => 'subject-'.uniqid(),
@@ -67,16 +66,4 @@ test('event_encrypts_ip_and_payload_in_the_database_and_reads_them_in_clear', fu
     $fresh = Event::query()->findOrFail($event->id);
     Assert::assertSame('203.0.113.7', $fresh->ip);
     Assert::assertSame('{"consent":"marketing"}', $fresh->payload);
-=======
-test('event_has_set_payload_attribute', function (): void {
-    $event = new Event;
-
-    Assert::assertTrue((new \ReflectionClass($event))->hasMethod('setPayloadAttribute'));
-});
-
-test('event_has_set_ip_attribute', function (): void {
-    $event = new Event;
-
-    Assert::assertTrue((new \ReflectionClass($event))->hasMethod('setIpAttribute'));
->>>>>>> .merge_file_JU8TpP
 });

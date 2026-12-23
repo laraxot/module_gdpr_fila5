@@ -52,47 +52,31 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'ToggleColumns',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'ToggleColumns',
         ],
         'reorderRecords' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Riordina',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Riordina',
         ],
         'resetFilters' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Azzera filtri',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Azzera filtri',
         ],
         'applyFilters' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Applica filtri',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Applica filtri',
         ],
         'treatment_id' => [
-<<<<<<< .merge_file_7vq8H3
             'label' => 'Treatment id',
-=======
-            'label' => 'treatment_id',
->>>>>>> .merge_file_ZleRDH
         ],
         'consent' => [
             'id' => [
@@ -100,7 +84,6 @@ return [
             ],
         ],
         'subject_id' => [
-<<<<<<< .merge_file_7vq8H3
             'label' => 'Subject id',
         ],
         'ip' => [
@@ -114,21 +97,6 @@ return [
         ],
         'updated_at' => [
             'label' => 'Aggiornato il',
-=======
-            'label' => 'subject_id',
-        ],
-        'ip' => [
-            'label' => 'ip',
-        ],
-        'action' => [
-            'label' => 'action',
-        ],
-        'created_at' => [
-            'label' => 'created_at',
-        ],
-        'updated_at' => [
-            'label' => 'updated_at',
->>>>>>> .merge_file_ZleRDH
         ],
     ],
     'event_types' => [
@@ -151,10 +119,10 @@ return [
             'label' => 'Elimina evento',
         ],
         'profile' => [
-            'label' => 'profile',
+            'label' => 'Profilo',
         ],
         'logout' => [
-            'label' => 'logout',
+            'label' => 'Esci',
         ],
         'applyFilters' => [
             'label' => 'Applica filtri',
@@ -176,12 +144,6 @@ return [
         ],
         'reorderRecords' => [
             'label' => 'Riordina',
-        ],
-        'profile' => [
-            'label' => 'Profilo',
-        ],
-        'logout' => [
-            'label' => 'Esci',
         ],
         'createAnother' => [
             'label' => 'Crea e aggiungi un altro',

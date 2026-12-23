@@ -30,34 +30,25 @@ return [
     ],
     'fields' => [
         'first_name' => [
-<<<<<<< .merge_file_zEhcUW
+            'tooltip' => '',
             'label' => 'First name',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
-            'tooltip' => '',
         ],
         'last_name' => [
+            'tooltip' => '',
             'label' => 'Last name',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
-            'tooltip' => '',
         ],
         'email' => [
+            'tooltip' => '',
             'label' => 'Email',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
-=======
-            'tooltip' => '',
-        ],
-        'last_name' => [
-            'tooltip' => '',
-        ],
-        'email' => [
->>>>>>> .merge_file_hQis3I
-            'tooltip' => '',
         ],
         'password' => [
             'tooltip' => '',
@@ -84,17 +75,14 @@ return [
             'tooltip' => '',
         ],
         'third_party_consent' => [
-<<<<<<< .merge_file_zEhcUW
-            'label' => 'third_party_consent',
-            'placeholder' => 'third_party_consent',
+            'tooltip' => '',
             'helper_text' => 'third_party_consent',
             'description' => '',
-            'tooltip' => '',
+            'label' => 'third_party_consent',
+            'placeholder' => 'third_party_consent',
         ],
         'already_registered' => [
             'label' => '',
-=======
->>>>>>> .merge_file_hQis3I
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -111,7 +99,6 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_zEhcUW
     'actions' => [
         'hidePassword' => [
             'tooltip' => 'Hide password',
@@ -124,6 +111,4 @@ return [
             'label' => 'Show password',
         ],
     ],
-=======
->>>>>>> .merge_file_hQis3I
 ];

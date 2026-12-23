@@ -91,19 +91,6 @@ class RegisterWidget extends XotBaseWidget
      * @return array<string, string>
      */
     protected function validationAttributes(): array
-<<<<<<< .merge_file_IgS5SD
-    {
-        $attributes = [];
-        foreach (['first_name', 'last_name', 'email', 'password', 'password_confirmation'] as $field) {
-            $attributes[$field] = __('gdpr::register.fields.'.$field.'.label');
-        }
-
-        return $attributes;
-    }
-
-    public static function canView(): bool
-=======
->>>>>>> .merge_file_UrMbqN
     {
         $attributes = [];
         foreach (['first_name', 'last_name', 'email', 'password', 'password_confirmation'] as $field) {

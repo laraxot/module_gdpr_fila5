@@ -12,10 +12,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
-use Illuminate\Support\Facades\Crypt;
 use Modules\Xot\Contracts\ProfileContract;
-
-use function Safe\json_encode;
 
 /**
  * Modules\Gdpr\Models\Event.
@@ -154,6 +151,7 @@ class Event extends BaseModel
         'treatment_id',
         'consent_id',
         'subject_id',
+        'ip',
         'payload',
     ];
 
@@ -167,13 +165,17 @@ class Event extends BaseModel
         return $this->belongsTo(Consent::class);
     }
 
-    public function setPayloadAttribute(?string $value): void
+    /**
+     * IP e contenuto dell'evento sono dati personali: cifrati nel database, in chiaro sul modello.
+     * Prima c'erano solo mutator (Crypt::encrypt) senza accessor: in lettura arrivava il testo cifrato.
+     *
+     * @return array<string, string>
+     */
+    protected function casts(): array
     {
-        $this->attributes['payload'] = Crypt::encrypt(json_encode($value, JSON_THROW_ON_ERROR));
-    }
-
-    public function setIpAttribute(?string $value): void
-    {
-        $this->attributes['ip'] = Crypt::encrypt($value);
+        return array_merge(parent::casts(), [
+            'ip' => 'encrypted',
+            'payload' => 'encrypted',
+        ]);
     }
 }

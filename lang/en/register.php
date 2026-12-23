@@ -113,6 +113,7 @@ return [
         'privacy_policy' => 'I have read and accept the privacy policy',
         'terms' => 'I accept the terms and conditions of use',
         'marketing' => 'I would like to receive marketing communications (optional)',
+        'privacy_policy_required' => 'You must accept the privacy policy',
     ],
     'actions' => [
         'read_privacy_policy' => 'Read privacy policy',
@@ -157,6 +158,8 @@ return [
         'group' => 'Missing Group',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
+        'name' => 'Register',
+        'plural' => 'Register',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',

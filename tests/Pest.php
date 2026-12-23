@@ -4,18 +4,14 @@ declare(strict_types=1);
 
 /*
  * Bootstrap Pest — modulo Gdpr.
- * Il binding a \Modules\Gdpr\Tests\TestCase e' fatto solo qui sotto: i file test NON devono
- * dichiarare uses(TestCase::class) (altrimenti Pest\Exceptions\TestCaseAlreadyInUse).
- * Per estendere si usa l'API idiomatica di Pest — `pest()->extend(...)`, in fondo
- * a questo file — senza nessuna annotazione di soppressione: con
- * `pestphp/pest-plugin-phpstan 5.2.0` installato, `method.internalClass` non
- * viene piu' segnalato. Misurato il 2026-08-25 su tutti i bootstrap dei moduli:
- * `phpstan analyse Modules/<Modulo>/tests/Pest.php` = 0 errori.
- * Se ricomparisse, verificare che il plugin sia ancora caricato da
- * `phpstan/extension-installer`, non reintrodurre il divieto.
- * Vedi story XOT-5.41 e ROOT-17.6.
+ *
+ * Questo file NON viene caricato: Pest legge `Pest.php` solo dalla cartella `tests/` della root. Per questo il
+ * `pest()->extend(...)->in(...)` che c'era qui non legava nessun test al TestCase e 36 file su 38 giravano senza
+ * applicazione Laravel ("A facade root has not been set"), vedi issue #244.
+ *
+ * Regole:
+ * - ogni file di test dichiara `uses(\Modules\Gdpr\Tests\TestCase::class);` (come User e Predict);
+ * - gli helper (`gdprGet()`, `gdprSkipUnlessPageShows()`, ...) stanno in `PestHelpers.php`, caricato da composer
+ *   (`autoload-dev.files` di `Modules/Gdpr/composer.json`);
+ * - niente `pest()->extend()`/`uses()->in()` qui: sarebbe codice morto.
  */
-require_once __DIR__.'/PestHelpers.php';
-require_once __DIR__.'/PestStubs.php';
-
-pest()->extend(Modules\Gdpr\Tests\TestCase::class)->in(__DIR__.'/Unit', __DIR__.'/Feature');

@@ -63,6 +63,12 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'reorderRecords' => [
+            'label' => 'Reorder',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
     ],
     'preferences' => [
         'communication' => 'Preferenze Comunicazione',
@@ -72,5 +78,18 @@ return [
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
     'actions' => [
+        'create' => [
+            'label' => 'Create profile',
+        ],
+        'edit' => [
+            'label' => 'Edit profile',
+        ],
+        'delete' => [
+            'label' => 'Delete profile',
+        ],
+        'logout' => [
+            'tooltip' => '',
+            'icon' => 'logout',
+        ],
     ],
 ];

@@ -50,4 +50,16 @@ return [
     'policy_external_title' => 'Mappe e servizi esterni',
     'policy_external_text' => 'Per mostrare le mappe e cercare gli indirizzi, il tuo browser contatta direttamente OpenStreetMap. Queste richieste non impostano cookie, ma il servizio riceve il tuo indirizzo IP.',
     'policy_privacy_link' => 'Leggi anche l\'informativa privacy',
+
+    // Chiavi della vista del pacchetto (resources/views/vendor/cookie-consent): il pacchetto non ha l'italiano
+    'alert_title' => 'Questo sito usa i cookie',
+    'alert_text' => 'Scegliendo "Accetta tutti" acconsenti all\'uso dei cookie che ci aiutano a offrirti un\'esperienza migliore e ad analizzare l\'uso del sito. Con "Personalizza" puoi scegliere quali cookie consentire. Solo i cookie tecnici sono necessari al funzionamento del sito e non si possono rifiutare.',
+    'alert_essentials_only' => 'Accetta solo i cookie necessari',
+    'alert_essential_only' => 'Accetta solo i cookie necessari',
+    'setting_functional' => 'Cookie funzionali',
+    'setting_functional_text' => 'servono per funzioni specifiche del sito. Senza, alcune funzioni potrebbero non essere disponibili.',
+    'settings_cancel' => 'Annulla',
+    'filament' => [
+        'settings_text' => 'Il nostro sito salva quattro tipi di cookie. Puoi scegliere in qualsiasi momento quali accettare e quali rifiutare. Leggi di più su cosa sono i cookie e quali salviamo nella nostra <x-filament::link href=":policyUrl" target="_blank" rel="noopener noreferrer">cookie policy</x-filament::link>.',
+    ],
 ];

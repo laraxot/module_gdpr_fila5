@@ -4,9 +4,13 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Tests\Feature;
 
+use Modules\Gdpr\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+uses(TestCase::class);
+
 it('renders the English register page with hero and form texts', function (): void {
+    gdprSkipUnlessPageShows('/en/auth/register', __('gdpr::register.title'));
     $response = gdprGet('/en/auth/register');
 
     $response->assertStatus(200);

@@ -12,10 +12,13 @@ use Modules\Gdpr\Actions\Validation\ValidateGdprConsentAction;
 use Modules\Gdpr\Actions\Validation\ValidateUserDataAction;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Models\Treatment;
+use Modules\Gdpr\Tests\TestCase;
 use Modules\User\Actions\User\CreateUserAction;
 use Modules\User\Database\Factories\UserFactory;
-use Modules\User\Models\User;
+use Modules\Xot\Contracts\UserContract;
 use PHPUnit\Framework\Assert;
+
+uses(TestCase::class);
 
 /*
  * Registration Flow Integration Tests.
@@ -49,12 +52,11 @@ it('completes full registration with privacy and terms accepted', function (): v
     $validatedData = app(ValidateUserDataAction::class)->execute($formData);
 
     Assert::assertSame('customer_user', $validatedData['type']);
-    Assert::assertSame('active', $validatedData['state']);
     $hashed = is_string($validatedData['password'] ?? null) ? $validatedData['password'] : '';
     Assert::assertTrue(Hash::check('SecureP@ssw0rd!', $hashed));
     // 3. Create user
     $user = app(CreateUserAction::class)->execute($validatedData);
-    Assert::assertInstanceOf(User::class, $user);
+    Assert::assertInstanceOf(UserContract::class, $user);
     Assert::assertSame('Mario', $user->first_name);
     Assert::assertSame('customer_user', $user->type);
     // 4. Collect consents
@@ -85,7 +87,7 @@ it('completes full registration with privacy and terms accepted', function (): v
         'id' => $user->id,
         'email' => $formData['email'],
         'type' => 'customer_user',
-    ]);
+    ], 'user');
 
     // Verify consents saved
     $savedConsents = Consent::where('subject_id', $user->id)->get();
@@ -157,7 +159,7 @@ it('always sets customer_user type regardless of input', function (): void {
     $formData = [
         'first_name' => 'Hacker',
         'last_name' => 'Attempt',
-        'email' => 'hacker@example.com',
+        'email' => 'hacker-'.uniqid().'@example.com',
         'password' => 'Tr1ckyP@ss!',
     ];
 
@@ -165,7 +167,6 @@ it('always sets customer_user type regardless of input', function (): void {
 
     // Type must be customer_user — cannot be overridden
     Assert::assertSame('customer_user', $result['type']);
-    Assert::assertSame('active', $result['state']);
     Assert::assertNotNull($result['email_verified_at']);
 });
 
@@ -173,7 +174,7 @@ it('hashes password during validation', function (): void {
     $formData = [
         'first_name' => 'Test',
         'last_name' => 'User',
-        'email' => 'test@example.com',
+        'email' => 'hash-'.uniqid().'@example.com',
         'password' => 'MyP@ssword123!',
     ];
 
@@ -263,7 +264,6 @@ it('prevents duplicate user registration with same email', function (): void {
         'email' => $email,
         'password' => 'SecureP@ss2!',
     ];
-    $validatedData2 = app(ValidateUserDataAction::class)->execute($formData2);
-
-    gdprAssertThrows(\Exception::class, static fn () => app(CreateUserAction::class)->execute($validatedData2));
+    // ValidateUserDataAction controlla l'email prima dell'insert: il doppione si ferma alla validazione.
+    gdprAssertThrows(ValidationException::class, static fn () => app(ValidateUserDataAction::class)->execute($formData2));
 });

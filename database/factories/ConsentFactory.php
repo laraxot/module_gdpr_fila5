@@ -6,6 +6,7 @@ namespace Modules\Gdpr\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Modules\Gdpr\Models\Consent;
+use Modules\Xot\Datas\XotData;
 
 /**
  * @extends Factory<Consent>
@@ -26,11 +27,14 @@ class ConsentFactory extends Factory
      */
     public function definition(): array
     {
+        $userId = fake()->uuid();
+
         return [
-            'subject_id' => fake()->uuid(),
-            'subject_type' => 'Modules\User\Models\User',
-            'consent_type' => 'privacy_policy',
-            'accepted' => true,
+            'user_id' => $userId,
+            'user_type' => XotData::make()->getUserClass(),
+            'subject_id' => $userId,
+            'type' => 'privacy_policy',
+            'accepted_at' => now(),
             'ip_address' => '127.0.0.1',
             'user_agent' => fake()->userAgent(),
         ];

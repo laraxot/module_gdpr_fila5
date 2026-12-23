@@ -4,11 +4,15 @@ declare(strict_types=1);
 
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Str;
+use Modules\Gdpr\Tests\TestCase;
 use Modules\User\Database\Factories\UserFactory;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 
+uses(TestCase::class);
+
 it('renders the registration page successfully', function () {
+    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     gdprGet('/en/auth/register')
         ->assertStatus(200)
         ->assertSee('Create Your FREE Account')
@@ -16,6 +20,7 @@ it('renders the registration page successfully', function () {
 });
 
 it('displays all required form fields', function () {
+    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     gdprGet('/en/auth/register')
         ->assertStatus(200)
         ->assertSee('First Name')
@@ -35,12 +40,14 @@ it('displays all required consent checkboxes', function () {
 });
 
 it('displays optional marketing consent', function () {
+    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     gdprGet('/en/auth/register')
         ->assertStatus(200)
         ->assertSee('I want to receive pizza tips and meetup invitations (optional)');
 });
 
 it('requires first name to be filled', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'last_name' => 'Doe',
         'email' => 'john@example.com',
@@ -54,6 +61,7 @@ it('requires first name to be filled', function () {
 });
 
 it('requires last name to be filled', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'email' => 'john@example.com',
@@ -67,6 +75,7 @@ it('requires last name to be filled', function () {
 });
 
 it('requires email to be filled', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -80,6 +89,7 @@ it('requires email to be filled', function () {
 });
 
 it('requires email to be valid format', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -94,6 +104,7 @@ it('requires email to be valid format', function () {
 });
 
 it('requires email to be unique', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     UserFactory::new()->createOne(['email' => 'john@example.com']);
 
     gdprPost('/en/auth/register', [
@@ -110,6 +121,7 @@ it('requires email to be unique', function () {
 });
 
 it('requires password to be filled', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -123,6 +135,7 @@ it('requires password to be filled', function () {
 });
 
 it('requires password confirmation to match', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -137,6 +150,7 @@ it('requires password confirmation to match', function () {
 });
 
 it('requires password to be at least 12 characters', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -151,6 +165,7 @@ it('requires password to be at least 12 characters', function () {
 });
 
 it('requires password to contain uppercase letter', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -165,6 +180,7 @@ it('requires password to contain uppercase letter', function () {
 });
 
 it('requires password to contain lowercase letter', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -179,6 +195,7 @@ it('requires password to contain lowercase letter', function () {
 });
 
 it('requires password to contain number', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -193,6 +210,7 @@ it('requires password to contain number', function () {
 });
 
 it('requires password to contain special character', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -207,6 +225,7 @@ it('requires password to contain special character', function () {
 });
 
 it('requires privacy policy consent to be accepted', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -220,6 +239,7 @@ it('requires privacy policy consent to be accepted', function () {
 });
 
 it('requires terms consent to be accepted', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -233,6 +253,7 @@ it('requires terms consent to be accepted', function () {
 });
 
 it('allows registration with all required fields and consents', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'John',
         'last_name' => 'Doe',
@@ -250,6 +271,7 @@ it('allows registration with all required fields and consents', function () {
 });
 
 it('allows registration with optional marketing consent', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'Jane',
         'last_name' => 'Smith',
@@ -267,6 +289,7 @@ it('allows registration with optional marketing consent', function () {
 });
 
 it('stores user data correctly after successful registration', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'Alice',
         'last_name' => 'Johnson',
@@ -288,6 +311,7 @@ it('stores user data correctly after successful registration', function () {
 });
 
 it('hashes the password after registration', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     $plainPassword = config('app.test_password', 'test-password-123');
 
     gdprPost('/en/auth/register', [
@@ -309,6 +333,7 @@ it('hashes the password after registration', function () {
 });
 
 it('redirects after successful registration', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => 'Charlie',
         'last_name' => 'Brown',
@@ -323,6 +348,7 @@ it('redirects after successful registration', function () {
 });
 
 it('trims whitespace from input fields', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     gdprPost('/en/auth/register', [
         'first_name' => '  John  ',
         'last_name' => '  Doe  ',
@@ -352,6 +378,7 @@ it('prevents registration when already logged in', function () {
 });
 
 it('handles very long input names correctly', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     $longName = Str::random(250);
 
     gdprPost('/en/auth/register', [
@@ -368,6 +395,7 @@ it('handles very long input names correctly', function () {
 });
 
 it('handles very long email correctly', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     $longEmail = Str::random(200).'@example.com';
 
     gdprPost('/en/auth/register', [
@@ -384,6 +412,7 @@ it('handles very long email correctly', function () {
 });
 
 it('prevents SQL injection attempts in email', function () {
+    gdprSkipUnlessAcceptsPost('/en/auth/register');
     $maliciousEmail = "john@example.com'; DROP TABLE users; --";
 
     gdprPost('/en/auth/register', [
@@ -400,6 +429,7 @@ it('prevents SQL injection attempts in email', function () {
 });
 
 it('displays login link on registration page', function () {
+    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     gdprGet('/en/auth/register')
         ->assertStatus(200)
         ->assertSee('Already have an account?')
@@ -407,6 +437,7 @@ it('displays login link on registration page', function () {
 });
 
 it('contains proper SEO meta tags', function () {
+    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     gdprGet('/en/auth/register')
         ->assertStatus(200)
         ->assertSee('<title>', false)

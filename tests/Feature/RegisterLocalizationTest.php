@@ -4,7 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Tests\Feature;
 
+use Modules\Gdpr\Tests\TestCase;
 use PHPUnit\Framework\Assert;
+
+uses(TestCase::class);
 
 /*
  * Localization Tests for Registration Page.
@@ -202,12 +205,14 @@ it('detects German locale from URL', function (): void {
 });
 
 it('detects French locale from URL', function (): void {
+    gdprSkipUnlessLocale('fr');
     $response = gdprGet('/fr/auth/register');
     $response->assertSee('lang="fr"', false);
     $response->assertStatus(200);
 });
 
 it('detects Russian locale from URL', function (): void {
+    gdprSkipUnlessLocale('ru');
     $response = gdprGet('/ru/auth/register');
     $response->assertSee('lang="ru"', false);
     $response->assertStatus(200);

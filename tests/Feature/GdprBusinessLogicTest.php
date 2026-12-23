@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Tests\Feature;
 
+use Illuminate\Support\Facades\Crypt;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Models\Event;
 use Modules\Gdpr\Models\Treatment;
@@ -13,6 +14,8 @@ use PHPUnit\Framework\Assert;
 
 use function Safe\json_decode;
 use function Safe\json_encode;
+
+uses(TestCase::class);
 
 beforeEach(function (): void {
     /* @var \Modules\Gdpr\Tests\TestCase $this */
@@ -108,8 +111,9 @@ it('can manage gdpr events', function (): void {
         'id' => $event->id,
         'subject_id' => $user->id,
         'action' => 'consent_given',
-        'ip' => '192.168.1.1',
     ]);
+    // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
+    Assert::assertSame('192.168.1.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
 
     Assert::assertSame($user->id, $event->subject_id);
     Assert::assertSame('consent_given', $event->action);
@@ -211,7 +215,8 @@ it('can manage treatment weights', function (): void {
     Assert::assertSame(1, $treatmentLow->weight);
     Assert::assertSame(100, $treatmentHigh->weight);
     // Check ordering by weight
-    $treatments = Treatment::orderBy('weight', 'asc')->get();
+    // Solo i due creati qui: il progetto puo' avere gia' i suoi trattamenti (privacy_policy, terms_conditions...)
+    $treatments = Treatment::query()->whereKey([$treatmentLow->id, $treatmentHigh->id])->orderBy('weight', 'asc')->get();
     $first = $treatments->first();
     $last = $treatments->last();
     Assert::assertNotNull($first);
@@ -308,8 +313,9 @@ it('can create events with detailed payloads', function (): void {
         'id' => $event->id,
         'subject_id' => $user->id,
         'action' => 'data_access_request',
-        'ip' => '203.0.113.1',
     ]);
+    // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
+    Assert::assertSame('203.0.113.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
 
     $payload = json_decode((string) $event->payload, true);
     Assert::assertIsArray($payload);
@@ -388,6 +394,6 @@ it('can manage consent timestamps', function (): void {
     Assert::assertNotNull($consent->created_at);
     Assert::assertNotNull($consent->updated_at);
     // Created and updated should be close to now
-    $now = now();
-    Assert::assertTrue($consent->created_at->between($now->subMinute(), $now->addMinute()));
+    // Carbon e' mutabile: due copie distinte, altrimenti subMinute()/addMinute() spostano lo stesso oggetto
+    Assert::assertTrue($consent->created_at->between(now()->subMinute(), now()->addMinute()));
 });

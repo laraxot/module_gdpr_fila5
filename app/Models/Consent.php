@@ -12,71 +12,38 @@ use Modules\Xot\Contracts\ProfileContract;
 use Modules\Xot\Datas\XotData;
 
 /**
- * Modules\Gdpr\Models\Consent.
+ * Consenso Gdpr dato da un utente a un trattamento.
+ *
+ * L'utente si riconosce da `user_id` + `user_type` (morph `user`). La revoca non cancella la riga:
+ * imposta `revoked_at` e `revoked_ip_address` (audit trail, art. 7.3 e 30 GDPR).
  *
  * @property string $id
  * @property string|null $treatment_id
  * @property string|null $subject_id
+ * @property string $user_type
+ * @property string|null $user_id
+ * @property string|null $type
+ * @property Carbon|null $accepted_at
+ * @property Carbon|null $revoked_at
+ * @property string|null $revoked_ip_address
+ * @property array<string, mixed>|null $metadata
+ * @property string|null $ip_address
+ * @property string|null $user_agent
  * @property Carbon|null $created_at
  * @property Carbon|null $updated_at
  * @property string|null $updated_by
  * @property string|null $created_by
  * @property Carbon|null $deleted_at
  * @property string|null $deleted_by
- * @property string $user_type
- * @property string|null $user_id
- * @property string|null $type
- * @property string|null $accepted_at
  * @property ProfileContract|null $creator
- * @property Treatment|null $treatment
- * @property string $id
- * @property string|null $treatment_id
- * @property string|null $subject_id
- * @property Carbon|null $created_at
- * @property Carbon|null $updated_at
- * @property string|null $updated_by
- * @property string|null $created_by
- * @property Carbon|null $deleted_at
- * @property string|null $deleted_by
- * @property string $user_type
- * @property string|null $user_id
- * @property string|null $type
- * @property string|null $accepted_at
- * @property ProfileContract|null $creator
- * @property Treatment|null $treatment
  * @property ProfileContract|null $updater
+ * @property ProfileContract|null $deleter
+ * @property Treatment|null $treatment
  *
+ * @method static \Modules\Gdpr\Database\Factories\ConsentFactory factory($count = null, $state = [])
  * @method static Builder<static>|Consent newModelQuery()
  * @method static Builder<static>|Consent newQuery()
  * @method static Builder<static>|Consent query()
- * @method static Builder<static>|Consent whereAcceptedAt($value)
- * @method static Builder<static>|Consent whereCreatedAt($value)
- * @method static Builder<static>|Consent whereCreatedBy($value)
- * @method static Builder<static>|Consent whereDeletedAt($value)
- * @method static Builder<static>|Consent whereDeletedBy($value)
- * @method static Builder<static>|Consent whereId($value)
- * @method static Builder<static>|Consent whereSubjectId($value)
- * @method static Builder<static>|Consent whereTreatmentId($value)
- * @method static Builder<static>|Consent whereType($value)
- * @method static Builder<static>|Consent whereUpdatedAt($value)
- * @method static Builder<static>|Consent whereUpdatedBy($value)
- * @method static Builder<static>|Consent whereUserId($value)
- * @method static Builder<static>|Consent whereUserType($value)
- *
- * @property ProfileContract|null $deleter
- * @property string|null $ip_address
- * @property string|null $user_agent
- *
- * @method static \Modules\Gdpr\Database\Factories\ConsentFactory factory($count = null, $state = [])
- * @method static Builder<static>|Consent whereIpAddress($value)
- * @method static Builder<static>|Consent whereUserAgent($value)
- *
- * @property string|null $ip_address
- * @property string|null $user_agent
- *
- * @method static \Modules\Gdpr\Database\Factories\ConsentFactory factory($count = null, $state = [])
- * @method static Builder<static>|Consent whereIpAddress($value)
- * @method static Builder<static>|Consent whereUserAgent($value)
  *
  * @mixin \Eloquent
  */
@@ -107,7 +74,22 @@ class Consent extends BaseModel
         'updated_by',
         'ip_address',
         'user_agent',
+        'metadata',
+        'revoked_at',
+        'revoked_ip_address',
     ];
+
+    /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return array_merge(parent::casts(), [
+            'metadata' => 'array',
+            'accepted_at' => 'datetime',
+            'revoked_at' => 'datetime',
+        ]);
+    }
 
     /**
      * @return BelongsTo<Treatment, $this>

@@ -52,55 +52,19 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Toggle Columns',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'reorderRecords' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Reorder',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'resetFilters' => [
-<<<<<<< .merge_file_bXAslH
-            'label' => 'Reset filters',
-=======
->>>>>>> .merge_file_UOZ0Ad
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
-        ],
-        'applyFilters' => [
-            'label' => 'Apply filters',
-            'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
-        ],
-        'treatment_id' => [
-            'label' => 'Treatment id',
-        ],
-        'subject_id' => [
-            'label' => 'Subject id',
-        ],
-        'ip' => [
-            'label' => 'Ip',
-        ],
-        'action' => [
-            'label' => 'Action',
-        ],
-        'created_at' => [
-            'label' => 'Created on',
-        ],
-        'updated_at' => [
-            'label' => 'Updated on',
         ],
     ],
     'event_types' => [
@@ -112,51 +76,4 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_bXAslH
-    'actions' => [
-        'create' => [
-            'label' => 'Create event',
-        ],
-        'edit' => [
-            'label' => 'Edit event',
-        ],
-        'delete' => [
-            'label' => 'Delete event',
-        ],
-        'applyFilters' => [
-            'label' => 'Apply filters',
-        ],
-        'resetFilters' => [
-            'label' => 'Reset filters',
-        ],
-        'openFilters' => [
-            'label' => 'Filters',
-        ],
-        'applyTableColumnManager' => [
-            'label' => 'Apply columns',
-        ],
-        'openColumnManager' => [
-            'label' => 'Choose columns',
-        ],
-        'resetColumnManager' => [
-            'label' => 'Reset columns',
-        ],
-        'reorderRecords' => [
-            'label' => 'Reorder',
-        ],
-        'profile' => [
-            'label' => 'Profile',
-        ],
-        'logout' => [
-            'label' => 'Log out',
-        ],
-        'createAnother' => [
-            'label' => 'Create & create another',
-        ],
-        'cancel' => [
-            'label' => 'Cancel',
-        ],
-    ],
-=======
->>>>>>> .merge_file_UOZ0Ad
 ];

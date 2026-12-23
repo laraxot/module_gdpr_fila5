@@ -9,13 +9,8 @@ use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
 
-<<<<<<< .merge_file_xGKiqI
-it('renders the English register page with hero and form texts', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', __('gdpr::register.title'));
-=======
 it('renders the English register page with the texts of the registration form', function (): void {
     // Titolo, sottotitolo e vantaggi della pagina sono del tema ospite; il modulo possiede etichette e consensi del form.
->>>>>>> .merge_file_yKS4Q3
     $response = gdprGet('/en/auth/register');
 
     $response->assertStatus(200);

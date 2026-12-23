@@ -89,10 +89,6 @@ return [
         'privacy_policy' => 'I have read and accept the privacy policy',
         'terms' => 'I accept the terms and conditions of use',
         'marketing' => 'I would like to receive marketing communications (optional)',
-<<<<<<< .merge_file_daNYL7
-        'privacy_policy_required' => 'You must accept the privacy policy',
-=======
->>>>>>> .merge_file_iY8kU2
     ],
     'actions' => [
         'read_privacy_policy' => 'Read privacy policy',
@@ -106,11 +102,7 @@ return [
     'required_consent_missing' => 'You must accept all required consents to proceed.',
     'success' => 'Registration completed successfully.',
     'throttle' => 'Too many registration attempts. Try again in :seconds seconds.',
-<<<<<<< .merge_file_daNYL7
-    'success_message' => 'Your account is ready',
-=======
     'success_message' => 'Your account is ready. We sent you an email: open the link to confirm your address.',
->>>>>>> .merge_file_iY8kU2
     'error' => 'Registration error',
     'error_message' => 'An error occurred during registration. Please try again later. If the problem persists, contact our support.',
     'navigation' => [
@@ -119,8 +111,6 @@ return [
         'group' => 'Missing Group',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
-        'name' => 'Register',
-        'plural' => 'Register',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',

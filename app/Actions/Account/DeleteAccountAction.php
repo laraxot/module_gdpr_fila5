@@ -13,10 +13,7 @@ use Modules\Activity\Models\Activity;
 use Modules\Gdpr\Actions\Consent\RevokeGdprConsentsAction;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Models\Treatment;
-<<<<<<< .merge_file_Rk9Lzq
-=======
 use Modules\User\Actions\Auth\RevokeUserAccessAction;
->>>>>>> .merge_file_9BNGBK
 use Modules\User\Models\BaseUser;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;

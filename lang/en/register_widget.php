@@ -20,43 +20,15 @@ return [
                 ],
             ],
         ],
-        'Informazioni Personali' => [
-            'label' => 'Informazioni  Personali',
-            'heading' => 'Personal information',
-        ],
-        'Consenso Facoltativo' => [
-            'heading' => 'Optional consent',
-        ],
     ],
     'fields' => [
         'first_name' => [
-<<<<<<< .merge_file_zEhcUW
-            'label' => 'First name',
-            'placeholder' => '',
-            'helper_text' => '',
-            'description' => '',
-            'tooltip' => '',
-        ],
-        'last_name' => [
-            'label' => 'Last name',
-            'placeholder' => '',
-            'helper_text' => '',
-            'description' => '',
-            'tooltip' => '',
-        ],
-        'email' => [
-            'label' => 'Email',
-            'placeholder' => '',
-            'helper_text' => '',
-            'description' => '',
-=======
             'tooltip' => '',
         ],
         'last_name' => [
             'tooltip' => '',
         ],
         'email' => [
->>>>>>> .merge_file_hQis3I
             'tooltip' => '',
         ],
         'password' => [
@@ -84,20 +56,7 @@ return [
             'tooltip' => '',
         ],
         'third_party_consent' => [
-<<<<<<< .merge_file_zEhcUW
-            'label' => 'third_party_consent',
-            'placeholder' => 'third_party_consent',
-            'helper_text' => 'third_party_consent',
-            'description' => '',
             'tooltip' => '',
-        ],
-        'already_registered' => [
-            'label' => '',
-=======
->>>>>>> .merge_file_hQis3I
-            'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
         ],
     ],
     'navigation' => [
@@ -106,24 +65,7 @@ return [
         'group' => 'Missing Group',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
-        'name' => 'Register widget',
-        'plural' => 'Register widget',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-<<<<<<< .merge_file_zEhcUW
-    'actions' => [
-        'hidePassword' => [
-            'tooltip' => 'Hide password',
-            'icon' => 'hidePassword',
-            'label' => 'Hide password',
-        ],
-        'showPassword' => [
-            'tooltip' => 'Show password',
-            'icon' => 'showPassword',
-            'label' => 'Show password',
-        ],
-    ],
-=======
->>>>>>> .merge_file_hQis3I
 ];

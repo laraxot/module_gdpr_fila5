@@ -7,11 +7,6 @@ updated: 2026-09-26
 qmd: "00 Index"
 issues: []
 discussions: []
-<<<<<<< .merge_file_Rtmq39
-status: superseded
-superseded_by: index.md
-=======
->>>>>>> .merge_file_aPwzGj
 ---
 
 # Roadmap Index - Gdpr

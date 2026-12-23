@@ -52,47 +52,27 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'ToggleColumns',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'reorderRecords' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Riordina',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'resetFilters' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Azzera filtri',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'applyFilters' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Applica filtri',
-=======
->>>>>>> .merge_file_ZleRDH
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'treatment_id' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Treatment id',
-=======
             'label' => 'treatment_id',
->>>>>>> .merge_file_ZleRDH
         ],
         'consent' => [
             'id' => [
@@ -100,21 +80,6 @@ return [
             ],
         ],
         'subject_id' => [
-<<<<<<< .merge_file_7vq8H3
-            'label' => 'Subject id',
-        ],
-        'ip' => [
-            'label' => 'Ip',
-        ],
-        'action' => [
-            'label' => 'Action',
-        ],
-        'created_at' => [
-            'label' => 'Creato il',
-        ],
-        'updated_at' => [
-            'label' => 'Aggiornato il',
-=======
             'label' => 'subject_id',
         ],
         'ip' => [
@@ -128,7 +93,6 @@ return [
         ],
         'updated_at' => [
             'label' => 'updated_at',
->>>>>>> .merge_file_ZleRDH
         ],
     ],
     'event_types' => [
@@ -155,39 +119,6 @@ return [
         ],
         'logout' => [
             'label' => 'logout',
-        ],
-        'applyFilters' => [
-            'label' => 'Applica filtri',
-        ],
-        'resetFilters' => [
-            'label' => 'Azzera filtri',
-        ],
-        'openFilters' => [
-            'label' => 'Filtri',
-        ],
-        'applyTableColumnManager' => [
-            'label' => 'Applica colonne',
-        ],
-        'openColumnManager' => [
-            'label' => 'Scegli colonne',
-        ],
-        'resetColumnManager' => [
-            'label' => 'Ripristina colonne',
-        ],
-        'reorderRecords' => [
-            'label' => 'Riordina',
-        ],
-        'profile' => [
-            'label' => 'Profilo',
-        ],
-        'logout' => [
-            'label' => 'Esci',
-        ],
-        'createAnother' => [
-            'label' => 'Crea e aggiungi un altro',
-        ],
-        'cancel' => [
-            'label' => 'Annulla',
         ],
     ],
 ];

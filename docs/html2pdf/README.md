@@ -7,10 +7,6 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-<<<<<<< .merge_file_ez3dYq
-status: draft
-=======
->>>>>>> .merge_file_oTsMmI
 ---
 
 # Html2Pdf - Panoramica e Installazione
@@ -25,8 +21,6 @@ Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novi
 *   [Configurazione della Sicurezza](./security.md)
 
 ---
-<<<<<<< .merge_file_ez3dYq
-=======
 
 title: "README"
 type: note
@@ -36,7 +30,6 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
->>>>>>> .merge_file_oTsMmI
 ## 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.

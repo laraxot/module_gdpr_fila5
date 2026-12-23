@@ -18,8 +18,6 @@ return [
             'tooltip' => '',
             'description' => '',
         ],
-<<<<<<< .merge_file_kIVyev
-=======
         'info_banner' => [
             'label' => 'Information bar for technical cookies',
             'placeholder' => '',
@@ -27,7 +25,6 @@ return [
             'tooltip' => '',
             'description' => '',
         ],
->>>>>>> .merge_file_nlFkGT
         'policy_path' => [
             'label' => 'Cookie policy page',
             'placeholder' => '/cookie-policy',

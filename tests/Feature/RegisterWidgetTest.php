@@ -106,11 +106,7 @@ it('validates and transforms user data correctly', function (): void {
     Assert::assertSame('Rossi', $result['last_name']);
     Assert::assertSame($email, $result['email']);
     Assert::assertSame('customer_user', $result['type']);
-<<<<<<< .merge_file_2Ipn39
     Assert::assertNotNull($result['email_verified_at']);
-=======
-    Assert::assertNull($result['email_verified_at']);
->>>>>>> .merge_file_iyGPft
     $hashed = is_string($result['password']) ? $result['password'] : '';
     Assert::assertTrue(Hash::check('SecureP@ssw0rd!', $hashed));
 });

@@ -12,18 +12,12 @@ return [
     'title' => 'Impostazioni',
     'fields' => [
         'consent_lifetime' => [
-<<<<<<< .merge_file_GkNUG0
-            'label' => 'Validita della scelta sui cookie (giorni)',
-=======
             'label' => 'Validità della scelta sui cookie (giorni)',
->>>>>>> .merge_file_zOEDe4
             'placeholder' => '180',
             'helper_text' => 'Prima di questo periodo il banner non viene riproposto. Il Garante non ammette meno di 6 mesi: minimo 180.',
             'tooltip' => '',
             'description' => '',
         ],
-<<<<<<< .merge_file_GkNUG0
-=======
         'info_banner' => [
             'label' => 'Barra informativa sui cookie tecnici',
             'placeholder' => '',
@@ -31,7 +25,6 @@ return [
             'tooltip' => '',
             'description' => '',
         ],
->>>>>>> .merge_file_zOEDe4
         'policy_path' => [
             'label' => 'Pagina della cookie policy',
             'placeholder' => '/cookie-policy',

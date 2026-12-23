@@ -7,10 +7,7 @@ namespace Modules\Gdpr\Actions\Registration;
 use Filament\Notifications\Notification;
 use Illuminate\Support\Facades\Auth;
 use Modules\User\Actions\Auth\GetPostLoginUrlAction;
-<<<<<<< .merge_file_2ehJYP
-=======
 use Modules\User\Actions\Auth\ResendEmailVerificationAction;
->>>>>>> .merge_file_octwLe
 use Modules\User\Models\User;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Modules\Xot\Filament\Widgets\XotBaseWidget; // Use the base widget for type hinting

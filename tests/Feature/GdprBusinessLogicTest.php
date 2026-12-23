@@ -112,13 +112,8 @@ it('can manage gdpr events', function (): void {
         'subject_id' => $user->id,
         'action' => 'consent_given',
     ]);
-<<<<<<< .merge_file_hO5Al3
     // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
     Assert::assertSame('192.168.1.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
-=======
-    // Nel database l'indirizzo e' cifrato; il modello lo restituisce in chiaro.
-    Assert::assertNotSame('192.168.1.1', $event->getRawOriginal('ip') ?? $event->getAttributes()['ip']);
->>>>>>> .merge_file_gs9xTM
 
     Assert::assertSame($user->id, $event->subject_id);
     Assert::assertSame('consent_given', $event->action);
@@ -220,13 +215,8 @@ it('can manage treatment weights', function (): void {
     Assert::assertSame(1, $treatmentLow->weight);
     Assert::assertSame(100, $treatmentHigh->weight);
     // Check ordering by weight
-<<<<<<< .merge_file_hO5Al3
     // Solo i due creati qui: il progetto puo' avere gia' i suoi trattamenti (privacy_policy, terms_conditions...)
     $treatments = Treatment::query()->whereKey([$treatmentLow->id, $treatmentHigh->id])->orderBy('weight', 'asc')->get();
-=======
-    // Solo i due trattamenti creati qui: il database puo' contenere quelli di sistema (privacy_policy, ...).
-    $treatments = Treatment::query()->whereKey([$treatmentLow->getKey(), $treatmentHigh->getKey()])->orderBy('weight', 'asc')->get();
->>>>>>> .merge_file_gs9xTM
     $first = $treatments->first();
     $last = $treatments->last();
     Assert::assertNotNull($first);
@@ -324,12 +314,8 @@ it('can create events with detailed payloads', function (): void {
         'subject_id' => $user->id,
         'action' => 'data_access_request',
     ]);
-<<<<<<< .merge_file_hO5Al3
     // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
     Assert::assertSame('203.0.113.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
-=======
-    Assert::assertSame('203.0.113.1', $event->ip);
->>>>>>> .merge_file_gs9xTM
 
     $payload = json_decode((string) $event->payload, true);
     Assert::assertIsArray($payload);
@@ -408,9 +394,6 @@ it('can manage consent timestamps', function (): void {
     Assert::assertNotNull($consent->created_at);
     Assert::assertNotNull($consent->updated_at);
     // Created and updated should be close to now
-<<<<<<< .merge_file_hO5Al3
     // Carbon e' mutabile: due copie distinte, altrimenti subMinute()/addMinute() spostano lo stesso oggetto
-=======
->>>>>>> .merge_file_gs9xTM
     Assert::assertTrue($consent->created_at->between(now()->subMinute(), now()->addMinute()));
 });

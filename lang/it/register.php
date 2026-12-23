@@ -78,8 +78,6 @@ return [
         'privacy_policy_hint' => 'Ai sensi degli artt. 13 e 14 GDPR',
         'privacy_policy_required' => 'Devi accettare la privacy policy',
         'terms_label' => 'Ho letto e accetto i Termini e Condizioni',
-        'privacy_checkbox_html' => 'Ho letto l\'<a href=":privacy_url" target="_blank" class="text-primary-600 dark:text-primary-400 underline font-semibold hover:text-primary-700">Informativa Privacy</a>',
-        'terms_checkbox_html' => 'Accetto i <a href=":terms_url" target="_blank" class="text-primary-600 dark:text-primary-400 underline font-semibold hover:text-primary-700">Termini e Condizioni</a>',
         'privacy_policy_link' => 'Leggi l\'informativa privacy',
         'terms_link' => 'Leggi le condizioni d\'uso',
         'opens_new_tab' => 'si apre in una nuova scheda',
@@ -90,10 +88,7 @@ return [
         'privacy_policy' => 'Ho letto e accetto l\'informativa sulla privacy',
         'terms' => 'Accetto i termini e le condizioni d\'uso',
         'marketing' => 'Desidero ricevere comunicazioni di marketing (facoltativo)',
-<<<<<<< .merge_file_c7GwzH
-=======
         'required_consent_missing' => 'Devi accettare tutti i consensi obbligatori per procedere.',
->>>>>>> .merge_file_YSPGbT
     ],
     'actions' => [
         'read_privacy_policy' => 'Leggi privacy policy',

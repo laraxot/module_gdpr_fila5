@@ -199,7 +199,6 @@ it('includes proper title tag', function (): void {
 });
 
 it('includes csrf token in form', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', 'Pizza');
     $response = gdprGet('/en/auth/register');
     $response->assertSee('csrf-token', false);
 });

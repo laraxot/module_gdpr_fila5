@@ -9,13 +9,6 @@ use Filament\Tables\Columns\TextColumn;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 
-/**
- * Tabella della lista consensi: trattamento, soggetto e date.
- *
- * Le colonne vivono qui e non nella list page: Xot costruisce la tabella dalla classe *Table.
- *
- * @see Modules/Gdpr/docs/manuals/manuale-utente.md
- */
 class ConsentsTable extends XotBaseResourceTable
 {
     /**

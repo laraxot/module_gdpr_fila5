@@ -61,12 +61,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-        'reorderRecords' => [
-            'label' => 'Reorder',
-            'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
-        ],
     ],
     'preferences' => [
         'communication' => 'Preferenze Comunicazione',

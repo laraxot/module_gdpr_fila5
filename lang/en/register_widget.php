@@ -20,13 +20,6 @@ return [
                 ],
             ],
         ],
-        'Informazioni Personali' => [
-            'label' => 'Informazioni  Personali',
-            'heading' => 'Personal information',
-        ],
-        'Consenso Facoltativo' => [
-            'heading' => 'Optional consent',
-        ],
     ],
     'fields' => [
         'first_name' => [
@@ -84,8 +77,6 @@ return [
         'already_registered' => [
             'label' => '',
             'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
         ],
     ],
     'navigation' => [
@@ -94,8 +85,6 @@ return [
         'group' => 'Missing Group',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
-        'name' => 'Register widget',
-        'plural' => 'Register widget',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',

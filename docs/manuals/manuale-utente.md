@@ -94,7 +94,7 @@ amministrativa avviene nel pannello Filament `gdpr/admin`.
 - [ADR banner cookie](../adr/0003-cookie-banner-wired-by-the-module.md)
 - [ADR prova dei consensi](../adr/0002-consent-proof-is-append-only.md)
 - [Panoramica modulo](../README.md)
-- [Azioni](../actions.md)
+- [Azioni](../wiki/reference/raccolta-architettura.md#actions-b8f50ab98d)
 - [DeleteAccountAction](../../app/Actions/Account/DeleteAccountAction.php)
 - [RevokeGdprConsentsAction](../../app/Actions/Consent/RevokeGdprConsentsAction.php)
 - [InjectCookieBanner](../../app/Http/Middleware/InjectCookieBanner.php)

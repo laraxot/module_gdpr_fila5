@@ -51,7 +51,7 @@ before the release gate can pass.
 
 ## Cross-boundary references
 
-- [User authentication lifecycle](../../../../User/docs/wiki/concepts/auth-registration-verification-lifecycle.md)
+- [User authentication lifecycle](../../../../User/docs/wiki/reference/raccolta-strumenti.md#auth-registration-verification-lifecycle-c4c3ed05bc)
 - [Sixteen legal-consent UI boundary](../../../../../Themes/Sixteen/docs/wiki/concepts/legal-consent-ui-boundary.md)
 - [BMAD registration audit](../../../../../../bmad-output/registration-compliance-audit.md)
 

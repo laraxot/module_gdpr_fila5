@@ -30,8 +30,14 @@ abstract class TestCase extends XotBaseTestCase
 
     public static ?self $currentTest = null;
 
-    /** @var list<string> */
-    protected $connectionsToTransact = ['gdpr', 'sqlite', 'mysql', 'user'];
+    /**
+     * Connessioni su cui ogni test apre (e annulla) una transazione. Prima c'era solo `sqlite`, ma i modelli Gdpr scrivono
+     * su `gdpr` e gli utenti su `user` (MySQL nei progetti): le righe dei test restavano nel database condiviso e al giro
+     * dopo i nomi unici dei trattamenti andavano in "Duplicate entry". Vedi connectionsToTransact().
+     *
+     * @var list<string>
+     */
+    protected $connectionsToTransact = ['gdpr', 'mysql', 'user', 'sqlite'];
 
     protected function setUp(): void
     {

@@ -9,14 +9,6 @@ use Filament\Tables\Columns\TextColumn;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 
-/**
- * Tabella del registro eventi privacy.
- *
- * Mostra solo identificativi, azione e date: IP e payload restano fuori dalla lista
- * (minimizzazione dei dati; il dettaglio resta nel record).
- *
- * @see Modules/Gdpr/docs/manuals/manuale-utente.md
- */
 class EventsTable extends XotBaseResourceTable
 {
     /**

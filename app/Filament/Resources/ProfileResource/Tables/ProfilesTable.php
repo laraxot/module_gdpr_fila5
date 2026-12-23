@@ -10,28 +10,6 @@ use Filament\Tables\Columns\TextColumn;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 
-/**
- * Tabella dell'elenco profili del modulo Gdpr.
- *
- * Fino al 2026-12-02 questa classe dichiarava tre colonne (id e le due date) mentre
- * `Pages/ListProfiles` ne scriveva quattordici: la pagina estende `XotBaseListRecords`, i cui
- * hook di tabella restituiscono `[]` di proposito, quindi quelle colonne non venivano rese e
- * l'elenco mostrava solo un identificativo e due date (#297).
- *
- * **Divulgazione minima per difetto.** Nome, cognome, nome completo e indirizzo email ci sono,
- * perche' senza di essi non si sa di chi siano i consensi che si stanno guardando, ma restano
- * nascosti per difetto: si attivano dal selettore delle colonne, quando servono. E' la stessa
- * scelta che `EventsTable` documenta per l'indirizzo IP, e vale la pena dirla qui perche' in un
- * modulo GDPR il contenuto di una lista e' esso stesso un trattamento: una tabella aperta su uno
- * schermo condiviso mostra i dati di tutti gli interessati a chiunque passi.
- *
- * `user_id`, lo stato e i campi di audit restano visibili: identificano il record e chi lo ha
- * toccato, non la persona.
- *
- * Una colonna scritta nella pagina NON e' stata portata: `deleted_at`. La colonna esiste (la
- * migrazione canonica dei profili chiama `softDeletes()`), ma il modello non usa il trait
- * `SoftDeletes`, quindi il valore e' sempre nullo e la colonna sarebbe rumore.
- */
 class ProfilesTable extends XotBaseResourceTable
 {
     /**

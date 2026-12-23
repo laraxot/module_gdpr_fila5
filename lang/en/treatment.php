@@ -67,33 +67,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-        'resetFilters' => [
-            'label' => 'Reset filters',
-            'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
-        ],
-        'active' => [
-            'label' => 'Active',
-        ],
-        'required' => [
-            'label' => 'Required',
-        ],
-        'documentVersion' => [
-            'label' => 'Document Version',
-        ],
-        'documentUrl' => [
-            'label' => 'Document Url',
-        ],
-        'weight' => [
-            'label' => 'Weight',
-        ],
-        'created_at' => [
-            'label' => 'Created on',
-        ],
-        'updated_at' => [
-            'label' => 'Updated on',
-        ],
     ],
     'legal_bases' => [
         'consent' => 'Consent',

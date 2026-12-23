@@ -69,30 +69,6 @@ return [
             'description' => '',
             'label' => 'Reset filters',
         ],
-        'applyFilters' => [
-            'label' => 'Apply filters',
-            'tooltip' => '',
-            'helper_text' => '',
-            'description' => '',
-        ],
-        'treatment_id' => [
-            'label' => 'Treatment id',
-        ],
-        'subject_id' => [
-            'label' => 'Subject id',
-        ],
-        'ip' => [
-            'label' => 'Ip',
-        ],
-        'action' => [
-            'label' => 'Action',
-        ],
-        'created_at' => [
-            'label' => 'Created on',
-        ],
-        'updated_at' => [
-            'label' => 'Updated on',
-        ],
     ],
     'event_types' => [
         'consent_granted' => 'Consent Granted',

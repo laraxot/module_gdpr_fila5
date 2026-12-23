@@ -14,10 +14,10 @@ status: draft
 
 ## Kit BMAD owner (canonico)
 
-- [BMAD Planning](../bmad-planning.md)
-- [BMAD Brainstorming](../bmad-brainstorming.md)
+- [BMAD Planning](../wiki/reference/raccolta-storie-e-requisiti.md#bmad-planning-225477bf64)
+- [BMAD Brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md#bmad-brainstorming-e796c49dcf)
 - [Filament blueprint](./filament-blueprint.md)
-- [Project context](./project-context.md)
+- [Project context](../wiki/reference/raccolta-storie-e-requisiti.md#project-context-ea3f0ed968)
 - [Decision log](./decision-log.md)
 
 This folder contains BMAD method documentation for the Gdpr module.

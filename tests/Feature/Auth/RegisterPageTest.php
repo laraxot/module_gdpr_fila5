@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Gdpr\Tests\Feature\Auth;
 
-use Illuminate\Support\Facades\RateLimiter;
 use Livewire\Livewire;
 use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
 use Modules\Gdpr\Filament\Widgets\Auth\RegisterWidget;
@@ -29,7 +28,6 @@ it('can render the registration page in English', function (): void {
 });
 
 it('displays the registration form elements in English', function (): void {
-    gdprSkipUnlessPageShows('/en/auth/register', __('gdpr::register.title'));
     gdprGet('/en/auth/register')
         ->assertSeeInOrder([
             __('gdpr::register.fields.first_name.label'),
@@ -61,8 +59,6 @@ it('can register a new user', function (): void {
 });
 
 it('shows validation errors for invalid data', function (): void {
-    RateLimiter::clear('register|127.0.0.1');
-
     Livewire::test(RegisterWidget::class)
         ->set('email', 'invalid-email')
         ->set('password', 'short')

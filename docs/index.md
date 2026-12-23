@@ -19,17 +19,17 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 - [00-index.md](00-index.md)
 - [CHANGELOG.md](CHANGELOG.md)
 - [README.md](README.md)
-- [REDUNDANCY_ANALYSIS.md](REDUNDANCY_ANALYSIS.md)
-- [actions.md](actions.md)
-- [faq.md](faq.md)
-- [gdpr-module-overview.md](gdpr-module-overview.md)
-- [links.md](links.md)
-- [metodi_duplicati_analisi.md](metodi_duplicati_analisi.md)
-- [phpmd.md](phpmd.md)
-- [prd.md](prd.md)
+- [REDUNDANCY_ANALYSIS.md](wiki/reference/raccolta-funzionalita.md#redundancy-analysis-2c2f4dd79f)
+- [actions.md](wiki/reference/raccolta-architettura.md#actions-b8f50ab98d)
+- [faq.md](wiki/reference/raccolta-funzionalita-parte-b.md#faq-08c93eef77)
+- [gdpr-module-overview.md](wiki/reference/raccolta-interfaccia.md#gdpr-module-overview-ae7f4f071f)
+- [links.md](wiki/reference/raccolta-funzionalita-parte-b.md#links-53870392a0)
+- [metodi_duplicati_analisi.md](wiki/reference/raccolta-funzionalita-parte-b.md#metodi-duplicati-analisi-e3cac28e62)
+- [phpmd.md](wiki/reference/raccolta-verifiche.md#phpmd-dc0316b07a)
+- [prd.md](wiki/reference/raccolta-funzionalita-parte-b.md#prd-6e41214146)
 - [register-widget-copy-ownership.md](register-widget-copy-ownership.md)
-- [repo.md](repo.md)
-- [schema.md](schema.md)
+- [repo.md](wiki/reference/raccolta-funzionalita-parte-c.md#repo-3efbeeee5b)
+- [schema.md](wiki/reference/raccolta-funzionalita-parte-c.md#schema-f52e28bb16)
 
 ## adr
 
@@ -40,7 +40,7 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## analysis
 
-- [dry-kiss-analysis.md](analysis/dry-kiss-analysis.md)
+- [dry-kiss-analysis.md](wiki/reference/raccolta-funzionalita.md#dry-kiss-analysis-0c21a2e743)
 
 ## architecture
 
@@ -52,7 +52,7 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## charts
 
-- [README.md](charts/README.md)
+- [README.md](wiki/reference/raccolta-interfaccia.md#readme-eb42cbabeb)
 
 ## contracts
 
@@ -60,17 +60,17 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## digests
 
-- [archive-raw.md](digests/archive-raw.md)
-- [archive-root-md-files.md](digests/archive-root-md-files.md)
-- [overflow-history.md](digests/overflow-history.md)
+- [archive-raw.md](wiki/reference/raccolta-funzionalita-parte-a.md#archive-raw-bb1010fc52)
+- [archive-root-md-files.md](wiki/reference/raccolta-funzionalita-parte-a.md#archive-root-md-files-0f89cbf4ec)
+- [overflow-history.md](wiki/reference/raccolta-storie-e-requisiti.md#overflow-history-551bb2d4b6)
 
 ## html2pdf
 
-- [README.md](html2pdf/README.md)
+- [README.md](wiki/reference/raccolta-funzionalita-parte-b.md#readme-9d3d56c4ff)
 
 ## llm-wiki
 
-- [agents.md](llm-wiki/AGENTS.md)
+- [agents.md](wiki/reference/raccolta-strumenti.md#agents-5697e42d78)
 
 ## manuals
 
@@ -78,7 +78,7 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## note-codice
 
-- [README.md](note-codice/README.md)
+- [README.md](wiki/reference/raccolta-funzionalita-parte-b.md#readme-b1b399617f)
 
 ## outputs
 
@@ -86,8 +86,8 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## roadmap
 
-- [README.md](roadmap/README.md)
-- [index.md](roadmap/index.md)
+- [README.md](wiki/reference/raccolta-storie-e-requisiti.md#readme-c274e4859c)
+- [index.md](wiki/reference/raccolta-storie-e-requisiti.md#index-acff0ed550)
 
 ## stories
 
@@ -115,8 +115,8 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 ## wiki
 
 - [README.md](wiki/README.md)
-- [agents.md](wiki/AGENTS.md)
-- [bmad-method.md](wiki/bmad-method.md)
+- [agents.md](wiki/reference/raccolta-strumenti.md#agents-254792b8f5)
+- [bmad-method.md](wiki/reference/raccolta-storie-e-requisiti.md#bmad-method-58f06866a8)
 - [index.md](wiki/index.md)
 - [log.md](wiki/log.md)
 - [overview.md](wiki/overview.md)
@@ -126,37 +126,37 @@ Indice dei file `.md` presenti sotto `Modules/Gdpr/docs/` dopo la consolidazione
 
 ## wiki/_templates
 
-- [concept.md](wiki/_templates/concept.md)
-- [entity.md](wiki/_templates/entity.md)
-- [source.md](wiki/_templates/source.md)
+- [concept.md](wiki/reference/raccolta-conoscenza.md#concept-edb7cbf03a)
+- [entity.md](wiki/reference/raccolta-conoscenza.md#entity-922e32c903)
+- [source.md](wiki/reference/raccolta-conoscenza.md#source-5f481e8442)
 
 ## wiki/commands
 
-- [index.md](wiki/commands/index.md)
+- [index.md](wiki/reference/raccolta-conoscenza.md#index-a9e785de64)
 
 ## wiki/concepts
 
 - [composer-root-minimal-nwidart.md](wiki/concepts/composer-root-minimal-nwidart.md)
-- [context-overflow-prevention.md](wiki/concepts/context-overflow-prevention.md)
-- [index.md](wiki/concepts/index.md)
+- [context-overflow-prevention.md](wiki/reference/raccolta-conoscenza.md#context-overflow-prevention-4338d12e44)
+- [index.md](wiki/reference/raccolta-conoscenza.md#index-8b9cfb3d76)
 - [method-name-homonyms.md](wiki/concepts/method-name-homonyms.md)
 - [no-app-support-queueable-actions.md](wiki/concepts/no-app-support-queueable-actions.md)
 - [no-services-no-support-queueable-actions.md](wiki/concepts/no-services-no-support-queueable-actions.md)
 - [organizzativa-money.md](wiki/concepts/organizzativa-money.md)
-- [ponytail-audit.md](wiki/concepts/ponytail-audit.md)
+- [ponytail-audit.md](wiki/reference/raccolta-verifiche-parte-a.md#ponytail-audit-d481ec70c6)
 - [second-brain-local-discipline.md](wiki/concepts/second-brain-local-discipline.md)
 
 ## wiki/memories
 
-- [index.md](wiki/memories/index.md)
+- [index.md](wiki/reference/raccolta-conoscenza.md#index-ea9abe25cb)
 
 ## wiki/rules
 
-- [index.md](wiki/rules/index.md)
+- [index.md](wiki/reference/raccolta-conoscenza.md#index-fb08723a83)
 
 ## wiki/skills
 
-- [index.md](wiki/skills/index.md)
+- [index.md](wiki/reference/raccolta-conoscenza.md#index-2816e1273d)
 
 
 ## wiki/troubleshooting

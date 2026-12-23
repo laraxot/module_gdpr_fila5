@@ -118,7 +118,6 @@ laravel
 public_html
 lang/lang/
 _docs/
-_docs/
 
 # Second brain: no-docs-archive (wiki) — non tracciare albero legacy docs/archive/
 docs/archive/
@@ -137,7 +136,6 @@ tests/coverage-*.*
 docs/screenshots/
 tests/coverage-*.xml
 tests/graphify-out/
-ruvector.db
 ruvector.db
 pnpm-lock.yaml
 bun.lockb

@@ -111,8 +111,6 @@ return [
         'group' => 'Missing Group',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
-        'name' => 'Register',
-        'plural' => 'Register',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',

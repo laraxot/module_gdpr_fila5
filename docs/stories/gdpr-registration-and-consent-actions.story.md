@@ -20,7 +20,7 @@ Fase BMAD: Create Story (waves W2 e W3 dell'epic, lane Gdpr). Solo documentazion
 
 ## Richiesta
 
-Ordine permanente dell'utente (2026-10-20): "migliora qualità codice , fa tutto con bmad + second brain + filament blueprint". Qui: capire che cosa deve garantire la registrazione con consenso (utente e prova del consenso insieme) e portarlo dove la regola 3 del blueprint lo vuole, in una Action Queueable. Epic: [epic-code-quality-ratchet](../../../Xot/docs/bmad/epic-code-quality-ratchet.md), wave W3. Il contenuto legale (testi, minori, eta') e' in [dcp-164](./dcp-164-registrazione-consenso-obbligatorio-PA.story.md) e [registration-unsubscribe-compliance](./registration-unsubscribe-compliance.story.md): qui non si tocca.
+Ordine permanente dell'utente (2026-10-20): "migliora qualità codice , fa tutto con bmad + second brain + filament blueprint". Qui: capire che cosa deve garantire la registrazione con consenso (utente e prova del consenso insieme) e portarlo dove la regola 3 del blueprint lo vuole, in una Action Queueable. Epic: [epic-code-quality-ratchet](../../../Xot/docs/wiki/reference/raccolta-storie-e-requisiti.md#epic-code-quality-ratchet-4fcd9d7551), wave W3. Il contenuto legale (testi, minori, eta') e' in [dcp-164](./dcp-164-registrazione-consenso-obbligatorio-PA.story.md) e [registration-unsubscribe-compliance](./registration-unsubscribe-compliance.story.md): qui non si tocca.
 
 ## Scopo
 

@@ -81,7 +81,7 @@ Fase BMAD: implementazione e quality gate. Sessione parallela della stessa lane,
 
 - `tests/TestCase.php`: `public static ?self $currentTest`, impostato in `setUp()` dopo `parent::setUp()` e azzerato in `tearDown()`. Il docblock aveva quattro righe duplicate dai merge ("Uses shared fixcity_data.sqlite" e "Uses shared sqlite" ripetute due volte): ridotte a una riga vera e a una nota su `$currentTest`.
 - `tests/PestHelpers.php`: `gdprTest()` restituisce `TestCase::$currentTest` oppure lancia `LogicException` se chiamata fuori da un test. Tolti l'import di `Pest\Support\HigherOrderTapProxy`, l'`instanceof`, l'`assertInstanceOf` e l'ignore. Equivalenza a runtime: Pest chiama `TestCase::setUp()` prima dei `beforeEach`, e `test()` restituiva comunque la stessa istanza.
-- `app/Models/GdprPhpstanTraitProbe.php` cancellato (resta in `a02dd4c`). Nota in [phpstan-probe-model-removal.md](../concepts/phpstan-probe-model-removal.md) e in 01.Gdpr-phpstan-fix.
+- `app/Models/GdprPhpstanTraitProbe.php` cancellato (resta in `a02dd4c`). Nota in [phpstan-probe-model-removal.md](../wiki/reference/raccolta-verifiche.md#phpstan-probe-model-removal-31b116d1b0) e in 01.Gdpr-phpstan-fix.
 
 ### Verifica
 

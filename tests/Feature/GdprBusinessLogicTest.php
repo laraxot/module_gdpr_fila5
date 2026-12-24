@@ -114,7 +114,7 @@ it('can manage gdpr events', function (): void {
         'action' => 'consent_given',
     ]);
     // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
-    Assert::assertSame('192.168.1.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
+    Assert::assertSame('192.168.1.1', Crypt::decrypt(gdprRawEventValue($event->id, 'ip')));
 
     Assert::assertSame($user->id, $event->subject_id);
     Assert::assertSame('consent_given', $event->action);
@@ -316,7 +316,7 @@ it('can create events with detailed payloads', function (): void {
         'action' => 'data_access_request',
     ]);
     // L'IP e' salvato cifrato (Event::setIpAttribute): nel database non c'e' in chiaro
-    Assert::assertSame('203.0.113.1', Crypt::decryptString(gdprRawEventValue($event->id, 'ip')));
+    Assert::assertSame('203.0.113.1', Crypt::decrypt(gdprRawEventValue($event->id, 'ip')));
 
     $payload = json_decode((string) $event->payload, true);
     Assert::assertIsArray($payload);

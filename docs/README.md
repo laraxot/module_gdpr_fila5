@@ -1,5 +1,5 @@
 ---
-qmd: "Gdpr consensi trattamento banner cookie"
+qmd: "README"
 issues: ["https://github.com/laraxot/base_techplanner_fila5/issues/64"]
 discussions: []
 title: "Gdpr Module Documentation"
@@ -38,15 +38,15 @@ Il modulo **Gdpr** gestisce la conformità privacy dell'ecosistema Laraxot:
 | Area | Dove |
 |------|------|
 | Indice completo dei file | [index.md](./index.md) |
-| Panoramica e business logic | [gdpr-module-overview.md](wiki/reference/raccolta-interfaccia.md#gdpr-module-overview-ae7f4f071f), [business-logic-overview.md](wiki/reference/raccolta-interfaccia.md#business-logic-overview-08162978a7) |
-| Architettura | [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc), [architecture-rules.md](wiki/reference/raccolta-architettura.md#architecture-rules-0166b43811), [architecture/](./architecture/) |
-| Consensi e cookie | [consents.md](wiki/reference/raccolta-funzionalita-parte-a.md#consents-4dfe1a24ec), [cookie-consent.md](wiki/reference/raccolta-funzionalita-parte-a.md#cookie-consent-e96b9ffa08), [consent/](./consent/), [_integration/](./_integration/) |
+| Panoramica e business logic | [gdpr-module-overview.md](./gdpr-module-overview.md), [business-logic-overview.md](./business-logic-overview.md) |
+| Architettura | [architecture.md](./architecture.md), [architecture-rules.md](./architecture-rules.md), [architecture/](./architecture/) |
+| Consensi e cookie | [consents.md](./consents.md), [cookie-consent.md](wiki/topics/cookie-consent.md), [consent/](./consent/), [_integration/](./_integration/) |
 | Pacchetti integrati | [packages/](./packages/) |
-| Generazione PDF | [html2pdf/README.md](wiki/reference/raccolta-funzionalita-parte-b.md#readme-9d3d56c4ff), [gdpr-pdf-reports.md](wiki/reference/raccolta-sicurezza.md#gdpr-pdf-reports-a5af0bd255) |
-| Modelli e migrazioni | [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653), [models/](./models/), [migrations.md](wiki/reference/raccolta-architettura.md#migrations-e1c370534d) |
-| Test | [testing.md](wiki/reference/raccolta-verifiche-parte-a.md#testing-c7f6993de0), [testing/](./testing/) |
-| Qualità (PHPStan, DRY/KISS) | [phpstan-fixes.md](wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-90094e7873), [analysis/](./analysis/), [code-quality-report.md](wiki/reference/raccolta-verifiche.md#code-quality-report-8a6fa1e0a7) |
-| Roadmap | [roadmap/README.md](wiki/reference/raccolta-storie-e-requisiti.md#readme-c274e4859c), [development/](./development/) |
+| Generazione PDF | [html2pdf/README.md](./html2pdf/README.md), [gdpr-pdf-reports.md](./gdpr-pdf-reports.md) |
+| Modelli e migrazioni | [data-models.md](./data-models.md), [models/](./models/), [migrations.md](./migrations.md) |
+| Test | [testing.md](./testing.md), [testing/](./testing/) |
+| Qualità (PHPStan, DRY/KISS) | [phpstan-fixes.md](wiki/topics/phpstan-fixes.md), [analysis/](./analysis/), [code-quality-report.md](./code-quality-report.md) |
+| Roadmap | [roadmap/README.md](./roadmap/README.md), [development/](./development/) |
 | Story BMAD | [stories/](./stories/), [bmad/README.md](./bmad/README.md) — audit corrente: [stories/0020-audit-qualita.story.md](./stories/0020-audit-qualita.story.md) |
 | Task | [tasks/](./tasks/) |
 | Wiki / second brain | [wiki/README.md](./wiki/README.md), [llm-wiki/](./llm-wiki/) |
@@ -54,14 +54,14 @@ Il modulo **Gdpr** gestisce la conformità privacy dell'ecosistema Laraxot:
 
 ## Guide operative
 
-- [Getting Started](wiki/reference/raccolta-funzionalita-parte-b.md#getting-started-f007f6cb65) — installazione e configurazione
-- [Contributing](wiki/reference/raccolta-funzionalita-parte-a.md#contributing-0b82d9a8fc) — workflow di sviluppo e checklist
-- [On-Demand Pattern](wiki/reference/raccolta-architettura.md#on-demand-pattern-f9bad3ffd7) — caricamento efficiente della documentazione
-- [QMD Setup](wiki/reference/raccolta-strumenti.md#qmd-setup-b64aa36846) — ricerca locale
-- [Performance](wiki/reference/raccolta-interfaccia.md#performance-optimization-b51caf660a) — metriche e best practice
-- [Project Structure](wiki/reference/raccolta-funzionalita.md#project-structure-0bdeee35a5) — layout delle cartelle
-- [AI Methodologies](wiki/reference/raccolta-funzionalita.md#ai-methodologies-10cbe47840)
-- Link di ricerca: [cloudflare](wiki/reference/raccolta-funzionalita-parte-a.md#cloudflare-bb58ee4203), [filament](wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd), [google-analytics](wiki/reference/raccolta-funzionalita-parte-b.md#google-analytics-c21d128884), [links](wiki/reference/raccolta-funzionalita-parte-b.md#links-53870392a0), [repo](wiki/reference/raccolta-funzionalita-parte-c.md#repo-3efbeeee5b)
+- [Getting Started](./getting-started.md) — installazione e configurazione
+- [Contributing](./contributing.md) — workflow di sviluppo e checklist
+- [On-Demand Pattern](./ON-DEMAND-PATTERN.md) — caricamento efficiente della documentazione
+- [QMD Setup](./QMD-SETUP.md) — ricerca locale
+- [Performance](./PERFORMANCE-OPTIMIZATION.md) — metriche e best practice
+- [Project Structure](./PROJECT-STRUCTURE.md) — layout delle cartelle
+- [AI Methodologies](./ai-methodologies.md)
+- Link di ricerca: [cloudflare](./cloudflare.md), [filament](./filament.md), [google-analytics](./google-analytics.md), [links](./links.md), [repo](./repo.md)
 
 ## Dipendenze
 
@@ -72,17 +72,17 @@ Il modulo **Gdpr** gestisce la conformità privacy dell'ecosistema Laraxot:
 ## Convenzioni dei nomi
 
 Niente date nei nomi di file e cartelle (la data va nel frontmatter `created:`),
-kebab-case minuscolo. Vedi [file-naming-rules.md](wiki/reference/raccolta-funzionalita-parte-b.md#file-naming-rules-775b95674a).
+kebab-case minuscolo. Vedi [file-naming-rules.md](./file-naming-rules.md).
 | Funzione | Dove | Pagina |
 |---|---|---|
-| Prova dei consensi: una riga `consents` per scelta, revoca con `revoked_at` | `Actions/SaveGdprConsentsAction`, `Actions/Consent/*`, trait `HasGdpr` | [consents.md](wiki/reference/raccolta-funzionalita-parte-a.md#consents-4dfe1a24ec) |
+| Prova dei consensi: una riga `consents` per scelta, revoca con `revoked_at` | `Actions/SaveGdprConsentsAction`, `Actions/Consent/*`, trait `HasGdpr` | [consents.md](consents.md) |
 | Registrazione con tre consensi (privacy, termini, marketing) | `Filament/Widgets/Auth/RegisterWidget` | [registration.md](registration.md), [register-widget-copy-ownership.md](register-widget-copy-ownership.md) |
 | Cancellazione dell'account (soft delete + revoca) | `Actions/Account/DeleteAccountAction`, rotta `account.delete` | [account-deletion.md](account-deletion.md) |
-| Banner cookie e inventario dei cookie | `GdprServiceProvider`, `Http/Middleware/InjectCookieBanner`, `Actions/Cookie/GetCookieInventoryAction` | [cookie-banner.md](wiki/reference/raccolta-funzionalita-parte-a.md#cookie-banner-e6a6a958e3) |
+| Banner cookie e inventario dei cookie | `GdprServiceProvider`, `Http/Middleware/InjectCookieBanner`, `Actions/Cookie/GetCookieInventoryAction` | [cookie-banner.md](cookie-banner.md) |
 | Back office di trattamenti, consensi, eventi, profili | `Filament/Resources/*`, `Filament/Pages/SettingPage` | [admin-panel.md](admin-panel.md) |
 
 Non c'e' ancora: export dei dati dell'interessato, registro delle richieste, job di purga, DPIA, procedura di violazione
-(vedi [data-subject-rights.md](data-subject-rights.md) e [roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)).
+(vedi [data-subject-rights.md](data-subject-rights.md) e [roadmap.md](roadmap.md)).
 
 ## Dipendenze
 

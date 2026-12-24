@@ -61,7 +61,7 @@ test('event_encrypts_ip_and_payload_in_the_database_and_reads_them_in_clear', fu
 
     $rawIp = gdprRawEventValue($event->id, 'ip');
     Assert::assertNotSame('203.0.113.7', $rawIp);
-    Assert::assertSame('203.0.113.7', Crypt::decryptString($rawIp));
+    Assert::assertSame('203.0.113.7', Crypt::decrypt($rawIp));
 
     $fresh = Event::query()->findOrFail($event->id);
     Assert::assertSame('203.0.113.7', $fresh->ip);

@@ -79,6 +79,7 @@ kebab-case minuscolo. Vedi [file-naming-rules.md](wiki/reference/raccolta-funzio
 | Registrazione con tre consensi (privacy, termini, marketing) | `Filament/Widgets/Auth/RegisterWidget` | [registration.md](registration.md), [register-widget-copy-ownership.md](register-widget-copy-ownership.md) |
 | Cancellazione dell'account (soft delete + revoca) | `Actions/Account/DeleteAccountAction`, rotta `account.delete` | [account-deletion.md](account-deletion.md) |
 | Banner cookie e inventario dei cookie | `GdprServiceProvider`, `Http/Middleware/InjectCookieBanner`, `Actions/Cookie/GetCookieInventoryAction` | [cookie-banner.md](wiki/reference/raccolta-funzionalita-parte-a.md#cookie-banner-e6a6a958e3) |
+| Colori del banner cookie (marchio del progetto o tema) | `Actions/Cookie/GetCookieBannerColorsAction` | [cookie-banner-colors.md](cookie-banner-colors.md) |
 | Back office di trattamenti, consensi, eventi, profili | `Filament/Resources/*`, `Filament/Pages/SettingPage` | [admin-panel.md](admin-panel.md) |
 
 Non c'e' ancora: export dei dati dell'interessato, registro delle richieste, job di purga, DPIA, procedura di violazione

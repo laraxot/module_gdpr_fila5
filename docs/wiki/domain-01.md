@@ -1085,7 +1085,7 @@ Tema o modulo, la vista del widget deve rendere:
 | Elemento | Valore |
 |---|---|
 | form | `wire:submit="submit"` |
-| campi | `wire:model` su `first_name`, `last_name`, `email`, `password`, `password_confirmation` |
+| campi | `wire:model` (anche con modificatori: `.blur`, `.live`) su `first_name`, `last_name`, `email`, `password`, `password_confirmation`, quando il tenant li chiede (vedi [registration-short-form.md](../registration-short-form.md)) |
 | etichette dei campi | `gdpr::register.fields.<campo>.label` — le stesse di `RegisterWidget::validationAttributes()` |
 | consensi | `wire:model` su `privacy_accepted`, `terms_accepted`, `marketing_consent` |
 | testi dei consensi | `gdpr::register.consents.privacy_policy_label` / `terms_label` / `marketing_label` |

@@ -25,3 +25,7 @@ Regola: `docs/` ha al massimo 100 file `.md` ricorsivi e 10 sottocartelle ricors
 - [wiki/operations-01.md](wiki/operations-01.md) (1 fonti)
 - [wiki/product-stories-01.md](wiki/product-stories-01.md) (23 fonti)
 - [wiki/testing-quality-01.md](wiki/testing-quality-01.md) (2 fonti)
+
+## Note per argomento
+
+- [registration-short-form.md](registration-short-form.md) — campi della registrazione per tenant (nome, conferma password, privacy e termini in una casella), validazione in linea, requisiti della password

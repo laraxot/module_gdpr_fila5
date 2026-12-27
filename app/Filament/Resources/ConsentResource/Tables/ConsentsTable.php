@@ -12,9 +12,11 @@ use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 class ConsentsTable extends XotBaseResourceTable
 {
     /**
+     * Consensi: trattamento, soggetto, tipo, quando è stato dato ed eventualmente revocato.
+     *
      * @return array<int|string, Column>
      *
-     * @see Modules/Gdpr/docs/manuals/manuale-utente.md
+     * @see Modules/Gdpr/docs/admin-panel-pages.md
      */
     public function getTableColumns(): array
     {
@@ -22,24 +24,15 @@ class ConsentsTable extends XotBaseResourceTable
          * @return array<int|string, \Filament\Tables\Columns\Column>
          */
         return [
-            'id' => IDColumn::make('id')->searchable()->sortable(),
-            TextColumn::make('treatment.name')
-                ->label(__('gdpr::consents.fields.treatment.name.label'))
-                ->searchable(),
-            'subject_id' => TextColumn::make('subject_id')
-                ->label(__('gdpr::consents.fields.subject_id.label'))
-                ->searchable(),
-            // `sortable()` e `toggleable()` arrivano da `Pages/ListConsents`, dove erano codice
-            // morto: la pagina estende `XotBaseListRecords`, i cui hook restituiscono `[]` di
-            // proposito (#297). Le etichette restano quelle di qui.
-            'created_at' => TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: true),
-            'updated_at' => TextColumn::make('updated_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: true),
+            'id' => IDColumn::make('id')->toggleable(isToggledHiddenByDefault: true)->searchable()->sortable(),
+            'treatment.name' => TextColumn::make('treatment.name')->weight('medium')->searchable()->placeholder('—'),
+            'subject_id' => TextColumn::make('subject_id')->limit(13)->copyable()->searchable(),
+            'type' => TextColumn::make('type')->badge()->color('gray')->placeholder('—')->toggleable(),
+            'accepted_at' => TextColumn::make('accepted_at')->dateTime()->sortable()->placeholder('—'),
+            'revoked_at' => TextColumn::make('revoked_at')->dateTime()->sortable()->placeholder('—')->color('danger'),
+            // Niente indirizzo IP nella lista: minimizzazione dei dati, l'IP resta nel record (scelta, non dimenticanza).
+            'created_at' => TextColumn::make('created_at')->dateTime()->sortable()->toggleable(),
+            'updated_at' => TextColumn::make('updated_at')->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
         ];
     }
 }

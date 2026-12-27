@@ -47,7 +47,7 @@ return [
             'label' => 'Eliminato da',
         ],
         'name' => [
-            'label' => 'name',
+            'label' => 'Nome',
         ],
     ],
     'actions' => [

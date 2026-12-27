@@ -12,9 +12,11 @@ use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 class EventsTable extends XotBaseResourceTable
 {
     /**
+     * Eventi privacy: azione (badge), trattamento, soggetto, quando; consenso e IP dal selettore delle colonne.
+     *
      * @return array<int|string, Column>
      *
-     * @see Modules/Gdpr/docs/manuals/manuale-utente.md
+     * @see Modules/Gdpr/docs/admin-panel-pages.md
      */
     public function getTableColumns(): array
     {
@@ -22,34 +24,14 @@ class EventsTable extends XotBaseResourceTable
          * @return array<int|string, \Filament\Tables\Columns\Column>
          */
         return [
-            'id' => IDColumn::make('id')->searchable()->sortable(),
-            'treatment_id' => TextColumn::make('treatment_id')
-                ->label(__('gdpr::events.fields.treatment_id.label'))
-                ->searchable(),
-            'consent.id' => TextColumn::make('consent.id')
-                ->label(__('gdpr::events.fields.consent_id.label'))
-                ->searchable(),
-            'subject_id' => TextColumn::make('subject_id')
-                ->label(__('gdpr::events.fields.subject_id.label'))
-                ->searchable(),
-            'action' => TextColumn::make('action')
-                ->label(__('gdpr::events.fields.action.label'))
-                ->searchable(),
-            // `sortable()` e `toggleable()` arrivano da `Pages/ListEvents`, dove erano codice morto
-            // (#297).
-            //
-            // Quella pagina aveva anche una colonna `ip`, e NON e' stata portata qui: la
-            // minimizzazione dei dati documentata sopra e' una scelta, non una dimenticanza, e
-            // l'indirizzo IP resta nel record e fuori dalla lista. Un travaso meccanico l'avrebbe
-            // riesposto senza che nessuno lo decidesse.
-            'created_at' => TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: true),
-            'updated_at' => TextColumn::make('updated_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: true),
+            'id' => IDColumn::make('id')->toggleable(isToggledHiddenByDefault: true)->searchable()->sortable(),
+            'action' => TextColumn::make('action')->badge()->color('gray')->searchable()->sortable(),
+            'treatment_id' => TextColumn::make('treatment_id')->limit(13)->toggleable(),
+            'subject_id' => TextColumn::make('subject_id')->limit(13)->copyable()->searchable(),
+            'consent_id' => TextColumn::make('consent_id')->limit(13)->toggleable(isToggledHiddenByDefault: true),
+            // Niente indirizzo IP nella lista: minimizzazione dei dati, l'IP resta nel record (scelta, non dimenticanza).
+            'created_at' => TextColumn::make('created_at')->dateTime()->sortable()->toggleable(),
+            'updated_at' => TextColumn::make('updated_at')->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
         ];
     }
 }

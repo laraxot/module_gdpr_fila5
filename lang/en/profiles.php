@@ -13,6 +13,9 @@ return [
         'updated_at' => [
             'label' => 'Updated on',
         ],
+        'name' => [
+            'label' => 'Name',
+        ],
     ],
     'actions' => [
         'delete' => [

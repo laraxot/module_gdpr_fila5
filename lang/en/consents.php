@@ -13,6 +13,15 @@ return [
         'updated_at' => [
             'label' => 'Updated on',
         ],
+        'ip_address' => [
+            'label' => 'IP address',
+        ],
+        'name' => [
+            'label' => 'Name',
+        ],
+        'type' => [
+            'label' => 'Type',
+        ],
     ],
     'actions' => [
         'delete' => [

@@ -13,6 +13,9 @@ return [
         'updated_at' => [
             'label' => 'Updated on',
         ],
+        'ip' => [
+            'label' => 'IP address',
+        ],
     ],
     'actions' => [
         'create' => [

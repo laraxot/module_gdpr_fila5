@@ -152,4 +152,9 @@ return [
             'label' => 'Annulla',
         ],
     ],
+    'model' => [
+        'label' => 'evento privacy',
+        'plural' => 'Eventi privacy',
+        'create' => 'Nuovo evento privacy',
+    ],
 ];

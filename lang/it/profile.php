@@ -131,4 +131,9 @@ return [
             'icon' => 'logout',
         ],
     ],
+    'model' => [
+        'label' => 'profilo privacy',
+        'plural' => 'Profili privacy',
+        'create' => 'Nuovo profilo privacy',
+    ],
 ];

@@ -97,7 +97,7 @@
             <button
                 wire:click="$toggle('show_password')"
                 type="button"
-                class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white transition-colors"
+                class="absolute right-2 top-1/2 inline-flex min-h-8 min-w-8 -translate-y-1/2 items-center justify-center rounded text-slate-400 hover:text-white transition-colors"
                 aria-label="{{ $show_password ? __('gdpr::register.form.hide_password') : __('gdpr::register.form.show_password') }}"
             >
                 @if($show_password)

@@ -126,4 +126,9 @@ return [
             'label' => 'Cancel',
         ],
     ],
+    'model' => [
+        'label' => 'processing activity',
+        'plural' => 'Processing register',
+        'create' => 'New processing activity',
+    ],
 ];

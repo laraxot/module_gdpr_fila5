@@ -14,16 +14,18 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget; // Use the base widget for type 
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * Dopo una registrazione riuscita: login, mail di verifica (un errore non la annulla), notifica e redirect.
+ * Dopo una registrazione riuscita: login, mail di verifica (un errore non la annulla), notifica e pagina d'arrivo (`GetPostLoginUrlAction::forRegistration()`).
  *
  * @see docs/contracts/handle-successful-registration-action.md
  *
  * @contract docs/contracts/handle-successful-registration-action.md
+ * @see Modules/Gdpr/docs/registration-short-form.md
  */
 class HandleSuccessfulRegistrationAction
 {
     use QueueableAction;
 
+    /** @see Modules/Gdpr/docs/registration-short-form.md */
     public function execute(User $user, XotBaseWidget $widget): void
     {
         Auth::login($user);
@@ -44,8 +46,9 @@ class HandleSuccessfulRegistrationAction
             ->success()
             ->send();
 
-        // Come il login: si torna alla pagina che richiedeva l'accesso, altrimenti all'area personale localizzata.
+        // Come il login: si torna alla pagina che richiedeva l'accesso; altrimenti alla pagina d'arrivo della registrazione
+        // (`auth.post_register_path` del tenant, es. il profilo da completare), o a quella del login se non c'e'.
         // Non `route('dashboard')`: nel front office `/{lang}/dashboard` risponde 404 (la pagina Folio del tema la intercetta).
-        $widget->redirectIntended(default: app(GetPostLoginUrlAction::class)->execute());
+        $widget->redirectIntended(default: app(GetPostLoginUrlAction::class)->forRegistration());
     }
 }

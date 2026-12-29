@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Modules\Activity\Models\Activity;
 use Modules\Gdpr\Actions\Consent\RevokeGdprConsentsAction;
+use Modules\Gdpr\Contracts\DeletesOwnAccountContract;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Models\Treatment;
 use Modules\User\Actions\Auth\ConfirmCurrentPasswordAction;
@@ -31,11 +32,18 @@ use Spatie\QueueableAction\QueueableAction;
  * @see docs/contracts/delete-account-action.md
  *
  * @contract docs/contracts/delete-account-action.md
+ *
+ * @see Modules/Gdpr/docs/contracts/delete-account-action.md
  */
 class DeleteAccountAction
 {
     use QueueableAction;
 
+    /**
+     * La rotta delega al `DeletesOwnAccountContract` del progetto, se legato: stessa cancellazione completa della pagina profilo.
+     *
+     * @see Modules/Gdpr/docs/contracts/delete-account-action.md
+     */
     public function __invoke(Request $request): RedirectResponse
     {
         $user = Auth::user();
@@ -64,7 +72,11 @@ class DeleteAccountAction
             'current_password',
         );
 
-        $this->execute($user, $reason);
+        if (app()->bound(DeletesOwnAccountContract::class)) {
+            app(DeletesOwnAccountContract::class)->execute($user, $reason);
+        } else {
+            $this->execute($user, $reason);
+        }
 
         return redirect('/'.app()->getLocale())
             ->with('status', 'gdpr::account.flash.account_deleted');

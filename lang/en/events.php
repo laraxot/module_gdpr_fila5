@@ -17,6 +17,9 @@ return [
         'treatment_id' => ['label' => 'Treatment ID'],
         'consent_id' => ['label' => 'Consent ID'],
         'subject_id' => ['label' => 'Data subject ID'],
+        'ip' => [
+            'label' => 'IP address',
+        ],
     ],
     'actions' => [
         'create' => [

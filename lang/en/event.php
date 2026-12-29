@@ -123,4 +123,9 @@ return [
             'label' => 'Cancel',
         ],
     ],
+    'model' => [
+        'label' => 'privacy event',
+        'plural' => 'Privacy events',
+        'create' => 'New privacy event',
+    ],
 ];

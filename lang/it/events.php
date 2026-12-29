@@ -30,6 +30,9 @@ return [
                 'label' => 'ID consenso',
             ], 'treatment' => ['name' => ['label' => 'Trattamento']],
         ],
+        'ip' => [
+            'label' => 'Indirizzo IP',
+        ],
     ],
     'actions' => [
         'create' => [

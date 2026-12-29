@@ -155,4 +155,9 @@ return [
             'label' => 'Annulla',
         ],
     ],
+    'model' => [
+        'label' => 'trattamento',
+        'plural' => 'Registro dei trattamenti',
+        'create' => 'Nuovo trattamento',
+    ],
 ];

@@ -80,4 +80,9 @@ return [
             'label' => 'Delete profile',
         ],
     ],
+    'model' => [
+        'label' => 'privacy profile',
+        'plural' => 'Privacy profiles',
+        'create' => 'New privacy profile',
+    ],
 ];

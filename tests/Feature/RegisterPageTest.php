@@ -5,6 +5,7 @@ declare(strict_types=1);
 use Livewire\Features\SupportTesting\Testable;
 use Livewire\Livewire;
 use Modules\Gdpr\Filament\Widgets\Auth\RegisterWidget;
+use Modules\Gdpr\Tests\Support\FakeTenantGdprConfig;
 use Modules\Gdpr\Tests\TestCase;
 use Modules\User\Database\Factories\UserFactory;
 use Modules\User\Models\User;
@@ -12,8 +13,10 @@ use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
 
+// Registrazione aperta e modulo completo (default del modulo), qualunque sia la scelta del sito che esegue i test.
 beforeEach(function (): void {
     config(['auth.registration_enabled' => true]);
+    FakeTenantGdprConfig::bind();
 });
 
 /*

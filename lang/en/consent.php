@@ -82,4 +82,9 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
+    'model' => [
+        'label' => 'consent',
+        'plural' => 'Consents',
+        'create' => 'New consent',
+    ],
 ];

@@ -14,6 +14,15 @@ return [
             'label' => 'Updated on',
         ],
         'subject_id' => ['label' => 'Data subject ID'],
+        'ip_address' => [
+            'label' => 'IP address',
+        ],
+        'name' => [
+            'label' => 'Name',
+        ],
+        'type' => [
+            'label' => 'Type',
+        ],
     ],
     'actions' => [
         'delete' => [

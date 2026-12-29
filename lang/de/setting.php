@@ -32,6 +32,27 @@ return [
             'tooltip' => '',
             'description' => '',
         ],
+        'registration_ask_name' => [
+            'label' => 'Vor- und Nachnamen bei der Registrierung abfragen',
+            'placeholder' => '',
+            'helper_text' => 'Aus: Es werden nur E-Mail und Passwort abgefragt; Vor- und Nachname werden später im Profil ergänzt. Bis dahin wird der Teil der E-Mail-Adresse vor dem @ als Name angezeigt.',
+            'tooltip' => '',
+            'description' => '',
+        ],
+        'registration_confirm_password' => [
+            'label' => 'Passwort wiederholen lassen',
+            'placeholder' => '',
+            'helper_text' => 'Aus: ein einziges Passwortfeld mit der Schaltfläche „Passwort anzeigen“.',
+            'tooltip' => '',
+            'description' => '',
+        ],
+        'registration_single_consent' => [
+            'label' => 'Datenschutz und Nutzungsbedingungen in einem Kontrollkästchen',
+            'placeholder' => '',
+            'helper_text' => 'Ein Pflicht-Kontrollkästchen, das auf beide Dokumente verlinkt. Die beiden Zustimmungsnachweise werden trotzdem getrennt gespeichert. Die Marketing-Einwilligung bleibt separat, freiwillig und nicht vorausgewählt.',
+            'tooltip' => '',
+            'description' => '',
+        ],
     ],
     'actions' => [
         'save' => [

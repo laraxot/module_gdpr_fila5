@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ViewErrorBag;
 use Livewire\Livewire;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
 use Modules\Gdpr\Datas\GdprConfigData;
 use Modules\Gdpr\Filament\Widgets\Auth\RegisterWidget;
 use Modules\Gdpr\Models\Consent;
@@ -27,6 +28,8 @@ uses(TestCase::class);
 
 const GDPR_SHORT_PASSWORD = 'Str0ng-Passw0rd!2026';
 
+const GDPR_SHORT_LOCALES = ['it', 'en', 'de', 'es', 'fr', 'ru'];
+
 const GDPR_SHORT_CONFIG = [
     'registration_ask_name' => false,
     'registration_confirm_password' => false,
@@ -34,8 +37,14 @@ const GDPR_SHORT_CONFIG = [
 ];
 
 beforeEach(function (): void {
+    config(['auth.registration_enabled' => true]);
+    // Le lingue del modulo sono piu' di quelle attive nel sito che esegue i test.
+    LaravelLocalization::setSupportedLocales(array_fill_keys(['it', 'en', 'de', 'es', 'fr', 'ru'], ['name' => 'Lingua', 'script' => 'Latn', 'native' => 'Lingua', 'regional' => '']));
     RateLimiter::clear('register|127.0.0.1');
     Notification::fake();
+    // Il modulo si prova da acceso, nelle sue lingue: un sito puo' tenere spenta la registrazione o pubblicarne meno.
+    config(['auth.registration_enabled' => true]);
+    LaravelLocalization::setSupportedLocales(array_fill_keys(GDPR_SHORT_LOCALES, ['name' => 'Lingua di prova']));
 });
 
 it('keeps the full form by default', function (): void {
@@ -46,25 +55,25 @@ it('keeps the full form by default', function (): void {
     Assert::assertTrue($settings->registration_confirm_password);
     Assert::assertFalse($settings->registration_single_consent);
 
-    Livewire::test(RegisterWidget::class)
-        ->set('email', 'full.'.uniqid().'@example.test')
-        ->set('password', GDPR_SHORT_PASSWORD)
-        ->set('privacy_accepted', true)
-        ->call('submit')
-        ->assertHasErrors(['first_name', 'last_name', 'password_confirmation', 'terms_accepted']);
+    $form = Livewire::test(RegisterWidget::class);
+    $form->set('email', 'full.'.uniqid().'@example.test');
+    $form->set('password', GDPR_SHORT_PASSWORD);
+    $form->set('privacy_accepted', true);
+    $form->call('submit');
+    $form->assertHasErrors(['first_name', 'last_name', 'password_confirmation', 'terms_accepted']);
 });
 
 it('creates the account with only email, password and the single consent box', function (): void {
     FakeTenantGdprConfig::bind(GDPR_SHORT_CONFIG);
     $email = 'short.'.uniqid().'@example.test';
 
-    Livewire::test(RegisterWidget::class)
-        ->set('email', $email)
-        ->set('password', GDPR_SHORT_PASSWORD)
-        ->set('privacy_accepted', true)
-        ->call('submit')
-        ->assertHasNoErrors()
-        ->assertRedirect();
+    $form = Livewire::test(RegisterWidget::class);
+    $form->set('email', $email);
+    $form->set('password', GDPR_SHORT_PASSWORD);
+    $form->set('privacy_accepted', true);
+    $form->call('submit');
+    $form->assertHasNoErrors();
+    $form->assertRedirect();
 
     $user = User::query()->where('email', $email)->first();
     Assert::assertInstanceOf(User::class, $user);
@@ -80,13 +89,13 @@ it('ignores name fields sent by hand when the form does not ask them', function 
     FakeTenantGdprConfig::bind(GDPR_SHORT_CONFIG);
     $email = 'tamper.'.uniqid().'@example.test';
 
-    Livewire::test(RegisterWidget::class)
-        ->set('first_name', str_repeat('x', 1000))
-        ->set('email', $email)
-        ->set('password', GDPR_SHORT_PASSWORD)
-        ->set('privacy_accepted', true)
-        ->call('submit')
-        ->assertHasNoErrors();
+    $form = Livewire::test(RegisterWidget::class);
+    $form->set('first_name', str_repeat('x', 1000));
+    $form->set('email', $email);
+    $form->set('password', GDPR_SHORT_PASSWORD);
+    $form->set('privacy_accepted', true);
+    $form->call('submit');
+    $form->assertHasNoErrors();
 
     $user = User::query()->where('email', $email)->firstOrFail();
     Assert::assertSame(strstr($email, '@', true), $user->name);
@@ -96,12 +105,12 @@ it('refuses the account without the single consent box, with its own message', f
     FakeTenantGdprConfig::bind(GDPR_SHORT_CONFIG);
     $email = 'noconsent.'.uniqid().'@example.test';
 
-    Livewire::test(RegisterWidget::class)
-        ->set('email', $email)
-        ->set('password', GDPR_SHORT_PASSWORD)
-        ->call('submit')
-        ->assertHasErrors(['privacy_accepted'])
-        ->assertSee(e((string) __('gdpr::register.consents.single_required')), false);
+    $form = Livewire::test(RegisterWidget::class);
+    $form->set('email', $email);
+    $form->set('password', GDPR_SHORT_PASSWORD);
+    $form->call('submit');
+    $form->assertHasErrors(['privacy_accepted']);
+    $form->assertSee(e((string) __('gdpr::register.consents.single_required')), false);
 
     Assert::assertFalse(User::query()->where('email', $email)->exists());
 });
@@ -110,17 +119,17 @@ it('validates a field when the user leaves it, without revealing existing accoun
     FakeTenantGdprConfig::bind();
     $existing = User::factory()->create(['email' => 'exists.'.uniqid().'@example.test']);
 
-    Livewire::test(RegisterWidget::class)
-        ->set('first_name', 'A')
-        ->assertHasErrors(['first_name'])
-        ->set('first_name', 'Anna')
-        ->assertHasNoErrors(['first_name'])
-        ->set('email', 'wrong')
-        ->assertHasErrors(['email'])
-        ->set('email', $existing->email)
-        ->assertHasNoErrors(['email'])
-        ->set('password', 'short')
-        ->assertHasNoErrors(['password']);
+    $form = Livewire::test(RegisterWidget::class);
+    $form->set('first_name', 'A');
+    $form->assertHasErrors(['first_name']);
+    $form->set('first_name', 'Anna');
+    $form->assertHasNoErrors(['first_name']);
+    $form->set('email', 'wrong');
+    $form->assertHasErrors(['email']);
+    $form->set('email', $existing->email);
+    $form->assertHasNoErrors(['email']);
+    $form->set('password', 'short');
+    $form->assertHasNoErrors(['password']);
 });
 
 it('passes the form options and the password rules to the view', function (): void {
@@ -132,7 +141,7 @@ it('passes the form options and the password rules to the view', function (): vo
         ->assertViewHas('confirmPassword', false)
         ->assertViewHas('singleConsent', true)
         ->assertViewHas('passwordRules', function (array $rules): bool {
-            return array_key_exists('min', $rules) && str_contains((string) $rules['min'], 'characters');
+            return array_key_exists('min', $rules) && is_string($rules['min']) && str_contains($rules['min'], 'characters');
         });
 });
 
@@ -155,4 +164,4 @@ it('renders the short form in the module fallback view', function (string $local
     Assert::assertStringContainsString(e((string) __('gdpr::register.password_rules.title')), $html);
     Assert::assertStringContainsString("\$toggle('show_password')", $html);
     Assert::assertStringNotContainsString('gdpr::register.', $html);
-})->with(['it', 'en', 'de', 'es', 'fr', 'ru']);
+})->with(GDPR_SHORT_LOCALES);

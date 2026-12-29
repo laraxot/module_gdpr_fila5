@@ -36,10 +36,10 @@ class ProfileFactory extends Factory
 
         return [
             ...$key,
-            'first_name' => fake()->firstName(),
-            'last_name' => fake()->lastName(),
+            'first_name' => fake()->randomElement(['NomeTestUno', 'NomeTestDue', 'NomeTestTre']),
+            'last_name' => fake()->randomElement(['CognomeTestUno', 'CognomeTestDue', 'CognomeTestTre']),
             'email' => fake()->unique()->safeEmail(),
-            'phone' => fake()->phoneNumber(),
+            'phone' => '000'.fake()->numerify('#######'),
         ];
     }
 }

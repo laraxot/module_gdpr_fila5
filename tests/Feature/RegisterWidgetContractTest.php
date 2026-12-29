@@ -7,6 +7,7 @@ namespace Modules\Gdpr\Tests\Feature;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\ViewErrorBag;
 use Livewire\Livewire;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
 use Modules\Gdpr\Filament\Widgets\Auth\RegisterWidget;
 use Modules\Gdpr\Tests\Support\FakeTenantGdprConfig;
 use Modules\Gdpr\Tests\TestCase;
@@ -20,7 +21,10 @@ uses(TestCase::class);
 // Registrazione aperta e modulo completo (default del modulo), qualunque sia la scelta del sito che esegue i test.
 beforeEach(function (): void {
     config(['auth.registration_enabled' => true]);
+    // Le lingue del modulo sono piu' di quelle attive nel sito che esegue i test.
+    LaravelLocalization::setSupportedLocales(array_fill_keys(GDPR_REGISTER_LOCALES, ['name' => 'Lingua', 'script' => 'Latn', 'native' => 'Lingua', 'regional' => '']));
     FakeTenantGdprConfig::bind();
+    LaravelLocalization::setSupportedLocales(array_fill_keys(GDPR_REGISTER_LOCALES, ['name' => 'Lingua di prova']));
 });
 
 /*

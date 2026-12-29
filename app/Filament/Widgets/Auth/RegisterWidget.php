@@ -228,7 +228,7 @@ class RegisterWidget extends XotBaseWidget
 
         $validatedData = app(ValidateUserDataAction::class)->execute($formData);
         // `name` e' il nome mostrato in testata, nei commenti e nelle email: senza, la testata mostrava l'indirizzo email.
-        $validatedData['name'] = trim($this->first_name.' '.$this->last_name);
+        $validatedData['name'] = trim($formData['first_name'].' '.$formData['last_name']);
         $this->logRegistrationAttempt();
 
         $consents = app(CollectGdprConsentsAction::class)->execute($this->privacy_accepted, $this->terms_accepted, $this->marketing_consent);

@@ -14,12 +14,12 @@ uses(TestCase::class);
 it('crea un profilo con la factory e lo rilegge dal database', function (): void {
     $profile = Profile::factory()->create();
 
-    expect((string) $profile->getKey())->not->toBe('');
+    expect($profile->getKey())->not->toBeEmpty();
 
-    $stored = Profile::query()->find($profile->getKey());
+    $stored = Profile::query()->whereKey($profile->getKey())->first();
 
     expect($stored)->toBeInstanceOf(Profile::class)
-        ->and($stored?->email)->toBe($profile->email);
+        ->and($stored?->getAttribute('email'))->toBe($profile->getAttribute('email'));
 });
 
 it('crea due profili con chiavi diverse', function (): void {

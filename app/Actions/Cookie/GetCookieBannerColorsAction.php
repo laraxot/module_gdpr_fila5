@@ -18,7 +18,7 @@ use Spatie\QueueableAction\QueueableAction;
  * - `on_primary`: testo sui pulsanti, bianco se raggiunge il contrasto AA (4,5:1), altrimenti scuro;
  * - `text`: link e pulsante a contorno su fondo bianco, il primo shade dal 600 in giù con contrasto AA.
  *
- * @see ../../../docs/cookie-banner-colors.md
+ * @see Modules/Gdpr/docs/README.md
  */
 class GetCookieBannerColorsAction
 {

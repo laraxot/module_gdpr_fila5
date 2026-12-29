@@ -25,7 +25,9 @@ final class FakeTenantGdprConfig
             /**
              * @param  array<string, mixed>  $config
              */
-            public function __construct(private readonly array $config) {}
+            public function __construct(private readonly array $config)
+            {
+            }
 
             /**
              * @return array<string, mixed>

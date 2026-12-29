@@ -28,7 +28,7 @@
             maxlength="255"
             autocomplete="given-name"
             class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
-            aria-describedby="first_name_error"
+            @error('first_name') aria-invalid="true" aria-describedby="first_name_error" @enderror
         >
         @error('first_name')
             <p id="first_name_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
@@ -49,7 +49,7 @@
             maxlength="255"
             autocomplete="family-name"
             class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
-            aria-describedby="last_name_error"
+            @error('last_name') aria-invalid="true" aria-describedby="last_name_error" @enderror
         >
         @error('last_name')
             <p id="last_name_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
@@ -71,7 +71,7 @@
             maxlength="255"
             autocomplete="email"
             class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
-            aria-describedby="email_error"
+            @error('email') aria-invalid="true" aria-describedby="email_error" @enderror
         >
         @error('email')
             <p id="email_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
@@ -92,7 +92,7 @@
                 required
                 autocomplete="new-password"
                 class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700 pr-12"
-                aria-describedby="password_error"
+                @error('password') aria-invalid="true" aria-describedby="password_error" @enderror
             >
             <button
                 wire:click="$toggle('show_password')"
@@ -111,7 +111,7 @@
             <p id="password_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
         @if($passwordRules !== [])
-            <div id="password_rules" class="mt-2 text-sm text-slate-300">
+            <div id="password_rules" class="mt-2 text-sm text-gray-700">
                 <p>{{ __('gdpr::register.password_rules.title') }}</p>
                 <ul class="mt-1 list-disc pl-5">
                     @foreach($passwordRules as $text)
@@ -136,7 +136,7 @@
             required
             autocomplete="new-password"
             class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
-            aria-describedby="password_confirmation_error"
+            @error('password_confirmation') aria-invalid="true" aria-describedby="password_confirmation_error" @enderror
         >
         @error('password_confirmation')
             <p id="password_confirmation_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
@@ -153,6 +153,7 @@
                 id="privacy_accepted"
                 name="privacy_accepted"
                 required
+                @error('privacy_accepted') aria-invalid="true" aria-describedby="privacy_accepted_error" @enderror
                 class="mt-1 w-6 h-6 text-primary-700 border-gray-500 rounded focus:ring-primary-700 focus:ring-2"
             >
             <label for="privacy_accepted" class="pt-1 text-sm text-gray-700">
@@ -161,12 +162,12 @@
             </label>
         </div>
         @error('privacy_accepted')
-            <p class="text-sm text-red-700">{{ $message }}</p>
+            <p id="privacy_accepted_error" class="text-sm text-red-700">{{ $message }}</p>
         @enderror
 
         @if($singleConsent)
             <p class="ml-7 text-sm">
-                <a href="{{ \Mcamara\LaravelLocalization\Facades\LaravelLocalization::localizeUrl('/terms') }}" target="_blank" rel="noopener" class="underline text-white">{{ __('gdpr::register.consents.terms_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
+                <a href="{{ \Mcamara\LaravelLocalization\Facades\LaravelLocalization::localizeUrl('/terms') }}" target="_blank" rel="noopener" class="underline text-primary-700">{{ __('gdpr::register.consents.terms_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
             </p>
         @else
         <div class="flex items-start gap-3">
@@ -176,6 +177,7 @@
                 id="terms_accepted"
                 name="terms_accepted"
                 required
+                @error('terms_accepted') aria-invalid="true" aria-describedby="terms_accepted_error" @enderror
                 class="mt-1 w-6 h-6 text-primary-700 border-gray-500 rounded focus:ring-primary-700 focus:ring-2"
             >
             <label for="terms_accepted" class="pt-1 text-sm text-gray-700">
@@ -184,7 +186,7 @@
             </label>
         </div>
         @error('terms_accepted')
-            <p class="text-sm text-red-700">{{ $message }}</p>
+            <p id="terms_accepted_error" class="text-sm text-red-700">{{ $message }}</p>
         @enderror
         @endif
 

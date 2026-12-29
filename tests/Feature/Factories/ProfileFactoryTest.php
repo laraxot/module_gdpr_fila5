@@ -7,7 +7,7 @@ use Modules\Gdpr\Tests\TestCase;
 
 /*
  * La factory del profilo Gdpr dà la chiave quando `profiles.id` è una stringa: mai righe con id vuoto.
- * Doc: Modules/Gdpr/docs/factories.md
+ * Doc: Modules/Gdpr/docs/admin-panel-pages.md
  */
 uses(TestCase::class);
 

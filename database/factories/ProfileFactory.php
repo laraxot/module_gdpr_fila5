@@ -12,7 +12,7 @@ use Modules\Gdpr\Models\Profile;
  *
  * @extends Factory<Profile>
  *
- * @see Modules/Gdpr/docs/factories.md
+ * @see Modules/Gdpr/docs/admin-panel-pages.md
  */
 class ProfileFactory extends Factory
 {
@@ -28,7 +28,7 @@ class ProfileFactory extends Factory
      *
      * @return array<string, mixed>
      *
-     * @see Modules/Gdpr/docs/factories.md
+     * @see Modules/Gdpr/docs/admin-panel-pages.md
      */
     public function definition(): array
     {

@@ -18,7 +18,8 @@ final class CookieInventoryData extends Data
      */
     public function __construct(
         public readonly array $cookies,
-    ) {}
+    ) {
+    }
 
     /**
      * @return list<CookieCategory> categorie non tecniche presenti nell'inventario

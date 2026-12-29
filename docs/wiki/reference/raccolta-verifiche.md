@@ -13,25 +13,25 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Code Quality Improvement Report — Gdpr](#code-quality-improvement-report-3fb7c8d630) · `analysis/code-quality-improvement-report.md`
 - [code quality report](#code-quality-report-d2c57066cf) · `analysis/code-quality-report.md`
 - [Code redundancy audit — Gdpr](#code-redundancy-audit-ee1d00429a) · `analysis/code-redundancy-audit.md`
-- [Code Quality Improvement Report — Gdpr](#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md`
-- [code quality report](#code-quality-report-8a6fa1e0a7) · `code-quality-report.md`
+- [Code Quality Improvement Report — Gdpr](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md`
+- [code quality report](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#code-quality-report-8a6fa1e0a7) · `code-quality-report.md`
 - [Rimozione probe model PHPStan (GdprPhpstanTraitProbe)](#phpstan-probe-model-removal-31b116d1b0) · `concepts/phpstan-probe-model-removal.md`
-- [coverage](#coverage-24dc28a0db) · `coverage.md`
+- [coverage](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#coverage-24dc28a0db) · `coverage.md`
 - [database testing configuration](#database-testing-configuration-3f595828cd) · `database-testing-configuration.md`
-- [model factory seeder audit](#model-factory-seeder-audit-4aea3aa282) · `model-factory-seeder-audit.md`
-- [phpmd report](#phpmd-report-b9a8e18816) · `phpmd-report.md`
-- [phpmd](#phpmd-dc0316b07a) · `phpmd.md`
+- [model factory seeder audit](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#model-factory-seeder-audit-4aea3aa282) · `model-factory-seeder-audit.md`
+- [phpmd report](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpmd-report-b9a8e18816) · `phpmd-report.md`
+- [phpmd](../../../../Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpmd-dc0316b07a) · `phpmd.md`
 - [phpstan analysis gdpr](#phpstan-analysis-gdpr-ed5311ebcb) · `phpstan-analysis-gdpr.md`
-- [phpstan complete fixes](#phpstan-complete-fixes-40316695a3) · `phpstan-complete-fixes.md`
-- [phpstan compliance status](#phpstan-compliance-status-b169b42b5a) · `phpstan-compliance-status.md`
-- [phpstan compliance](#phpstan-compliance-75fe8cc31c) · `phpstan-compliance.md`
-- [phpstan fixes](#phpstan-fixes-9c9c7e8451) · `phpstan-fixes-.md`
+- [phpstan complete fixes](../../../../Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-complete-fixes-40316695a3) · `phpstan-complete-fixes.md`
+- [phpstan compliance status](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-status-b169b42b5a) · `phpstan-compliance-status.md`
+- [phpstan compliance](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-75fe8cc31c) · `phpstan-compliance.md`
+- [phpstan fixes](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-9c9c7e8451) · `phpstan-fixes-.md`
 
 <a id="code-quality-improvement-report-3fb7c8d630"></a>
 
 ## Code Quality Improvement Report — Gdpr
 
-Fonte `analysis/code-quality-improvement-report.md`
+Fonte `analysis/code-quality-improvement-report.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -56,87 +56,14 @@ superseded_by: ../code-quality-improvement-report.md
 
 </details>
 
-# Code Quality Improvement Report — Gdpr
-
-> Baseline statica riproducibile per orientare il miglioramento. I conteggi sono segnali, non sostituiscono PHPStan, Pest o la review del flusso reale.
-
-## Baseline
-
-| Indicatore | Valore |
-|---|---:|
-| File PHP applicativi/database/route | 94 |
-| File di test PHP | 39 |
-| Rapporto test/file PHP | 41% |
-| Candidati senza strict types | 94 |
-| Marker TODO/FIXME/HACK/XXX | 0 |
-| Estensioni Filament potenzialmente dirette | 0 |
-| Controller da classificare FO/BO | 0 |
-| Classi in app/Services o app/Support | 0 |
-| Priorità iniziale | **media** |
-
-Rilevazione del 17 luglio 2026 sul working tree locale; esclusi vendor e dipendenze esterne.
-
-## Rischi e priorità
-
-1. **Type safety:** verificare i candidati e introdurre strict types nei file toccati, con tipi concreti e senza nuovi mixed.
-2. **Regressioni:** il rapporto file/test non misura copertura. Proteggere prima autorizzazioni, scritture DB, business rule e bug noti.
-3. **Laraxot:** confrontare ogni estensione Filament segnalata con XotBase/LangBase. Classificare i controller: vietati nel front office.
-4. **Debito:** ogni marker residuo deve avere owner, motivazione e criterio di rimozione.
-5. **Boundary:** non aggiungere business logic in Service/Support; riusare Actions con QueueableAction.
-
-## Piano
-
-### P0 — baseline affidabile
-
-- Eseguire PHPStan L10 e Pest sul solo componente, senza modificare phpstan.neon per occultare errori.
-- Classificare gli esiti come errore reale, dipendenza, test fragile o falso positivo documentato.
-- Conservare comando ed esito ripetibile per ogni correzione.
-
-### P1 — rischio di regressione
-
-- Aggiungere il test minimo che fallisce per ogni flusso critico scoperto.
-- Correggere la causa nel punto condiviso dopo aver verificato tutti i caller.
-- Sostituire estensioni Filament dirette con la base Laraxot omologa.
-
-### P2 — manutenibilità
-
-- Eliminare codice morto, duplicati e wrapper senza valore prima di nuove astrazioni.
-- Riportare business logic dispersa nelle Actions owner già esistenti.
-- Separare metodi solo lungo responsabilità osservabili.
-
-### P3 — continuità
-
-- Gate CI scoped: PHPStan L10, Pest, formattazione e audit architetturali già presenti.
-- Aggiornare il report solo con metriche ripetibili e tracciamento pertinente.
-
-## Modifiche effettive da fare
-
-
-
-- [ ] PHPStan L10 scoped senza errori non giustificati.
-- [ ] Pest scoped verde sui flussi critici.
-- [ ] Nessuna nuova estensione Filament diretta o controller FO.
-- [ ] Nessuna nuova business logic in Services/Support.
-- [ ] File PHP modificati con strict types e tipi concreti.
-- [ ] Debito residuo con owner e criterio di rimozione.
-
-## Criteri di uscita
-
-## Verifica
-
-Dalla cartella laravel/:
-
-    ./vendor/bin/phpstan analyse Modules/Gdpr --memory-limit=-1
-    ./vendor/bin/pest Modules/Gdpr/tests
-
-Limite deliberato: niente coverage, mutation score o metriche di complessità finché PHPStan, Pest e review mirata bastano a decidere.
+Testo uguale o quasi a [Code Quality Improvement Report — Gdpr](#code-quality-improvement-report-60ee276c3c). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-verifiche.md`.
 
 
 <a id="code-quality-report-d2c57066cf"></a>
 
 ## code quality report
 
-Fonte `analysis/code-quality-report.md`
+Fonte `analysis/code-quality-report.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -155,113 +82,7 @@ superseded_by: ../code-quality-report.md
 
 </details>
 
-# Code quality — modulo Gdpr
-
-Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (ruleset codesize+unusedcode), grep mirati (TODO/FIXME/@deprecated, dd()/dump(), facade in app/Actions, extends Filament diretto), rapporto file test/app.
-
-## Numeri
-
-- File in `app/`: 74
-- File di test: 39 — rapporto test/app: 52%
-- File con TODO/FIXME/@deprecated: 0
-- PHPStan: 0 errori (livello max, sweep repo-wide 2026-07-16/17)
-- Violazioni PHPMD (codesize+unusedcode): 22
-- File in `app/Actions/` che importano Facade Laravel direttamente (violazione pattern QueueableAction, vedi skill `queueable-action-trait`): 4
-
-### File con Facade in Actions da convertire
-
-- Modules/Gdpr/app/Actions/SaveGdprConsentsAction.php
-- Modules/Gdpr/app/Actions/Registration/HandleSuccessfulRegistrationAction.php
-- Modules/Gdpr/app/Actions/Validation/ValidateUserDataAction.php
-- Modules/Gdpr/app/Actions/Registration/HandleRegistrationErrorAction.php
-
-## Stato architetturale
-
-- Nessuna violazione `extends \Filament\...` diretto rilevata (regola XotBase rispettata).
-
-## Azioni consigliate
-
-- Convertire le 4 Action con Facade dirette al pattern QueueableAction (niente facade nella cartella Actions).
-
-## Confronto con gli altri moduli (rapporto test/app)
-
-| Modulo | app | test | % | facade-in-Actions |
-|---|---|---|---|---|
-| Activity | - | - | 127% | 5 |
-| AI | - | - | 42% | 2 |
-| Blog | - | - | 0% | 2 |
-| Cms | - | - | 102% | 1 |
-| Comment | - | - | 26% | 2 |
-| Employee | - | - | 26% | 1 |
-| Gdpr | - | - | 52% | 4 |
-| Geo | - | - | 41% | 34 |
-| Job | - | - | 21% | 3 |
-| Lang | - | - | 30% | 3 |
-| Media | - | - | 11% | 10 |
-| Notify | - | - | 61% | 21 |
-| Rating | - | - | 7% | 0 |
-| Seo | - | - | 100% | 0 |
-| TechPlanner | - | - | 2% | 0 |
-| Tenant | - | - | 75% | 6 |
-| UI | - | - | 34% | 4 |
-| User | - | - | 23% | 4 |
-| Xot | - | - | 28% | 57 |
-
-
-
-## Come migliorare — modifiche effettive da fare
-
-### 1. Rimuovere le Facade da `app/Actions/`
-
-Regola del progetto (skill `queueable-action-trait`): nelle Action **niente Facade**, le dipendenze si iniettano nel costruttore — il container le risolve automaticamente quando l'Action viene chiamata con `app(XxxAction::class)->execute(...)`.
-
-Facade usate in questo modulo e relativa dipendenza da iniettare al loro posto:
-
-| Facade | Inietta invece |
-|---|---|
-| `Auth::` | `Illuminate\Contracts\Auth\Factory` |
-| `Hash::` | `Illuminate\Contracts\Hashing\Hasher` |
-| `Log::` | `Psr\Log\LoggerInterface` |
-
-**Esempio concreto** — `Modules/Gdpr/app/Actions/Registration/HandleRegistrationErrorAction.php`:
-
-```php
-// PRIMA
-use Illuminate\Support\Facades\Http;
-
-class XxxAction
-{
-    use QueueableAction;
-
-    public function execute(string $arg): mixed
-    {
-        $response = Http::get($url);
-        // ...
-    }
-}
-
-// DOPO
-use Illuminate\Http\Client\Factory as HttpFactory;
-
-class XxxAction
-{
-    use QueueableAction;
-
-    public function __construct(private readonly HttpFactory $http)
-    {
-    }
-
-    public function execute(string $arg): mixed
-    {
-        $response = $this->http->get($url);
-        // ...
-    }
-}
-```
-
-Vantaggio pratico: l'Action diventa testabile senza `Http::fake()` globale — nei test Pest si passa un mock/fake del client via `app()->instance(HttpFactory::class, $fakeClient)` o via binding nel service provider di test.
-
-File da convertire in questo modulo (elenco sopra in "Numeri"), uno alla volta, con `php -l` + PHPStan L max sul singolo file dopo ogni modifica.
+Testo uguale o quasi a [code quality report](#code-quality-report-8a6fa1e0a7). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-verifiche.md`.
 
 
 <a id="code-redundancy-audit-ee1d00429a"></a>
@@ -377,28 +198,6 @@ Aprire issue mirata per i primi 3 file grandi o per il duplicato cross-owner piu
 
 Fonte `code-quality-improvement-report.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Code Quality Improvement Report — Gdpr"
-type: report
-tags: [code-quality, phpstan, pest, maintainability]
-module: "Gdpr"
-created: 2026-07-17
-updated: 2026-07-17
-qmd: "code quality baseline PHPStan Pest strict types Laraxot Gdpr"
-story: STORY-001
-issues:
-  - "https://github.com/laraxot/base_techplanner_fila5/issues/46"
-discussions:
-  - "https://github.com/laraxot/base_techplanner_fila5/discussions/47"
-related:
-  - "../../../../docs/stories/STORY-001-code-quality-moduli-temi.md"
-status: draft
-~~~
-
-</details>
-
 # Code Quality Improvement Report — Gdpr
 
 > Baseline statica riproducibile per orientare il miglioramento. I conteggi sono segnali, non sostituiscono PHPStan, Pest o la review del flusso reale.
@@ -480,22 +279,6 @@ Limite deliberato: niente coverage, mutation score o metriche di complessità fi
 ## code quality report
 
 Fonte `code-quality-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "code quality report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "code quality report"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Code quality — modulo Gdpr
 
@@ -612,27 +395,6 @@ File da convertire in questo modulo (elenco sopra in "Numeri"), uno alla volta, 
 
 Fonte `concepts/phpstan-probe-model-removal.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "phpstan probe model removal"
-issues: []
-discussions: []
-title: "Rimozione probe model PHPStan (GdprPhpstanTraitProbe)"
-type: concept
-module: Gdpr
-tags: [phpstan, trait, probe, no-phpstan-probe-models, quality]
-created: 2026-07-16
-updated: 2026-07-16
-related:
-  - ../../../../../docs/wiki/rules/no-phpstan-probe-models.md
-  - ../../Xot/docs/wiki/concepts/phpstan-partial-scope-false-positives.md
-  - ../roadmap/quality-fixes-log.md
-status: draft
-~~~
-
-</details>
-
 # Rimozione probe model PHPStan — GdprPhpstanTraitProbe
 
 ## Cosa
@@ -690,22 +452,6 @@ un refactor separato, non incluso qui per non allargare lo scope.
 ## coverage
 
 Fonte `coverage.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coverage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coverage"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Code Coverage: Gdpr
 
@@ -798,22 +544,6 @@ status: draft
 ## database testing configuration
 
 Fonte `database-testing-configuration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "database testing configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "database testing configuration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Database Testing Configuration for GDPR Module
 
@@ -1004,26 +734,7 @@ protected function setUp(): void
 
 ## model factory seeder audit
 
-Fonte `model-factory-seeder-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model factory seeder audit"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model factory seeder audit"
-issues: []
-discussions: []
-module: theme
-topic: model-factory-seeder-audit
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `model-factory-seeder-audit.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1034,22 +745,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 Fonte `phpmd-report.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpmd report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpmd report"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Phpmd Report
 
 ./laravel/Modules/Gdpr/tests/TestCase.php:37  UnusedFormalParameter  Avoid unused parameters such as '$app'.
@@ -1059,26 +754,7 @@ status: draft
 
 ## phpmd
 
-Fonte `phpmd.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpmd"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpmd"
-issues: []
-discussions: []
-module: theme
-topic: phpmd
-canonical: ../../../Themes/docs/shared-components/phpmd-report.txt
-status: stub
-~~~
-
-</details>
+Fonte `phpmd.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/phpmd-report.txt
 
@@ -1088,22 +764,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/phpmd-report
 ## phpstan analysis gdpr
 
 Fonte `phpstan-analysis-gdpr.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan analysis gdpr"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpstan analysis gdpr"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # PHPStan Analysis - Gdpr Module
 
@@ -1271,22 +931,6 @@ function createConsent(array $attributes = []): Consent
 
 Fonte `phpstan-complete-fixes.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan complete fixes"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpstan complete fixes"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # PHPStan Complete Fixes 2025 - Gdpr Module
 
 **Status**: ✅ **COMPLETATO CON SUCCESSO**
@@ -1356,22 +1000,6 @@ Note: Using configuration file phpstan.neon.
 
 Fonte `phpstan-compliance-status.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan compliance status"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpstan compliance status"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # PHPStan Level 10 Compliance Status
 
 
@@ -1436,22 +1064,6 @@ To maintain PHPStan compliance:
 
 Fonte `phpstan-compliance.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan compliance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpstan compliance"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # PHPStan Compliance - GDPR Module
 
 ## Status: ✅ FULLY COMPLIANT
@@ -1502,22 +1114,6 @@ The module adheres to:
 ## phpstan fixes
 
 Fonte `phpstan-fixes-.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan fixes "
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phpstan fixes "
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # PHPStan Fixes - Gdpr Module - 2025-10-13
 

@@ -10,7 +10,7 @@ return [
             'name' => 'GDPR',
             'description' => 'Manage user privacy profiles',
         ],
-        'label' => 'Privacy Profiles',
+        'label' => 'Privacy profiles',
         'sort' => '22',
         'icon' => 'gdpr-profile',
     ],
@@ -78,10 +78,6 @@ return [
         ],
         'delete' => [
             'label' => 'Delete profile',
-        ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
         ],
     ],
 ];

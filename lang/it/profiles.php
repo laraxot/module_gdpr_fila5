@@ -20,7 +20,7 @@ return [
             'label' => 'Cognome',
         ],
         'email' => [
-            'label' => 'Email',
+            'label' => 'E-mail',
         ],
         'phone' => [
             'label' => 'Telefono',
@@ -35,7 +35,7 @@ return [
             'label' => 'Nome completo',
         ],
         'user_id' => [
-            'label' => 'Utente',
+            'label' => 'ID utente',
         ],
         'created_by' => [
             'label' => 'Creato da',
@@ -47,14 +47,14 @@ return [
             'label' => 'Eliminato da',
         ],
         'name' => [
-            'label' => 'name',
+            'label' => 'Nome',
         ],
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'create' => [
             'label' => 'create',
@@ -63,10 +63,19 @@ return [
             'label' => 'layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun profilo',
+        'empty_description' => 'Non ci sono profili da mostrare: crea il primo profilo o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-user-circle',
     ],
 ];

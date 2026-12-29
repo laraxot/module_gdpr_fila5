@@ -10,7 +10,7 @@ return [
             'name' => 'GDPR',
             'description' => 'Gestione dei consensi privacy',
         ],
-        'label' => 'Gestione Consensi',
+        'label' => 'Consensi',
         'sort' => 62,
         'icon' => 'gdpr-consent',
     ],
@@ -22,7 +22,7 @@ return [
             'description' => '',
         ],
         'type' => [
-            'label' => 'Tipo Consenso',
+            'label' => 'Tipo consenso',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -70,7 +70,7 @@ return [
             'description' => '',
         ],
         'id' => [
-            'label' => 'id',
+            'label' => 'ID',
         ],
         'treatment' => [
             'name' => [
@@ -78,13 +78,13 @@ return [
             ],
         ],
         'subject_id' => [
-            'label' => 'subject_id',
+            'label' => 'Soggetto',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
     ],
     'statuses' => [
@@ -101,11 +101,6 @@ return [
         'deny' => 'Nega',
         'withdraw' => 'Revoca',
         'renew' => 'Rinnova',
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
-            'label' => 'logout',
-        ],
         'profile' => [
             'label' => 'Profilo',
         ],

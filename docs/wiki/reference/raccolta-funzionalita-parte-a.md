@@ -10,10 +10,10 @@ updated: 2026-12-23
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [bottlenecks](#bottlenecks-162feaeb51) · `bottlenecks.md`
+- [bottlenecks](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51) · `bottlenecks.md`
 - [Case Sensitivity Rules - Gdpr Module](#case-sensitivity-rules-c94f3d8346) · `case-sensitivity-rules.md`
-- [case variant collisions](#case-variant-collisions-c048a665e8) · `case-variant-collisions.md`
-- [changelog](#changelog-3bd14d0781) · `changelog.md`
+- [case variant collisions](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#case-variant-collisions-c048a665e8) · `case-variant-collisions.md`
+- [changelog](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#changelog-3bd14d0781) · `changelog.md`
 - [cloudflare](#cloudflare-bb58ee4203) · `cloudflare.md`
 - [comparison](#comparison-846b2b3894) · `comparison.md`
 - [conflicts](#conflicts-28e786b733) · `conflicts.md`
@@ -29,49 +29,30 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [cookie consent](#cookie-consent-75aaf34779) · `cookie_consent.md`
 - [Integrazione della cookiebar (superato)](#cookiebar-integration-4d0e8b480c) · `cookiebar-integration.md`
 - [core functionality](#core-functionality-8818d7d702) · `core-functionality.md`
-- [custom 404 page](#custom-404-page-1ac71ebd26) · `custom-404-page.md`
-- [custom 404 page](#custom-404-page-a87230b72f) · `custom_404_page.md`
+- [custom 404 page](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#custom-404-page-1ac71ebd26) · `custom-404-page.md`
+- [custom 404 page](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#custom-404-page-a87230b72f) · `custom_404_page.md`
 - [customization](#customization-131c6a14a1) · `customization.md`
-- [Customizing Your Site](#customizing-your-site-4eb0abbdbe) · `customizing-your-site.md`
-- [Customizing Your Site](#customizing-your-site-89c1819554) · `customizing_your_site.md`
-- [Cyclomatic Complexity Report - Module: Gdpr](#cyclomatic-complexity-report-021c74e22e) · `cyclomatic-complexity-report.md`
-- [dependencies](#dependencies-1bdc56ae5b) · `dependencies.md`
-- [dependency intelligence](#dependency-intelligence-535a24e29f) · `dependency-intelligence.md`
+- [Customizing Your Site](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#customizing-your-site-4eb0abbdbe) · `customizing-your-site.md`
+- [Customizing Your Site](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#customizing-your-site-89c1819554) · `customizing_your_site.md`
+- [Cyclomatic Complexity Report - Module: Gdpr](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#cyclomatic-complexity-report-021c74e22e) · `cyclomatic-complexity-report.md`
+- [dependencies](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#dependencies-1bdc56ae5b) · `dependencies.md`
+- [dependency intelligence](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f) · `dependency-intelligence.md`
 - [development](#development-a8a79d0841) · `development.md`
 - [Digest raw](#archive-raw-bb1010fc52) · `digests/archive-raw.md`
-- [Digest root-md-files](#archive-root-md-files-0f89cbf4ec) · `digests/archive-root-md-files.md`
-- [docs health](#docs-health-886fe905e7) · `docs-health.md`
-- [DRY & KISS Analysis - Modulo Gdpr](#dry-kiss-analysis-c81ace1738) · `dry-kiss-analysis-.md`
+- [Digest root-md-files](../../../../Geo/docs/wiki/reference/raccolta-funzionalita.md#archive-root-md-files-0f89cbf4ec) · `digests/archive-root-md-files.md`
+- [docs health](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#docs-health-886fe905e7) · `docs-health.md`
+- [DRY & KISS Analysis - Modulo Gdpr](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#dry-kiss-analysis-c81ace1738) · `dry-kiss-analysis-.md`
 - [🐄✨ DRY & KISS Analysis - Modulo Gdpr](#dry-kiss-analysis-conflict-3d3f1baab1) · `dry-kiss-analysis-conflict.md`
-- [dry kiss analysis](#dry-kiss-analysis-91afb28b93) · `dry-kiss-analysis.md`
-- [File Duplicati da Eliminare - Modulo Gdpr](#duplicate-files-to-remove-75a97e5f14) · `duplicate-files-to-remove.md`
-- [Analisi Metodi Duplicati - Modulo Gdpr](#duplicate-methods-analysis-2ce5b65c3c) · `duplicate-methods-analysis.md`
-- [duplicate methods](#duplicate-methods-c6d1b33d8d) · `duplicate_methods.md`
+- [dry kiss analysis](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#dry-kiss-analysis-91afb28b93) · `dry-kiss-analysis.md`
+- [File Duplicati da Eliminare - Modulo Gdpr](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#duplicate-files-to-remove-75a97e5f14) · `duplicate-files-to-remove.md`
+- [Analisi Metodi Duplicati - Modulo Gdpr](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#duplicate-methods-analysis-2ce5b65c3c) · `duplicate-methods-analysis.md`
+- [duplicate methods](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#duplicate-methods-c6d1b33d8d) · `duplicate_methods.md`
 
 <a id="bottlenecks-162feaeb51"></a>
 
 ## bottlenecks
 
-Fonte `bottlenecks.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bottlenecks"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bottlenecks"
-issues: []
-discussions: []
-module: theme
-topic: bottlenecks
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `bottlenecks.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -128,22 +109,6 @@ cd Modules/Gdpr
 
 Fonte `case-variant-collisions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "case variant collisions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "case variant collisions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Collisioni di nome per sola differenza di maiuscole
 
 **Misurato**: 2026-08-31
@@ -193,26 +158,7 @@ crescere. Vedi il punto 4 del quadro generale.
 
 ## changelog
 
-Fonte `changelog.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "changelog"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "changelog"
-issues: []
-discussions: []
-module: theme
-topic: CHANGELOG
-canonical: ../../../Themes/docs/shared-components/CHANGELOG.md
-status: stub
-~~~
-
-</details>
+Fonte `changelog.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/CHANGELOG.md
 
@@ -233,26 +179,7 @@ https://github.com/coderflexx/filament-turnstile
 
 ## comparison
 
-Fonte `comparison.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "comparison"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "comparison"
-issues: []
-discussions: []
-module: theme
-topic: comparison
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `comparison.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -262,22 +189,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## conflicts
 
 Fonte `conflicts.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflicts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflicts"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Conflitti - Gdpr
 
@@ -291,22 +202,6 @@ status: draft
 ## conflitti merge risolti
 
 Fonte `conflitti-merge-risolti.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflitti merge risolti"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflitti merge risolti"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Conflitti di Merge in Modulo GDPR
 
@@ -447,7 +342,7 @@ https://github.com/maize-tech/laravel-legal-consent
 
 ## cookie consent
 
-Fonte `consent/cookie-consent.md`
+Fonte `consent/cookie-consent.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -466,43 +361,14 @@ superseded_by: ../cookie-consent.md
 
 </details>
 
-> Nota 2026-10-14 (docs-audit): Superato da cookie-banner.md (DCP-153, 2026-10-14): non descrive il banner che gira. Il contenuto e' conservato come cronologia. Contenuto non riscritto, verificare prima di usarlo.
-
-https://github.com/whitecube/laravel-cookie-consent
-
-https://devpeel.com/how-to-add-gdpr-cookie-consent-in-laravel/#google_vignette
-
-https://codebrisk.com/blog/make-your-laravel-app-compliant-with-the-eu-gdpr-cookie-law
-
-https://github.com/statikbe/laravel-cookie-consent
-
-https://github.com/scify/laravel-cookies-consent
+Testo uguale o quasi a [cookie consent](#cookie-consent-e96b9ffa08), [cookie consent](#cookie-consent-75aaf34779). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
 
 
 <a id="consent-packages-research-db14e31a0d"></a>
 
 ## consent packages research
 
-Fonte `consent-packages-research.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "consent packages research"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "consent packages research"
-issues: []
-discussions: []
-module: theme
-topic: consent-packages-research
-canonical: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `consent-packages-research.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
 
@@ -556,23 +422,6 @@ https://github.com/maize-tech/laravel-legal-consent
 ## Gdpr — contributing
 
 Fonte `contributing.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "contributing"
-issues: []
-discussions: []
-tags: [gdpr, module]
-created: 2026-10-06
-title: "Gdpr — contributing"
-type: guide
-module: Gdpr
-updated: 2026-09-24
-status: draft
-~~~
-
-</details>
 
 # Contributing to Gdpr
 
@@ -692,23 +541,7 @@ https://github.com/scify/laravel-cookies-consent
 
 ## cookie consent
 
-Fonte `cookie_consent.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "cookie consent"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "cookie consent"
-issues: []
-discussions: []
-status: stale
-~~~
-
-</details>
+Fonte `cookie_consent.md` · stato stale
 
 > Nota 2026-10-14 (docs-audit): Superato da cookie-banner.md (DCP-153, 2026-10-14): non descrive il banner che gira. Il contenuto e' conservato come cronologia. Contenuto non riscritto, verificare prima di usarlo.
 
@@ -867,26 +700,7 @@ dell'inventario reale prima della messa in produzione.
 
 ## core functionality
 
-Fonte `core-functionality.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "core functionality"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "core functionality"
-issues: []
-discussions: []
-module: theme
-topic: core-functionality
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `core-functionality.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -895,26 +709,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## custom 404 page
 
-Fonte `custom-404-page.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "custom 404 page"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom 404 page"
-issues: []
-discussions: []
-module: theme
-topic: custom-404-page
-canonical: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `custom-404-page.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
 
@@ -952,26 +747,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Mod
 
 ## customization
 
-Fonte `customization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "customization"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "customization"
-issues: []
-discussions: []
-module: theme
-topic: customization
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `customization.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -981,25 +757,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## Customizing Your Site
 
 Fonte `customizing-your-site.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "customizing your site"
-issues: []
-discussions: []
-title: Customizing Your Site
-description: Customizing your Jigsaw docs site
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Customizing Your Site {#customizing}
 
@@ -1090,106 +847,7 @@ class Foo extends bar
 
 Fonte `customizing_your_site.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "customizing your site"
-issues: []
-discussions: []
-title: Customizing Your Site
-description: Customizing your Jigsaw docs site
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Customizing Your Site {#customizing}
-
-## Styles
-
-This starter template comes pre-loaded with [Tailwind CSS](https://tailwindcss.com), a utility CSS framework that allows you to customize and build complex designs without touching a line of CSS. There are also a few base Sass files in the `/source/_assets/sass` folder, set up with the expectation that you can add any custom CSS into `_documentation.scss`.
-
-> You can re-work the architecture of the Sass includes any way you’d like; just make sure to keep the `@tailwind` references in your final files.
-
-```scss
-// source/_assets/sass/main.scss
-
-@tailwind preflight;
-@tailwind components;
-
-// Code syntax highlighting,
-// powered by https://highlightjs.org
-@import '~highlight.js/styles/a11y-light.css';
-
-@import 'base';
-@import 'navigation';
-@import 'documentation';
-
-@tailwind utilities;
-```
-
----
-
-## Typography Styles {#customizing-typography}
-
-Here’s a quick preview of what some of the basic type styles will look like in this starter template:
-
-<div markdown="1" class="example pt-6">
-
-# h1 Heading
-
-## h2 Heading
-
-### h3 Heading
-
-#### h4 Heading
-
-##### h5 Heading
-
-###### h6 Heading
-
-The quick brown fox jumps over the lazy dog
-
-<s>The quick brown fox jumps over the lazy dog</s>
-
-<u>The quick brown fox jumps over the lazy dog</u>
-
-_The quick brown fox jumps over the lazy dog_
-
-**The quick brown fox jumps over the lazy dog**
-
-`The quick brown fox jumps over the lazy dog`
-
-<small>The quick brown fox jumps over the lazy dog</small>
-
-> The quick brown fox jumps over the lazy dog
-
-[The quick brown fox jumps over the lazy dog](#)
-
-```php
-class Foo extends bar
-{
-    public function fooBar()
-    {
-        //
-    }
-}
-```
-
-</div>
-
-## Collegamenti tra versioni di customizing-your-site.md
-* [customizing-your-site.md](raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
+Testo uguale o quasi a [Customizing Your Site](#customizing-your-site-4eb0abbdbe). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
 
 
 <a id="cyclomatic-complexity-report-021c74e22e"></a>
@@ -1290,22 +948,6 @@ Continue following best practices:
 
 Fonte `dependencies.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dependencies"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dependencies"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Dependencies (Module Gdpr)
 
 Canonical dependency map:
@@ -1326,22 +968,6 @@ Installed packages index:
 ## dependency intelligence
 
 Fonte `dependency-intelligence.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dependency intelligence"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dependency intelligence"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Dependency Intelligence - Module Gdpr
 
@@ -1393,21 +1019,6 @@ Aggiornato da `composer show` il 2026-03-02.
 ## development
 
 Fonte `development.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "development"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr]
-qmd: "development gdpr"
-~~~
-
-</details>
-
-
 
 
 <a id="archive-raw-bb1010fc52"></a>
@@ -1481,22 +1092,6 @@ Sorgenti fuse da `root-md-files/` (3 file):
 ## docs health
 
 Fonte `docs-health.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs health"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs health"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Docs Health - Gdpr
 
@@ -1652,55 +1247,7 @@ I seguenti file sono stati refactorati per estendere le classi base di `Modules\
 
 Fonte `dry-kiss-analysis.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dry kiss analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dry kiss analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# DRY & KISS Analysis - Modulo Gdpr
-
-**Data:** 15 Ottobre 2025
-**DRY Score:** ✅ 94%
-**KISS Score:** ✅ 90%
-
-## ✅ Stato Attuale
-
-### BaseModel
-```php
-abstract class BaseModel extends \Modules\Xot\Models\XotBaseModel
-{
-    protected $connection = 'user';  // Condivide DB con User
-
-    protected function casts(): array {
-        return array_merge(parent::casts(), [
-            'verified_at' => 'datetime',
-        ]);
-    }
-}
-```
-
-**Righe:** 13
-**DRY Level:** ✅ 94%
-**Nota:** Usa connection 'user' (condiviso)
-
-## 🎯 Raccomandazioni
-- ✅ Connection 'user': Corretto (dati GDPR con utenti)
-- ⏸️ verified_at: Valutare se necessario
-- 🔄 ServiceProvider: Auto-detect nome
-
----
-[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+Testo uguale o quasi a [DRY & KISS Analysis - Modulo Gdpr](#dry-kiss-analysis-c81ace1738). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
 
 
 <a id="duplicate-files-to-remove-75a97e5f14"></a>

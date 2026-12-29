@@ -3,7 +3,7 @@
     @foreach($links as $link)
         <a 
             href="{{ $link['url'] }}" 
-            target="_blank"
+            target="_blank" rel="noopener noreferrer"
             class="font-semibold text-primary-600 hover:text-primary-500 dark:text-primary-400 underline underline-offset-2 transition-colors cursor-pointer"
         >
             {{ $link['text'] }}

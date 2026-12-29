@@ -6,6 +6,7 @@ namespace Modules\Gdpr\Tests\Unit\Actions;
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Str;
 use Modules\Gdpr\Actions\Consent\RevokeGdprConsentsAction;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Tests\TestCase;
@@ -58,6 +59,28 @@ final class RevokeGdprConsentsActionTest extends TestCase
         Assert::assertInstanceOf(Carbon::class, $revokedAt);
         Assert::assertSame('2026-01-02 03:04:05', $revokedAt->format('Y-m-d H:i:s'));
         Assert::assertSame('198.51.100.9', $before->getAttribute('revoked_ip_address'));
+    }
+
+    /**
+     * #1312: su un database nuovo `consents.user_id` restava `bigint` e MySQL troncava l'UUID alle cifre iniziali, cosi' due
+     * utenti con lo stesso prefisso condividevano i consensi. Id scelti apposta: con quelli casuali il difetto era intermittente.
+     */
+    #[Group('GDPR-REVOKE-INV-2')]
+    public function test_does_not_revoke_the_consents_of_a_user_whose_id_starts_with_the_same_digits(): void
+    {
+        $suffix = substr((string) Str::uuid(), 8);
+        $user = UserFactory::new()->createOne(['id' => '7aaaaaaa'.$suffix]);
+        $other = UserFactory::new()->createOne(['id' => '7bbbbbbb'.$suffix]);
+        $ofUser = $this->consentOf($user, 'privacy_policy');
+        $ofOther = $this->consentOf($other, 'privacy_policy');
+
+        app(RevokeGdprConsentsAction::class)->execute($user);
+
+        $ofUser->refresh();
+        $ofOther->refresh();
+        Assert::assertSame((string) $other->id, $ofOther->user_id, 'user_id salvato diverso dall\'id utente');
+        Assert::assertNotNull($ofUser->getAttribute('revoked_at'));
+        Assert::assertNull($ofOther->getAttribute('revoked_at'), 'consenso di un altro utente revocato');
     }
 
     #[Group('GDPR-REVOKE-INV-1')]

@@ -17,5 +17,6 @@ final class CookieData extends Data
         public readonly CookieCategory $category,
         public readonly string $purpose,
         public readonly string $duration,
-    ) {}
+    ) {
+    }
 }

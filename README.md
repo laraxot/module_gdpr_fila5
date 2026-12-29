@@ -1,3 +1,10 @@
+---
+title: "Gdpr — Consensi, privacy e protezione dei dati"
+type: note
+created: 2026-01-20
+updated: 2026-12-28
+---
+
 # Gdpr — Consensi, privacy e protezione dei dati
 
 ## Scopo: perché esiste
@@ -52,5 +59,5 @@ PHP, Laravel, Filament 5, convenzioni Laraxot/Xot; cookie consent via
 ## Documentazione
 
 - Indice: [docs/README.md](docs/README.md) e [docs/00-index.md](docs/00-index.md)
-- Contratti e decisioni: [docs/contracts/](docs/contracts/), [docs/adr/](docs/adr/)
+- Contratti e decisioni: [docs/contracts/](../../../docs/architettura/contracts/), [docs/adr/](../../../docs/architettura/adr/)
 - Manuali: [docs/manuals/](docs/manuals/)

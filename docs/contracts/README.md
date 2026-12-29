@@ -13,7 +13,7 @@ consensi, cancellazione dell'account, esiti della registrazione. Ogni invariante
 group Pest si lancia `cd laravel && vendor/bin/pest Modules/Gdpr/tests --group=<ID>`, «— (non dimostrato)» è debito dichiarato.
 
 Quando leggerli: prima di chiamare, modificare o imitare una di queste Action, e prima di aggiungere «per completezza» un
-comportamento che la sezione «Non fa» esclude. Formato: `Modules/Xot/docs/rules/action-behavioral-contract.md`; il test
+comportamento che la sezione «Non fa» esclude. Formato: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`; il test
 `Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php` controlla sezioni e `@contract` nel docblock.
 
 ## Formato

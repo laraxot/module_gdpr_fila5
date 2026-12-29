@@ -5,10 +5,11 @@ declare(strict_types=1);
 namespace Modules\Gdpr\Filament\Resources\ProfileResource\Tables;
 
 use Filament\Tables\Columns\Column;
-use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Table;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
+use Override;
 
 class ProfilesTable extends XotBaseResourceTable
 {
@@ -17,16 +18,10 @@ class ProfilesTable extends XotBaseResourceTable
      */
     public function getTableColumns(): array
     {
-        /*
-         * @return array<int|string, \Filament\Tables\Columns\Column>
-         */
+        // La tabella `profiles` di questa connessione non ha `type` ne' `is_active`: ordinare o cercare per `type` dava
+        // errore 500 e `is_active` mostrava tutti come disattivati.
         return [
             'id' => IDColumn::make('id')->searchable()->sortable(),
-            'type' => TextColumn::make('type')
-                ->label(__('gdpr::profiles.fields.type.label'))
-                ->searchable()
-                ->sortable(),
-
             'first_name' => TextColumn::make('first_name')
                 ->label(__('gdpr::profiles.fields.first_name.label'))
                 ->searchable()
@@ -45,8 +40,7 @@ class ProfilesTable extends XotBaseResourceTable
             // (`BaseProfile::$with = ['user']`), quindi non introduce una query per riga.
             'full_name' => TextColumn::make('full_name')
                 ->label(__('gdpr::profiles.fields.full_name.label'))
-                ->placeholder('—')
-                ->toggleable(isToggledHiddenByDefault: true),
+                ->placeholder('—'),
 
             'email' => TextColumn::make('email')
                 ->label(__('gdpr::profiles.fields.email.label'))
@@ -54,12 +48,10 @@ class ProfilesTable extends XotBaseResourceTable
                 ->sortable()
                 ->toggleable(isToggledHiddenByDefault: true),
 
-            'is_active' => IconColumn::make('is_active')
-                ->label(__('gdpr::profiles.fields.is_active.label'))
-                ->boolean(),
             'user_id' => TextColumn::make('user_id')
                 ->label(__('gdpr::profiles.fields.user_id.label'))
-                ->searchable(),
+                ->searchable()
+                ->toggleable(isToggledHiddenByDefault: true),
 
             'created_at' => TextColumn::make('created_at')
                 ->label(__('gdpr::profiles.fields.created_at.label'))
@@ -84,5 +76,14 @@ class ProfilesTable extends XotBaseResourceTable
                 ->searchable()
                 ->toggleable(isToggledHiddenByDefault: true),
         ];
+    }
+
+    #[Override]
+    public function table(Table $table): Table
+    {
+        return parent::table($table)
+            ->emptyStateHeading(__('gdpr::profiles.table.empty_heading'))
+            ->emptyStateDescription(__('gdpr::profiles.table.empty_description'))
+            ->emptyStateIcon('heroicon-o-inbox');
     }
 }

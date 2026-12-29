@@ -10,13 +10,13 @@ return [
             'name' => 'GDPR',
             'description' => 'Registro dei trattamenti dati',
         ],
-        'label' => 'Registro Trattamenti',
+        'label' => 'Registro trattamenti',
         'sort' => 76,
         'icon' => 'gdpr-treatment',
     ],
     'fields' => [
         'name' => [
-            'label' => 'Nome Trattamento',
+            'label' => 'Nome trattamento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

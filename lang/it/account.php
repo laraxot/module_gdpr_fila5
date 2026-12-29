@@ -36,6 +36,9 @@ return [
         'confirm_word' => [
             'label' => 'cancella',
         ],
+        'current_password' => [
+            'label' => 'Password attuale',
+        ],
         'cancel' => [
             'label' => 'Annulla',
         ],

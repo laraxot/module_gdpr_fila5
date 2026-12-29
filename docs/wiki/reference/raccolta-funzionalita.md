@@ -42,22 +42,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `PRODUCT_LAUNCH_PLAN.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PRODUCT LAUNCH PLAN"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PRODUCT LAUNCH PLAN"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Gdpr Module - Product Launch Plan
 
 **Module:** Gdpr
@@ -147,22 +131,6 @@ status: draft
 ## PRODUCT STRATEGY
 
 Fonte `PRODUCT_STRATEGY.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PRODUCT STRATEGY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PRODUCT STRATEGY"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module - Product Strategy
 
@@ -259,22 +227,6 @@ Transparent privacy practices.
 ## Project Structure — Module Gdpr
 
 Fonte `PROJECT-STRUCTURE.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "PROJECT STRUCTURE"
-issues: []
-discussions: []
-title: "Project Structure — Module Gdpr"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [structure, architecture, module]
-status: draft
-~~~
-
-</details>
 
 # Project Structure — Module **Gdpr**
 
@@ -397,26 +349,7 @@ git commit -m "docs: add wiki structure for Gdpr"
 
 ## REDUNDANCY ANALYSIS
 
-Fonte `REDUNDANCY_ANALYSIS.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "REDUNDANCY ANALYSIS"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "REDUNDANCY ANALYSIS"
-issues: []
-discussions: []
-module: theme
-topic: REDUNDANCY_ANALYSIS
-canonical: ../../../Themes/docs/shared-components/REDUNDANCY_ANALYSIS.md
-status: stub
-~~~
-
-</details>
+Fonte `REDUNDANCY_ANALYSIS.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/REDUNDANCY_ANALYSIS.md
 
@@ -426,22 +359,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/REDUNDANCY_A
 ## USER RESEARCH
 
 Fonte `USER_RESEARCH.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "USER RESEARCH"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "USER RESEARCH"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module - User Research
 
@@ -538,42 +455,12 @@ More users know about data rights.
 
 Fonte `_integration/cloudflare.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "cloudflare"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr, _integration]
-qmd: "cloudflare gdpr"
-~~~
-
-</details>
-
-
-
 
 <a id="consents-eb28c38203"></a>
 
 ## consents
 
 Fonte `_integration/consents.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "consents"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr, _integration]
-qmd: "consents gdpr"
-~~~
-
-</details>
-
-
 
 
 <a id="cookie-consent-ee10f26822"></a>
@@ -582,42 +469,12 @@ qmd: "consents gdpr"
 
 Fonte `_integration/cookie_consent.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "cookie consent"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr, _integration]
-qmd: "cookie consent gdpr"
-~~~
-
-</details>
-
-
-
 
 <a id="links-1062bd1ac3"></a>
 
 ## links
 
 Fonte `_integration/links.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "links"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr, _integration]
-qmd: "links gdpr"
-~~~
-
-</details>
-
-
 
 
 <a id="repo-96e3d0d151"></a>
@@ -626,46 +483,12 @@ qmd: "links gdpr"
 
 Fonte `_integration/repo.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "repo"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr, _integration]
-qmd: "repo gdpr"
-~~~
-
-</details>
-
-
-
 
 <a id="ai-methodologies-10cbe47840"></a>
 
 ## ai methodologies
 
-Fonte `ai-methodologies.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ai methodologies"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ai methodologies"
-issues: []
-discussions: []
-module: theme
-topic: ai-methodologies
-canonical: ../../../Themes/docs/shared-components/ai-methodologies.md
-status: stub
-~~~
-
-</details>
+Fonte `ai-methodologies.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/ai-methodologies.md
 
@@ -674,26 +497,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/ai-methodolo
 
 ## algolia docsearch duplicate
 
-Fonte `algolia-docsearch-duplicate.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "algolia docsearch duplicate"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "algolia docsearch duplicate"
-issues: []
-discussions: []
-module: theme
-topic: algolia-docsearch-duplicate
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `algolia-docsearch-duplicate.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -703,24 +507,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## algolia docsearch
 
 Fonte `algolia-docsearch.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "algolia docsearch"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "algolia docsearch"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
 
 
 <a id="algolia-docsearch-015f8ca3b4"></a>
@@ -756,7 +542,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Mod
 
 ## analysis
 
-Fonte `analysis/analysis.md`
+Fonte `analysis/analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -775,73 +561,14 @@ superseded_by: ../analysis.md
 
 </details>
 
-# Gdpr Module Analysis
-
-## Overview
-The Gdpr module provides specialized functionality within the Laravel application.
-
-## Directory Structure
-```
-Modules/Gdpr/
-├── app/
-│   ├── Models/
-│   ├── Http/
-│   └── Providers/
-├── config/
-├── database/
-├── resources/
-└── routes/
-```
-
-## Key Components
-
-### Models
-- Must extend BaseModel from the module's namespace
-- Follow Laravel Model Array Properties Rules
-- PHPStan Level 7 compliance required
-
-### Features
-1. Core Gdpr Management
-2. Integration with Related Modules
-3. Data Processing and Validation
-
-## Dependencies
-- Laravel Framework
-- Xot Module: Core functionality
-- User Module: Authentication and authorization
-
-## Integration Points
-- Xot Module: Base functionality and core services
-- User Module: User management and permissions
-- Activity Module: Action logging
-- Media Module: File handling (if applicable)
-
-## Security Considerations
-- Access control via policies
-- Input validation and sanitization
-- CSRF protection
-- XSS prevention
-- SQL injection prevention
-
-## Performance Considerations
-- Database query optimization
-- Eager loading relationships
-- Caching implementation
-- Resource optimization
-
-## Testing Strategy
-- Unit tests for models and services
-- Feature tests for controllers
-- Integration tests with dependent modules
-- Security testing
-- Performance testing
+Testo uguale o quasi a [analysis](#analysis-431b190096). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="cyclomatic-complexity-report-a8f9b3b91f"></a>
 
 ## cyclomatic complexity report
 
-Fonte `analysis/cyclomatic-complexity-report.md`
+Fonte `analysis/cyclomatic-complexity-report.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -860,95 +587,14 @@ superseded_by: ../cyclomatic-complexity-report.md
 
 </details>
 
-# Cyclomatic Complexity Report - Module: Gdpr
-
-**Analyzer:** Super Mucca 🐮
-
----
-## 📊 Summary Statistics
-
-| Metric | Value |
-|--------|-------|
-| Total PHP Files | 98 |
-| Total Lines of Code | 4886 |
-| Total Classes/Traits/Interfaces | 67 |
-| Total Methods | 143 |
-| High Complexity Methods (>10) | 0 |
-
----
-
-## 🎯 Cyclomatic Complexity Overview
-
-### What is Cyclomatic Complexity?
-
-La complessità ciclomatica è una metrica del software che misura la complessità di un programma.
-Viene calcolata contando il numero di percorsi di esecuzione indipendenti attraverso il codice sorgente.
-
-### Interpretation Guidelines
-
-| Complexity | Risk Level | Recommendation |
-|------------|------------|----------------|
-| 1-10 | ✅ Low | Simple method, low risk |
-| 11-20 | ⚠️ Moderate | Consider refactoring |
-| 21-50 | 🔴 High | Should refactor |
-| >50 | 💀 Very High | Must refactor immediately |
-
----
-
-## ✅ Excellent!
-
-No methods with high complexity found. All methods have complexity ≤ 10.
-
----
-
-## 📈 Complexity Distribution
-
-| Risk Level | Count | Percentage |
-|------------|-------|------------|
-| ✅ Low (1-10) | 122 | 100.0% |
-| ⚠️ Moderate (11-20) | 0 | 0.0% |
-| 🔴 High (21-50) | 0 | 0.0% |
-| 💀 Very High (>50) | 0 | 0.0% |
-
----
-
-## 📐 Statistical Analysis
-
-| Metric | Value |
-|--------|-------|
-| Average Complexity | 1.11 |
-| Median Complexity | 1 |
-| Maximum Complexity | 5 |
-
----
-
-## 💡 Recommendations
-
-✅ **Great job!** This module has excellent code quality with no high-complexity methods.
-
-Continue following best practices:
-- Keep methods focused on a single responsibility
-- Extract complex logic into separate methods
-- Use early returns to reduce nesting
-
----
-
-## 📚 References
-
-- [Cyclomatic Complexity - Wikipedia](https://en.wikipedia.org/wiki/Cyclomatic_complexity)
-- [Refactoring Guru - Code Smells](https://refactoring.guru/refactoring/smells)
-- [Martin Fowler - Refactoring](https://refactoring.com/)
-
----
-
-*Report generated by Super Mucca Analyzer 🐮*
+Testo uguale o quasi a [Cyclomatic Complexity Report - Module: Gdpr](raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="dry-kiss-analysis-conflict-9760eb43be"></a>
 
 ## dry kiss analysis conflict
 
-Fonte `analysis/dry-kiss-analysis-conflict.md`
+Fonte `analysis/dry-kiss-analysis-conflict.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -967,75 +613,14 @@ superseded_by: ../dry-kiss-analysis-conflict.md
 
 </details>
 
-# 🐄✨ DRY & KISS Analysis - Modulo Gdpr
-
-**Data Analisi:** [DATE]
-**Status:** ✅ REFACTORING COMPLETATO (Parziale)
-
----
-## 📊 Struttura Modulo
-
-| Categoria | Quantità | Note |
-|-----------|----------|------|
-| **Models** | 13 | Base models refactorati |
-| **Resources** | 4 | - |
-| **Docs** | 78+ | In aggiornamento |
-
----
-
-## 🎯 VALUTAZIONE COMPLESSIVA
-
-| Principio | Score | Stato |
-|-----------|-------|-------|
-| **DRY** | 9/10 | 🟢 Ottimo (dopo refactoring) |
-| **KISS** | 9/10 | 🟢 Ottimo |
-| **SOLID** | 8/10 | 🟢 Buono |
-| **Laraxot** | 10/10 | 🟢 Compliant |
-
----
-
-## ✅ AZIONI COMPLETATE ([DATE])
-
-### 1. Refactoring Base Models
-I seguenti file sono stati refactorati per estendere le classi base di `Modules\Xot` e rimuovere codice duplicato (~150 LOC rimosse):
-
-*   `Modules/Gdpr/app/Models/BaseMorphPivot.php`:
-    *   Estende `Modules\Xot\Models\XotBaseMorphPivot`
-    *   Rimosso duplicati (traits, properties)
-    *   Impostato `$connection = 'gdpr'`
-
-*   `Modules/Gdpr/app/Models/BasePivot.php`:
-    *   Estende `Modules\Xot\Models\XotBasePivot`
-    *   Rimosso duplicati
-    *   Impostato `$connection = 'gdpr'`
-
-*   `Modules/Gdpr/app/Models/BaseModel.php`:
-    *   Impostato `$connection = 'gdpr'` (era 'user')
-
----
-
-## ⚠️ PROSSIMI PASSI
-
-1.  **Verifica Risorse**: Controllare che le Resources estendano `XotBaseResource` e non abbiano `getTableColumns`.
-2.  **Verifica Pagine**: Controllare che le Pages estendano `XotBasePage` e non abbiano proprietà di navigazione.
-3.  **Docs Cleanup**: Consolidare la documentazione esistente.
-
----
-
-## 📋 CHECKLIST
-
-- [x] BaseMorphPivot refactoring
-- [x] BasePivot refactoring
-- [x] BaseModel connection fix
-- [ ] Resources audit
-- [ ] Pages audit
+Testo uguale o quasi a [🐄✨ DRY & KISS Analysis - Modulo Gdpr](raccolta-funzionalita-parte-a.md#dry-kiss-analysis-conflict-3d3f1baab1). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="dry-kiss-analysis-0c21a2e743"></a>
 
 ## dry kiss analysis
 
-Fonte `analysis/dry-kiss-analysis.md`
+Fonte `analysis/dry-kiss-analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1054,46 +639,14 @@ superseded_by: ../dry-kiss-analysis.md
 
 </details>
 
-# DRY & KISS Analysis - Modulo Gdpr
-
-**Data:** 15 Ottobre 2025
-**DRY Score:** ✅ 94%
-**KISS Score:** ✅ 90%
-
-## ✅ Stato Attuale
-
-### BaseModel
-```php
-abstract class BaseModel extends \Modules\Xot\Models\XotBaseModel
-{
-    protected $connection = 'user';  // Condivide DB con User
-
-    protected function casts(): array {
-        return array_merge(parent::casts(), [
-            'verified_at' => 'datetime',
-        ]);
-    }
-}
-```
-
-**Righe:** 13
-**DRY Level:** ✅ 94%
-**Nota:** Usa connection 'user' (condiviso)
-
-## 🎯 Raccomandazioni
-- ✅ Connection 'user': Corretto (dati GDPR con utenti)
-- ⏸️ verified_at: Valutare se necessario
-- 🔄 ServiceProvider: Auto-detect nome
-
----
-[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+Testo uguale o quasi a [DRY & KISS Analysis - Modulo Gdpr](raccolta-funzionalita-parte-a.md#dry-kiss-analysis-c81ace1738). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="duplicate-files-to-remove-145b83afda"></a>
 
 ## duplicate files to remove
 
-Fonte `analysis/duplicate-files-to-remove.md`
+Fonte `analysis/duplicate-files-to-remove.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1112,60 +665,14 @@ superseded_by: ../duplicate-files-to-remove.md
 
 </details>
 
-# File Duplicati da Eliminare - Modulo Gdpr
-
-## 🗑️ File da Eliminare (Case Sensitivity)
-
-```bash
-# Elimina file lowercase (duplicati)
-rm Modules/Gdpr/tests/Feature/conflictresolutiontest.php
-```
-
-## ✅ File da Mantenere
-
-```bash
-# Mantieni file UpperCamelCase (corretto PSR-4)
-Modules/Gdpr/tests/Feature/ConflictResolutionTest.php
-```
-
-## 📜 Regola
-
-**File PHP con classi DEVONO usare UpperCamelCase (PascalCase) identico al nome della classe (PSR-4).**
-
-Vedi documentazione completa: [Xot/docs/file-naming-case-sensitivity.md](../../xot/docs/file-naming-case-sensitivity.md)
-
-## ⚠️ Problema
-
-Su Linux (production): due file diversi
-Su Windows/macOS (dev): stesso file → **conflitti Git**
-
-## 🔧 Comando Cleanup
-
-### Manuale
-```bash
-cd laravel
-rm Modules/Gdpr/tests/Feature/conflictresolutiontest.php
-git add -A
-git commit -m "fix: remove lowercase duplicate test file (PSR-4 compliance)"
-```
-
-### Automatico (Tutti i Moduli)
-```bash
-# Script automatico (include anche altri moduli)
-bashscripts/fix/cleanup-case-duplicates.sh
-```
-
----
-**Riferimenti**:
-- [Xot File Naming Rules](../../xot/docs/file-naming-case-sensitivity.md)
-- [Bashscripts Location Policy](../../xot/docs/bashscripts-location-policy.md)
+Testo uguale o quasi a [File Duplicati da Eliminare - Modulo Gdpr](raccolta-funzionalita-parte-a.md#duplicate-files-to-remove-75a97e5f14). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="duplicate-methods-analysis-4392610414"></a>
 
 ## duplicate methods analysis
 
-Fonte `analysis/duplicate-methods-analysis.md`
+Fonte `analysis/duplicate-methods-analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1184,186 +691,7 @@ superseded_by: ../duplicate-methods-analysis.md
 
 </details>
 
-# Analisi Metodi Duplicati - Modulo Gdpr
-
-**Totale Gruppi di Duplicati**:
-
-## Sommario Esecutivo
-
-Questo documento identifica i metodi duplicati nel modulo **Gdpr** che potrebbero beneficiare di refactoring.
-
-### Statistiche
-
-| Tipo Refactoring | Conteggio |
-|------------------|----------:|
-| **Trait** | 0 |
-| **Base Class** | 0 |
-| **Interface** | 1 |
-| **Altro** | 0 |
-
-## Dettaglio Metodi Duplicati
-
-### 1. Metodo: `casts`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 33%
-
-**Trovato in  file105 file**:
-
-- `BaseModel::casts` - [Modules/Activity/app/Models/BaseModel.php:56](Modules/Activity/app/Models/BaseModel.php) (Modulo: Activity)
-- `Article::casts` - [Modules/Blog/app/Models/Article.php:273](Modules/Blog/app/Models/Article.php) (Modulo: Blog)
-- `Banner::casts` - [Modules/Blog/app/Models/Banner.php:196](Modules/Blog/app/Models/Banner.php) (Modulo: Blog)
-- `BaseModel::casts` - [Modules/Blog/app/Models/BaseModel.php:65](Modules/Blog/app/Models/BaseModel.php) (Modulo: Blog)
-- `BaseMorphPivot::casts` - [Modules/Blog/app/Models/BaseMorphPivot.php:57](Modules/Blog/app/Models/BaseMorphPivot.php) (Modulo: Blog)
-- `BasePivot::casts` - [Modules/Blog/app/Models/BasePivot.php:51](Modules/Blog/app/Models/BasePivot.php) (Modulo: Blog)
-- `BaseTreeModel::casts` - [Modules/Blog/app/Models/BaseTreeModel.php:55](Modules/Blog/app/Models/BaseTreeModel.php) (Modulo: Blog)
-- `Category::casts` - [Modules/Blog/app/Models/Category.php:200](Modules/Blog/app/Models/Category.php) (Modulo: Blog)
-- `Menu::casts` - [Modules/Blog/app/Models/Menu.php:148](Modules/Blog/app/Models/Menu.php) (Modulo: Blog)
-- `Taggable::casts` - [Modules/Blog/app/Models/Taggable.php:135](Modules/Blog/app/Models/Taggable.php) (Modulo: Blog)
-- `Attachment::casts` - [Modules/Cms/app/Models/Attachment.php:144](Modules/Cms/app/Models/Attachment.php) (Modulo: Cms)
-- `BaseModel::casts` - [Modules/Cms/app/Models/BaseModel.php:60](Modules/Cms/app/Models/BaseModel.php) (Modulo: Cms)
-- `BaseModelLang::casts` - [Modules/Cms/app/Models/BaseModelLang.php:58](Modules/Cms/app/Models/BaseModelLang.php) (Modulo: Cms)
-- `BaseMorphPivot::casts` - [Modules/Cms/app/Models/BaseMorphPivot.php:56](Modules/Cms/app/Models/BaseMorphPivot.php) (Modulo: Cms)
-- `BasePivot::casts` - [Modules/Cms/app/Models/BasePivot.php:52](Modules/Cms/app/Models/BasePivot.php) (Modulo: Cms)
-- `BaseTreeModel::casts` - [Modules/Cms/app/Models/BaseTreeModel.php:163](Modules/Cms/app/Models/BaseTreeModel.php) (Modulo: Cms)
-- `Menu::casts` - [Modules/Cms/app/Models/Menu.php:190](Modules/Cms/app/Models/Menu.php) (Modulo: Cms)
-- `Page::casts` - [Modules/Cms/app/Models/Page.php:123](Modules/Cms/app/Models/Page.php) (Modulo: Cms)
-- `PageContent::casts` - [Modules/Cms/app/Models/PageContent.php:104](Modules/Cms/app/Models/PageContent.php) (Modulo: Cms)
-- `Section::casts` - [Modules/Cms/app/Models/Section.php:84](Modules/Cms/app/Models/Section.php) (Modulo: Cms)
-- `BaseModel::casts` - [Modules/Comment/app/Models/BaseModel.php:44](Modules/Comment/app/Models/BaseModel.php) (Modulo: Comment)
-- `BaseMorphPivot::casts` - [Modules/Comment/app/Models/BaseMorphPivot.php:54](Modules/Comment/app/Models/BaseMorphPivot.php) (Modulo: Comment)
-- `BasePivot::casts` - [Modules/Comment/app/Models/BasePivot.php:41](Modules/Comment/app/Models/BasePivot.php) (Modulo: Comment)
-- `Activity::casts` - [Modules/Fixcity/app/Models/Activity.php:50](Modules/Fixcity/app/Models/Activity.php) (Modulo: Fixcity)
-- `BaseModel::casts` - [Modules/Fixcity/app/Models/BaseModel.php:47](Modules/Fixcity/app/Models/BaseModel.php) (Modulo: Fixcity)
-- `BasePivot::casts` - [Modules/Fixcity/app/Models/BasePivot.php:49](Modules/Fixcity/app/Models/BasePivot.php) (Modulo: Fixcity)
-- `Category::casts` - [Modules/Fixcity/app/Models/Category.php:117](Modules/Fixcity/app/Models/Category.php) (Modulo: Fixcity)
-- `Faq::casts` - [Modules/Fixcity/app/Models/Faq.php:63](Modules/Fixcity/app/Models/Faq.php) (Modulo: Fixcity)
-- `FaqCategory::casts` - [Modules/Fixcity/app/Models/FaqCategory.php:67](Modules/Fixcity/app/Models/FaqCategory.php) (Modulo: Fixcity)
-- `PushSubscription::casts` - [Modules/Fixcity/app/Models/PushSubscription.php:58](Modules/Fixcity/app/Models/PushSubscription.php) (Modulo: Fixcity)
-- `Ticket::casts` - [Modules/Fixcity/app/Models/Ticket.php:188](Modules/Fixcity/app/Models/Ticket.php) (Modulo: Fixcity)
-- `TicketCategory::casts` - [Modules/Fixcity/app/Models/TicketCategory.php:51](Modules/Fixcity/app/Models/TicketCategory.php) (Modulo: Fixcity)
-- `BaseModel::casts` - [Modules/Gdpr/app/Models/BaseModel.php:58](Modules/Gdpr/app/Models/BaseModel.php)
-- `BaseMorphPivot::casts` - [Modules/Gdpr/app/Models/BaseMorphPivot.php:67](Modules/Gdpr/app/Models/BaseMorphPivot.php)
-- `BasePivot::casts` - [Modules/Gdpr/app/Models/BasePivot.php:47](Modules/Gdpr/app/Models/BasePivot.php)
-- `Address::casts` - [Modules/Geo/app/Models/Address.php:190](Modules/Geo/app/Models/Address.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Geo/app/Models/BaseModel.php:59](Modules/Geo/app/Models/BaseModel.php) (Modulo: Geo)
-- `BaseMorphPivot::casts` - [Modules/Geo/app/Models/BaseMorphPivot.php:59](Modules/Geo/app/Models/BaseMorphPivot.php) (Modulo: Geo)
-- `BasePivot::casts` - [Modules/Geo/app/Models/BasePivot.php:45](Modules/Geo/app/Models/BasePivot.php) (Modulo: Geo)
-- `Comune::casts` - [Modules/Geo/app/Models/Comune.php:131](Modules/Geo/app/Models/Comune.php) (Modulo: Geo)
-- `Locality::casts` - [Modules/Geo/app/Models/Locality.php:53](Modules/Geo/app/Models/Locality.php) (Modulo: Geo)
-- `Location::casts` - [Modules/Geo/app/Models/Location.php:89](Modules/Geo/app/Models/Location.php) (Modulo: Geo)
-- `Place::casts` - [Modules/Geo/app/Models/Place.php:117](Modules/Geo/app/Models/Place.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Job/app/Models/BaseModel.php:74](Modules/Job/app/Models/BaseModel.php) (Modulo: Job)
-- `BaseMorphPivot::casts` - [Modules/Job/app/Models/BaseMorphPivot.php:56](Modules/Job/app/Models/BaseMorphPivot.php) (Modulo: Job)
-- `Export::casts` - [Modules/Job/app/Models/Export.php:77](Modules/Job/app/Models/Export.php) (Modulo: Job)
-- `FailedImportRow::casts` - [Modules/Job/app/Models/FailedImportRow.php:81](Modules/Job/app/Models/FailedImportRow.php) (Modulo: Job)
-- `FailedJob::casts` - [Modules/Job/app/Models/FailedJob.php:81](Modules/Job/app/Models/FailedJob.php) (Modulo: Job)
-- `Import::casts` - [Modules/Job/app/Models/Import.php:120](Modules/Job/app/Models/Import.php) (Modulo: Job)
-- `Job::casts` - [Modules/Job/app/Models/Job.php:134](Modules/Job/app/Models/Job.php) (Modulo: Job)
-- `JobBatch::casts` - [Modules/Job/app/Models/JobBatch.php:182](Modules/Job/app/Models/JobBatch.php) (Modulo: Job)
-- `JobManager::casts` - [Modules/Job/app/Models/JobManager.php:163](Modules/Job/app/Models/JobManager.php) (Modulo: Job)
-- `Result::casts` - [Modules/Job/app/Models/Result.php:111](Modules/Job/app/Models/Result.php) (Modulo: Job)
-- `Schedule::casts` - [Modules/Job/app/Models/Schedule.php:209](Modules/Job/app/Models/Schedule.php) (Modulo: Job)
-- `ScheduleHistory::casts` - [Modules/Job/app/Models/ScheduleHistory.php:129](Modules/Job/app/Models/ScheduleHistory.php) (Modulo: Job)
-- `Task::casts` - [Modules/Job/app/Models/Task.php:355](Modules/Job/app/Models/Task.php) (Modulo: Job)
-- `TaskComment::casts` - [Modules/Job/app/Models/TaskComment.php:57](Modules/Job/app/Models/TaskComment.php) (Modulo: Job)
-- `BaseModel::casts` - [Modules/Lang/app/Models/BaseModel.php:63](Modules/Lang/app/Models/BaseModel.php) (Modulo: Lang)
-- `BaseModelLang::casts` - [Modules/Lang/app/Models/BaseModelLang.php:71](Modules/Lang/app/Models/BaseModelLang.php) (Modulo: Lang)
-- `BaseMorphPivot::casts` - [Modules/Lang/app/Models/BaseMorphPivot.php:55](Modules/Lang/app/Models/BaseMorphPivot.php) (Modulo: Lang)
-- `Post::casts` - [Modules/Lang/app/Models/Post.php:292](Modules/Lang/app/Models/Post.php) (Modulo: Lang)
-- `TranslationFile::casts` - [Modules/Lang/app/Models/TranslationFile.php:90](Modules/Lang/app/Models/TranslationFile.php) (Modulo: Lang)
-- `BaseModel::casts` - [Modules/Media/app/Models/BaseModel.php:61](Modules/Media/app/Models/BaseModel.php) (Modulo: Media)
-- `Media::casts` - [Modules/Media/app/Models/Media.php:340](Modules/Media/app/Models/Media.php) (Modulo: Media)
-- `BaseModel::casts` - [Modules/Notify/app/Models/BaseModel.php:60](Modules/Notify/app/Models/BaseModel.php) (Modulo: Notify)
-- `BaseMorphPivot::casts` - [Modules/Notify/app/Models/BaseMorphPivot.php:56](Modules/Notify/app/Models/BaseMorphPivot.php) (Modulo: Notify)
-- `BasePivot::casts` - [Modules/Notify/app/Models/BasePivot.php:52](Modules/Notify/app/Models/BasePivot.php) (Modulo: Notify)
-- `Contact::casts` - [Modules/Notify/app/Models/Contact.php:179](Modules/Notify/app/Models/Contact.php) (Modulo: Notify)
-- `MailTemplate::casts` - [Modules/Notify/app/Models/MailTemplate.php:100](Modules/Notify/app/Models/MailTemplate.php) (Modulo: Notify)
-- `MailTemplateLog::casts` - [Modules/Notify/app/Models/MailTemplateLog.php:68](Modules/Notify/app/Models/MailTemplateLog.php) (Modulo: Notify)
-- `MailTemplateVersion::casts` - [Modules/Notify/app/Models/MailTemplateVersion.php:132](Modules/Notify/app/Models/MailTemplateVersion.php) (Modulo: Notify)
-- `Notification::casts` - [Modules/Notify/app/Models/Notification.php:114](Modules/Notify/app/Models/Notification.php) (Modulo: Notify)
-- `NotificationLog::casts` - [Modules/Notify/app/Models/NotificationLog.php:83](Modules/Notify/app/Models/NotificationLog.php) (Modulo: Notify)
-- `NotificationTemplate::casts` - [Modules/Notify/app/Models/NotificationTemplate.php:120](Modules/Notify/app/Models/NotificationTemplate.php) (Modulo: Notify)
-- `NotificationTemplateVersion::casts` - [Modules/Notify/app/Models/NotificationTemplateVersion.php:67](Modules/Notify/app/Models/NotificationTemplateVersion.php) (Modulo: Notify)
-- `NotifyTheme::casts` - [Modules/Notify/app/Models/NotifyTheme.php:186](Modules/Notify/app/Models/NotifyTheme.php) (Modulo: Notify)
-- `BaseModel::casts` - [Modules/Rating/app/Models/BaseModel.php:55](Modules/Rating/app/Models/BaseModel.php) (Modulo: Rating)
-- `BaseMorphPivot::casts` - [Modules/Rating/app/Models/BaseMorphPivot.php:59](Modules/Rating/app/Models/BaseMorphPivot.php) (Modulo: Rating)
-- `Rating::casts` - [Modules/Rating/app/Models/Rating.php:132](Modules/Rating/app/Models/Rating.php) (Modulo: Rating)
-- `BaseModel::casts` - [Modules/Tenant/app/Models/BaseModel.php:61](Modules/Tenant/app/Models/BaseModel.php) (Modulo: Tenant)
-- `Tenant::casts` - [Modules/Tenant/app/Models/Tenant.php:93](Modules/Tenant/app/Models/Tenant.php) (Modulo: Tenant)
-- `TestSushiModel::casts` - [Modules/Tenant/app/Models/TestSushiModel.php:127](Modules/Tenant/app/Models/TestSushiModel.php) (Modulo: Tenant)
-- `name::casts` - [Modules/User/app/Models/Authentication.php:74](Modules/User/app/Models/Authentication.php) (Modulo: User)
-- `AuthenticationLog::casts` - [Modules/User/app/Models/AuthenticationLog.php:62](Modules/User/app/Models/AuthenticationLog.php) (Modulo: User)
-- `BaseModel::casts` - [Modules/User/app/Models/BaseModel.php:58](Modules/User/app/Models/BaseModel.php) (Modulo: User)
-- `BaseMorphPivot::casts` - [Modules/User/app/Models/BaseMorphPivot.php:65](Modules/User/app/Models/BaseMorphPivot.php) (Modulo: User)
-- `BasePivot::casts` - [Modules/User/app/Models/BasePivot.php:49](Modules/User/app/Models/BasePivot.php) (Modulo: User)
-- `BaseProfile::casts` - [Modules/User/app/Models/BaseProfile.php:169](Modules/User/app/Models/BaseProfile.php) (Modulo: User)
-- `BaseUser::casts` - [Modules/User/app/Models/BaseUser.php:85](Modules/User/app/Models/BaseUser.php) (Modulo: User)
-- `BaseUuidModel::casts` - [Modules/User/app/Models/BaseUuidModel.php:59](Modules/User/app/Models/BaseUuidModel.php) (Modulo: User)
-- `Device::casts` - [Modules/User/app/Models/Device.php:60](Modules/User/app/Models/Device.php) (Modulo: User)
-- `DeviceUser::casts` - [Modules/User/app/Models/DeviceUser.php:100](Modules/User/app/Models/DeviceUser.php) (Modulo: User)
-- `ModelHasRole::casts` - [Modules/User/app/Models/ModelHasRole.php:75](Modules/User/app/Models/ModelHasRole.php) (Modulo: User)
-- `Notification::casts` - [Modules/User/app/Models/Notification.php:80](Modules/User/app/Models/Notification.php) (Modulo: User)
-- `OauthAccessToken::casts` - [Modules/User/app/Models/OauthAccessToken.php:57](Modules/User/app/Models/OauthAccessToken.php) (Modulo: User)
-- `OauthClient::casts` - [Modules/User/app/Models/OauthClient.php:62](Modules/User/app/Models/OauthClient.php) (Modulo: User)
-- `PermissionRole::casts` - [Modules/User/app/Models/PermissionRole.php:53](Modules/User/app/Models/PermissionRole.php) (Modulo: User)
-- `SocialProvider::casts` - [Modules/User/app/Models/SocialProvider.php:105](Modules/User/app/Models/SocialProvider.php) (Modulo: User)
-- `Team::casts` - [Modules/User/app/Models/Team.php:34](Modules/User/app/Models/Team.php) (Modulo: User)
-- `Tenant::casts` - [Modules/User/app/Models/Tenant.php:45](Modules/User/app/Models/Tenant.php) (Modulo: User)
-- `BaseExtra::casts` - [Modules/Xot/app/Models/BaseExtra.php:80](Modules/Xot/app/Models/BaseExtra.php) (Modulo: Xot)
-- `BaseModel::casts` - [Modules/Xot/app/Models/BaseModel.php:55](Modules/Xot/app/Models/BaseModel.php) (Modulo: Xot)
-- `BaseMorphPivot::casts` - [Modules/Xot/app/Models/BaseMorphPivot.php:99](Modules/Xot/app/Models/BaseMorphPivot.php) (Modulo: Xot)
-- `Log::casts` - [Modules/Xot/app/Models/Log.php:91](Modules/Xot/app/Models/Log.php) (Modulo: Xot)
-- `Module::casts` - [Modules/Xot/app/Models/Module.php:81](Modules/Xot/app/Models/Module.php) (Modulo: Xot)
-
-**Signature**:
-```php
-protected function casts(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (105 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-## Legenda
-
-### Tipo di Refactoring
-
-- **Trait**: Metodi con implementazione identica o molto simile
-- **Base Class**: Metodi con logica comune ma implementazioni variabili
-- **Interface**: Metodi con stessa signature ma implementazioni diverse
-- **Pattern**: Metodi che seguono pattern simili ma richiedono analisi più approfondita
-
-### Complessità di Refactoring
-
-- **Low**: Refactoring semplice, basso rischio
-- **Medium**: Refactoring moderato, richiede test accurati
-- **High**: Refactoring complesso, richiede analisi approfondita
-
-### Percentuale di Confidenza
-
-Indica quanto è probabile che il refactoring sia vantaggioso:
-- **90-100%**: Altamente raccomandato
-- **70-89%**: Raccomandato
-- **50-69%**: Valutare caso per caso
-- **< 50%**: Richiede analisi dettagliata
+Testo uguale o quasi a [Analisi Metodi Duplicati - Modulo Gdpr](raccolta-funzionalita-parte-a.md#duplicate-methods-analysis-2ce5b65c3c). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita.md`.
 
 
 <a id="analysis-431b190096"></a>
@@ -1371,22 +699,6 @@ Indica quanto è probabile che il refactoring sia vantaggioso:
 ## analysis
 
 Fonte `analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module Analysis
 
@@ -1454,26 +766,7 @@ Modules/Gdpr/
 
 ## api integration
 
-Fonte `api-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "api integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "api integration"
-issues: []
-discussions: []
-module: theme
-topic: api-integration
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `api-integration.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1484,46 +777,12 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 Fonte `api.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "api"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr]
-qmd: "api gdpr"
-~~~
-
-</details>
-
-
-
 
 <a id="best-practices-10fe161b5a"></a>
 
 ## best practices
 
-Fonte `best_practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-module: theme
-topic: best_practices
-canonical: ../../../Themes/docs/shared-components/best-practices.md
-status: stub
-~~~
-
-</details>
+Fonte `best_practices.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/best-practices.md
 
@@ -1533,28 +792,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/best-practic
 ## Blueprint: registro delle richieste dell'interessato (GDPR artt. 15-22)
 
 Fonte `blueprints/registro-richieste-interessato.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Blueprint: registro delle richieste dell'interessato (GDPR artt. 15-22)"
-type: blueprint
-status: draft
-created: 2026-10-14
-updated: 2026-10-15
-module: Gdpr
-tags: [blueprint, filament, gdpr, diritti-interessato, dcp-140, dcp-178, dcp-254]
-qmd: "blueprint filament registro richieste interessato data subject request accesso cancellazione portabilita scadenza un mese art 12 gdpr dpo gdpr::admin"
-issues: []
-discussions: []
-related:
-  - ../stories/dcp-140-diritti-dellinteressato-procedura-e-strumenti.story.md
-  - ../stories/dcp-178-registrazione-e-disiscrizione-a-norma.story.md
-  - ../stories/dcp-254-revisione-blueprint-registro-richieste-interessato.story.md
-  - ../register-widget.md
-~~~
-
-</details>
 
 # Blueprint: registro delle richieste dell'interessato
 

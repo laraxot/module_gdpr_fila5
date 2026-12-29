@@ -1,4 +1,5 @@
 ---
+created: 2026-12-23
 title: "Gdpr · Architettura"
 type: reference
 qmd: "Gdpr Architettura indice delle fonti consolidate"
@@ -27,25 +28,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## On-Demand Pattern — Module Gdpr
 
 Fonte `ON-DEMAND-PATTERN.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "ON DEMAND PATTERN"
-issues: []
-discussions: []
-title: "On-Demand Pattern — Module Gdpr"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../../../docs/wiki/rules/on-demand-pattern.md
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
 
 # On-Demand Pattern — Module **Gdpr**
 
@@ -139,22 +121,6 @@ qmd search "<topic>"
 
 Fonte `actions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "actions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "actions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # GDPR Actions
 
 ## Overview
@@ -210,26 +176,7 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 ## architecture
 
-Fonte `architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture"
-issues: []
-discussions: []
-module: theme
-topic: architecture
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `architecture.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -238,26 +185,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## data models
 
-Fonte `data-models.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "data models"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "data models"
-issues: []
-discussions: []
-module: theme
-topic: data-models
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `data-models.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -266,26 +194,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## migration patterns
 
-Fonte `migration-patterns.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration patterns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration patterns"
-issues: []
-discussions: []
-module: theme
-topic: migration-patterns
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `migration-patterns.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -295,22 +204,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## migrations
 
 Fonte `migrations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migrations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migrations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Migrazioni Modulo GDPR
 
@@ -582,26 +475,7 @@ Per lo stato dell'analisi statica condivisa tra agenti si veda [phpstan-analysis
 
 ## models factory seeder analysis
 
-Fonte `models-factory-seeder-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models factory seeder analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder analysis"
-issues: []
-discussions: []
-module: theme
-topic: models-factory-seeder-analysis
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `models-factory-seeder-analysis.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -611,22 +485,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## nestedset migration best practices
 
 Fonte `nestedset-migration-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "nestedset migration best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "nestedset migration best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # NestedSet Migration Best Practices - GDPR Module
 
@@ -1054,25 +912,6 @@ public function getComplianceReport()
 
 Fonte `queueable-actions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "queueable actions"
-issues: []
-discussions: []
-title: "Queueable Actions — Gdpr Module"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-confidence: high
-tags: [queueable-action, spatie, architecture, laraxot, gdpr]
-related:
-  - Modules/Xot/docs/queueable-actions.md
-status: draft
-~~~
-
-</details>
-
 # Queueable Actions — Gdpr Module Doctrine
 
 > The full doctrine lives in `Modules/Xot/docs/queueable-actions.md`.
@@ -1131,22 +970,6 @@ vendor/bin/pint Modules/Gdpr/app/Actions
 ## register action refactoring
 
 Fonte `register-action-refactoring.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register action refactoring"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register action refactoring"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Architectural Refactoring: Implementing Spatie Queueable Actions
 

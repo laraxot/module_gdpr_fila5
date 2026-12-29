@@ -5,13 +5,13 @@ declare(strict_types=1);
 return [
     'fields' => [
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'password' => [
-            'label' => 'password',
+            'label' => 'Password',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
@@ -23,7 +23,7 @@ return [
             'description' => '',
         ],
         'code' => [
-            'label' => 'code',
+            'label' => 'Codice',
         ],
         'recoveryCode' => [
             'label' => 'recoveryCode',
@@ -31,12 +31,12 @@ return [
     ],
     'actions' => [
         'showPassword' => [
-            'label' => 'showPassword',
+            'label' => 'Mostra password',
             'icon' => 'showPassword',
             'tooltip' => 'Mostra password',
         ],
         'hidePassword' => [
-            'label' => 'hidePassword',
+            'label' => 'Nascondi password',
             'icon' => 'hidePassword',
             'tooltip' => 'Nascondi password',
         ],
@@ -46,7 +46,7 @@ return [
             'tooltip' => '',
         ],
         'download' => [
-            'label' => 'download',
+            'label' => 'Scarica',
         ],
         'copy' => [
             'label' => 'copy',
@@ -67,7 +67,7 @@ return [
             'label' => 'continue',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'submit' => [
             'label' => 'submit',

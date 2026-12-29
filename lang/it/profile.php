@@ -10,7 +10,7 @@ return [
             'name' => 'GDPR',
             'description' => 'Gestione dei profili di privacy degli utenti',
         ],
-        'label' => 'Profili Privacy',
+        'label' => 'Profili privacy',
         'sort' => 22,
         'icon' => 'gdpr-profile',
     ],
@@ -46,7 +46,7 @@ return [
             'description' => '',
         ],
         'last_updated' => [
-            'label' => 'Ultimo Aggiornamento',
+            'label' => 'Ultimo aggiornamento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -70,43 +70,43 @@ return [
             'description' => '',
         ],
         'type' => [
-            'label' => 'type',
+            'label' => 'Tipo',
         ],
         'first_name' => [
-            'label' => 'first_name',
+            'label' => 'Nome',
         ],
         'last_name' => [
-            'label' => 'last_name',
+            'label' => 'Cognome',
         ],
         'full_name' => [
-            'label' => 'full_name',
+            'label' => 'Nome completo',
         ],
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
         'user_id' => [
-            'label' => 'user_id',
+            'label' => 'Utente',
         ],
         'updated_by' => [
-            'label' => 'updated_by',
+            'label' => 'Aggiornato da',
         ],
         'created_by' => [
-            'label' => 'created_by',
+            'label' => 'Creato da',
         ],
         'deleted_at' => [
-            'label' => 'deleted_at',
+            'label' => 'Eliminato il',
         ],
         'deleted_by' => [
-            'label' => 'deleted_by',
+            'label' => 'Eliminato da',
         ],
         'is_active' => [
-            'label' => 'is_active',
+            'label' => 'Attivo',
         ],
     ],
     'preferences' => [
@@ -125,10 +125,6 @@ return [
         ],
         'delete' => [
             'label' => 'Elimina profilo',
-        ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
         ],
     ],
 ];

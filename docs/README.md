@@ -42,14 +42,14 @@ Il modulo **Gdpr** gestisce la conformità privacy dell'ecosistema Laraxot:
 | Architettura | [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc), [architecture-rules.md](wiki/reference/raccolta-architettura.md#architecture-rules-0166b43811), [architecture/](./architecture/) |
 | Consensi e cookie | [consents.md](wiki/reference/raccolta-funzionalita-parte-a.md#consents-4dfe1a24ec), [cookie-consent.md](wiki/topics/cookie-consent.md), [consent/](./consent/), [_integration/](./_integration/) |
 | Pacchetti integrati | [packages/](./packages/) |
-| Generazione PDF | [html2pdf/README.md](./html2pdf/README.md), [gdpr-pdf-reports.md](wiki/reference/raccolta-sicurezza.md#gdpr-pdf-reports-a5af0bd255) |
+| Generazione PDF | [html2pdf/README.md](dominio/html2pdf/README.md), [gdpr-pdf-reports.md](wiki/reference/raccolta-sicurezza.md#gdpr-pdf-reports-a5af0bd255) |
 | Modelli e migrazioni | [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653), [models/](./models/), [migrations.md](wiki/reference/raccolta-architettura.md#migrations-e1c370534d) |
 | Test | [testing.md](wiki/reference/raccolta-verifiche-parte-a.md#testing-c7f6993de0), [testing/](./testing/) |
 | Qualità (PHPStan, DRY/KISS) | [phpstan-fixes.md](wiki/topics/phpstan-fixes.md), [analysis/](./analysis/), [code-quality-report.md](wiki/reference/raccolta-verifiche.md#code-quality-report-8a6fa1e0a7) |
-| Roadmap | [roadmap/README.md](./roadmap/README.md), [development/](./development/) |
-| Story BMAD | [stories/](./stories/), [bmad/README.md](./bmad/README.md) — audit corrente: [stories/0020-audit-qualita.story.md](./stories/0020-audit-qualita.story.md) |
+| Roadmap | [roadmap/README.md](bmad/roadmap/README.md), [development/](./development/) |
+| Story BMAD | [stories/](stories/), [bmad/README.md](./bmad/README.md) — audit corrente: [stories/0020-audit-qualita.story.md](bmad/stories/0020-audit-qualita.story.md) |
 | Task | [tasks/](./tasks/) |
-| Wiki / second brain | [wiki/README.md](./wiki/README.md), [llm-wiki/](./llm-wiki/) |
+| Wiki / second brain | [wiki/README.md](./wiki/README.md), [llm-wiki/](wiki/llm-wiki/) |
 | Materiale importato (non canonico) | [raw/README.md](./raw/README.md), [root-md-files/](./root-md-files/) |
 
 ## Guide operative

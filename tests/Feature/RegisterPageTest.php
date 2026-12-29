@@ -152,7 +152,8 @@ it('blocks a mounted registration form when public registration is closed before
 
     config(['auth.registration_enabled' => false]);
 
-    $component->call('submit')->assertStatus(404);
+    // Filament ricontrolla canView() a ogni richiesta del widget e risponde 403, prima del 404 di submit().
+    $component->call('submit')->assertForbidden();
 
     expect(User::query()->where('email', $email)->exists())->toBeFalse()
         ->and(RegisterWidget::canView())->toBeFalse();

@@ -10,13 +10,13 @@ return [
             'name' => 'GDPR',
             'description' => 'Registro degli eventi relativi alla privacy',
         ],
-        'label' => 'Eventi Privacy',
+        'label' => 'Eventi privacy',
         'sort' => 27,
         'icon' => 'gdpr-event',
     ],
     'fields' => [
         'event_type' => [
-            'label' => 'Tipo Evento',
+            'label' => 'Tipo evento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -34,7 +34,7 @@ return [
             'description' => '',
         ],
         'timestamp' => [
-            'label' => 'Data e Ora',
+            'label' => 'Data e ora',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

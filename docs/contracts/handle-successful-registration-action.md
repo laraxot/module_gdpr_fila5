@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 # HandleSuccessfulRegistrationAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Registration/HandleSuccessfulRegistrationAction.php`. Chiamanti: `Filament/Widgets/Auth/RegisterWidget.php`
 (riga 161) e `GdprConsentForm.php` (riga 100), dopo che utente e consensi sono stati salvati.
 

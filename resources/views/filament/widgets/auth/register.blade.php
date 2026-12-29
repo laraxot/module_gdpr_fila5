@@ -7,7 +7,7 @@
 <form wire:submit="submit" class="space-y-4" novalidate>
     {{-- Nome --}}
     <div>
-        <label for="first_name" class="block text-sm font-medium text-white mb-1">
+        <label for="first_name" class="block text-sm font-medium text-gray-700 mb-1">
             {{ __('gdpr::register.fields.first_name.label') }}
         </label>
         <input
@@ -19,16 +19,16 @@
             minlength="2"
             maxlength="255"
             autocomplete="given-name"
-            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all"
+            class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
             aria-describedby="first_name_error"
         >
         @error('first_name')
-            <p id="first_name_error" class="mt-1 text-sm text-red-400">{{ $message }}</p>
+            <p id="first_name_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
     </div>
 
     <div>
-        <label for="last_name" class="block text-sm font-medium text-white mb-1">
+        <label for="last_name" class="block text-sm font-medium text-gray-700 mb-1">
             {{ __('gdpr::register.fields.last_name.label') }}
         </label>
         <input
@@ -40,17 +40,17 @@
             minlength="2"
             maxlength="255"
             autocomplete="family-name"
-            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all"
+            class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
             aria-describedby="last_name_error"
         >
         @error('last_name')
-            <p id="last_name_error" class="mt-1 text-sm text-red-400">{{ $message }}</p>
+            <p id="last_name_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
     </div>
 
     {{-- Email --}}
     <div>
-        <label for="email" class="block text-sm font-medium text-white mb-1">
+        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">
             {{ __('gdpr::register.fields.email.label') }}
         </label>
         <input
@@ -61,17 +61,17 @@
             required
             maxlength="255"
             autocomplete="email"
-            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all"
+            class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
             aria-describedby="email_error"
         >
         @error('email')
-            <p id="email_error" class="mt-1 text-sm text-red-400">{{ $message }}</p>
+            <p id="email_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
     </div>
 
     {{-- Password --}}
     <div>
-        <label for="password" class="block text-sm font-medium text-white mb-1">
+        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">
             {{ __('gdpr::register.fields.password.label') }}
         </label>
         <div class="relative">
@@ -82,13 +82,13 @@
                 name="password"
                 required
                 autocomplete="new-password"
-                class="w-full px-4 py-3 bg-slate-800/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all pr-12"
+                class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700 pr-12"
                 aria-describedby="password_error"
             >
             <button
                 wire:click="togglePassword"
                 type="button"
-                class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white transition-colors"
+                class="absolute inset-y-0 right-0 inline-flex w-11 items-center justify-center rounded-lg text-gray-600 hover:text-gray-900 transition-colors"
                 aria-label="{{ $show_password ? __('gdpr::register.form.hide_password') : __('gdpr::register.form.show_password') }}"
             >
                 @if($show_password)
@@ -99,13 +99,13 @@
             </button>
         </div>
         @error('password')
-            <p id="password_error" class="mt-1 text-sm text-red-400">{{ $message }}</p>
+            <p id="password_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
     </div>
 
     {{-- Confirm Password --}}
     <div>
-        <label for="password_confirmation" class="block text-sm font-medium text-white mb-1">
+        <label for="password_confirmation" class="block text-sm font-medium text-gray-700 mb-1">
             {{ __('gdpr::register.fields.password_confirmation.label') }}
         </label>
         <input
@@ -115,16 +115,16 @@
             name="password_confirmation"
             required
             autocomplete="new-password"
-            class="w-full px-4 py-3 bg-slate-800/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all"
+            class="w-full min-h-[44px] px-3 py-2 bg-white border border-gray-500 rounded-md text-gray-900 focus:border-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-700"
             aria-describedby="password_confirmation_error"
         >
         @error('password_confirmation')
-            <p id="password_confirmation_error" class="mt-1 text-sm text-red-400">{{ $message }}</p>
+            <p id="password_confirmation_error" class="mt-1 text-sm text-red-700">{{ $message }}</p>
         @enderror
     </div>
 
     {{-- Consensi GDPR --}}
-    <div class="space-y-3 pt-2 border-t border-slate-700/50">
+    <div class="space-y-3 pt-2 border-t border-gray-200">
         <div class="flex items-start gap-3">
             <input
                 wire:model="privacy_accepted"
@@ -132,15 +132,15 @@
                 id="privacy_accepted"
                 name="privacy_accepted"
                 required
-                class="mt-1 w-4 h-4 text-red-600 border-slate-600 rounded bg-slate-800 focus:ring-red-500 focus:ring-2"
+                class="mt-1 w-6 h-6 text-primary-700 border-gray-500 rounded focus:ring-primary-700 focus:ring-2"
             >
-            <label for="privacy_accepted" class="text-sm text-slate-300">
+            <label for="privacy_accepted" class="pt-1 text-sm text-gray-700">
                 {{ __('gdpr::register.consents.privacy_policy_label') }}
-                <a href="{{ url('/'.app()->getLocale().'/privacy') }}" target="_blank" rel="noopener" class="underline text-white">{{ __('gdpr::register.consents.privacy_policy_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
+                <a href="{{ url('/'.app()->getLocale().'/privacy') }}" target="_blank" rel="noopener" class="underline text-primary-700">{{ __('gdpr::register.consents.privacy_policy_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
             </label>
         </div>
         @error('privacy_accepted')
-            <p class="text-sm text-red-400">{{ $message }}</p>
+            <p class="text-sm text-red-700">{{ $message }}</p>
         @enderror
 
         <div class="flex items-start gap-3">
@@ -150,15 +150,15 @@
                 id="terms_accepted"
                 name="terms_accepted"
                 required
-                class="mt-1 w-4 h-4 text-red-600 border-slate-600 rounded bg-slate-800 focus:ring-red-500 focus:ring-2"
+                class="mt-1 w-6 h-6 text-primary-700 border-gray-500 rounded focus:ring-primary-700 focus:ring-2"
             >
-            <label for="terms_accepted" class="text-sm text-slate-300">
+            <label for="terms_accepted" class="pt-1 text-sm text-gray-700">
                 {{ __('gdpr::register.consents.terms_label') }}
-                <a href="{{ url('/'.app()->getLocale().'/terms') }}" target="_blank" rel="noopener" class="underline text-white">{{ __('gdpr::register.consents.terms_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
+                <a href="{{ url('/'.app()->getLocale().'/terms') }}" target="_blank" rel="noopener" class="underline text-primary-700">{{ __('gdpr::register.consents.terms_link') }}<span class="sr-only"> ({{ __('gdpr::register.consents.opens_new_tab') }})</span></a>
             </label>
         </div>
         @error('terms_accepted')
-            <p class="text-sm text-red-400">{{ $message }}</p>
+            <p class="text-sm text-red-700">{{ $message }}</p>
         @enderror
 
         <div class="flex items-start gap-3">
@@ -167,9 +167,9 @@
                 type="checkbox"
                 id="marketing_consent"
                 name="marketing_consent"
-                class="mt-1 w-4 h-4 text-red-600 border-slate-600 rounded bg-slate-800 focus:ring-red-500 focus:ring-2"
+                class="mt-1 w-6 h-6 text-primary-700 border-gray-500 rounded focus:ring-primary-700 focus:ring-2"
             >
-            <label for="marketing_consent" class="text-sm text-slate-300">
+            <label for="marketing_consent" class="pt-1 text-sm text-gray-700">
                 {{ __('gdpr::register.consents.marketing_label') }}
             </label>
         </div>
@@ -180,7 +180,7 @@
         <button
             wire:loading.attr="disabled"
             type="submit"
-            class="w-full py-3 px-6 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:ring-offset-slate-900 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+            class="w-full py-3 px-6 bg-primary-700 hover:bg-primary-800 text-white font-semibold rounded-md focus:outline-none focus:ring-2 focus:ring-primary-700 focus:ring-offset-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
         >
             {{ __('gdpr::register.form.submit') }}
         </button>
@@ -188,10 +188,10 @@
 
     {{-- Error bag --}}
     @if ($errors->any())
-        <div class="p-4 bg-red-900/30 border border-red-600/50 rounded-lg" role="alert">
+        <div class="p-4 bg-red-50 border border-red-700 rounded-lg" role="alert">
             <ul class="space-y-1">
                 @foreach ($errors->all() as $error)
-                    <li class="text-sm text-red-300">{{ $error }}</li>
+                    <li class="text-sm text-red-700">{{ $error }}</li>
                 @endforeach
             </ul>
         </div>

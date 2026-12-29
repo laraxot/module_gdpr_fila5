@@ -20,26 +20,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 ## codex error fix
 
-Fonte `codex-error-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "codex error fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "codex error fix"
-issues: []
-discussions: []
-module: theme
-topic: codex-error-fix
-canonical: ../../../Themes/docs/shared-components/codex-error-fix.md
-status: stub
-~~~
-
-</details>
+Fonte `codex-error-fix.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/codex-error-fix.md
 
@@ -49,22 +30,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/codex-error-
 ## conflict resolution
 
 Fonte `conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Conflict Resolution — Module Gdpr
 
@@ -121,26 +86,7 @@ superseded_by: ../conflict-resolution.md
 
 ## solutions
 
-Fonte `solutions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "solutions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "solutions"
-issues: []
-discussions: []
-module: theme
-topic: solutions
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `solutions.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -150,18 +96,3 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## troubleshooting
 
 Fonte `troubleshooting.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr]
-qmd: "troubleshooting gdpr"
-~~~
-
-</details>
-
-

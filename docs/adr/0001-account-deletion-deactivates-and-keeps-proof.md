@@ -9,7 +9,7 @@ updated: 2026-11-26
 decision-makers: Gdpr module owner
 related:
   - ../contracts/delete-account-action.md
-  - ../../database/migrations/2026_11_12_000002_add_revocation_columns_to_consents_table.php
+  - ../../database/migrations/2026_12_24_140000_create_consents_table.php
 ---
 
 # ADR: la cancellazione dell'account disattiva l'utente e conserva la prova
@@ -21,7 +21,7 @@ related:
 - `BaseUser` non usa `SoftDeletes` né uno scope globale: la purga differita e il back office devono continuare a vedere gli utenti
   cancellati (`Modules/User/app/Actions/Auth/BuildActiveUserProviderAction.php`, docblock).
 - Il 12/11/2026 "elimina account" dava 500: `revoked_at`, `revoked_ip_address`, `metadata` non esistevano in `consents`
-  (causa e rimedio nel commento di `database/migrations/2026_11_12_000002_add_revocation_columns_to_consents_table.php`; il
+  (causa e rimedio nel commento di `database/migrations/2026_12_24_140000_create_consents_table.php`; il
   documento `docs/account-deletion-consents-columns.md` è stato tolto dal riordino dei docs del 2026-11-25).
 - Domanda: cosa fa, nel modulo condiviso, "cancella il mio account", e cosa resta al progetto?
 

@@ -76,7 +76,6 @@ class SaveRegistrationConsentsAction
 
         Log::debug('GDPR consents saved for user registration', [
             'user_id' => $user->id,
-            'ip' => $ipAddress,
             'consents' => array_keys($consentMapping),
         ]);
     }

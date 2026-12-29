@@ -1,29 +1,37 @@
-# Gdpr — manuale utente normale
+# Manuale utente — modulo Gdpr
 
 Scopo: dare, negare e revocare i consensi e gestire i propri dati.
+Non c'è una sezione autonoma da aprire: interagisci nel banner
+cookie, nella registrazione e nella pagina profilo del sito.
 
-Accesso: nessuna sezione autonoma; interagisci nel banner cookie,
-in registrazione e nella pagina profilo dell'applicazione ospitante.
+## Operazioni
 
-Operazioni:
-1. Banner cookie: accetta o rifiuta le categorie proposte; la scelta
-   viene registrata come consenso con prova (modelli Consent/Event).
-2. Registrazione: compila i consensi richiesti dal modulo
-   (`lang/it/register.php`, `consent_form.php`).
-3. Profilo privacy: rivedi i consensi dati e revocali
-   (`lang/it/profile.php`).
-4. Cancellazione account: percorso `/{lang}/account/delete`,
-   richiede login e secondo fattore (MFA); non cancella fisicamente:
-   soft-delete, revoca consensi e token, audit trail
-   (`routes/web.php`, DeleteAccountAction).
+1. **Banner cookie**: accetta o rifiuta le categorie proposte. Le
+   categorie non necessarie (analytics, marketing) restano spente
+   finché non le accetti esplicitamente; la scelta viene registrata
+   con la sua prova.
+2. **Registrazione**: privacy e termini sono obbligatori, il
+   marketing è facoltativo.
+3. **Profilo privacy**: rivedi i consensi dati e revocali quando vuoi;
+   la revoca vale da quel momento e viene registrata.
+4. **Cancellazione account**: dal profilo, con conferma, password
+   corrente e secondo fattore già superato. L'account viene
+   disattivato subito (consensi revocati, accessi e token annullati);
+   la prova richiesta dalla legge viene conservata in forma ridotta,
+   non cancellata fisicamente.
 
-Cosa non puoi fare: vedere consensi di altri, modificare finalità di
-trattamento, entrare nel pannello `gdpr/admin`.
+![Pagina del proprio account nel pannello Gdpr](assets/gdpr-profile.webp)
 
-Errori frequenti: cancellazione bloccata se MFA non completata;
-consenso non salvato se il banner viene chiuso senza scelta.
+*Figura: Il proprio account — screenshot reale del 28 dicembre 2026 (`/gdpr/admin/profile`), istanza di prova con dati sintetici; manifesto `screenshots.json`.*
 
-Screenshot reali: `assets/gdpr-profile.webp`,
-`assets/gdpr-profile-delete-account.png`, `assets/gdpr-login.webp`.
-Da catturare: banner cookie da ospite (home pubblica, senza login)
-e revoca consenso dal profilo (utente normale con consenso attivo).
+## Cosa non puoi fare
+
+- Vedere i consensi di altre persone.
+- Modificare le finalità di trattamento o i testi legali.
+- Entrare nel pannello `gdpr/admin` senza un ruolo abilitato.
+
+## Errori frequenti
+
+- **Cancellazione bloccata**: secondo fattore non completato o
+  password corrente errata.
+- **Consenso non salvato**: banner chiuso senza effettuare una scelta.

@@ -6,12 +6,12 @@ module: Gdpr
 status: active
 tags: [contract, action, gdpr, registrazione, log, privacy]
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-28
 ---
 
 # HandleRegistrationErrorAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Registration/HandleRegistrationErrorAction.php`.
 
 Stato d'uso: oggi **nessun codice la chiama** (`rg HandleRegistrationErrorAction`: solo la classe e il suo test). Né
@@ -20,7 +20,6 @@ Stato d'uso: oggi **nessun codice la chiama** (`rg HandleRegistrationErrorAction
 ## Input
 
 - `execute(\Exception $e, XotBaseWidget $widget)`: l'eccezione della registrazione fallita. `$widget` non è usato nel corpo.
-- Impliciti: IP e user agent della richiesta corrente.
 
 ## Output
 
@@ -31,16 +30,17 @@ Stato d'uso: oggi **nessun codice la chiama** (`rg HandleRegistrationErrorAction
 | ID | Regola | Group Pest |
 |---|---|---|
 | GDPR-REGERR-INV-1 | L'errore è sempre scritto a livello `error` nel log prima di avvisare la persona. | — (non dimostrato) |
+| GDPR-REGERR-INV-3 | Il log non contiene IP, user agent né il messaggio dell'eccezione. | `GDPR-REGERR-INV-3` |
 | GDPR-REGERR-INV-2 | La persona vede solo i testi generici `gdpr::register.error` e `gdpr::register.error_message`: il messaggio dell'eccezione non va mai nella notifica. | — (non dimostrato) |
 
-Test: `tests/Unit/Actions/HandleRegistrationErrorActionTest.php` controlla solo che `execute` sia pubblico e abbia due
-parametri (riflessione): non prova nessuna delle due regole.
+Test: `tests/Unit/Actions/HandleRegistrationErrorActionTest.php` prova INV-3 con una `QueryException` sintetica; INV-1 e INV-2
+restano da dimostrare.
 
 ## Effetti collaterali
 
 Nell'ordine:
 
-1. `Log::error('Registration failed: '.$e->getMessage(), ['exception' => $e, 'trace', 'ip', 'user_agent'])`.
+1. `Log::error('Registration failed', ['exception_class', 'code', 'file', 'line', 'frames'])`.
 2. `Filament\Notifications\Notification` di tipo `danger`, in sessione.
 
 ## Errori
@@ -53,7 +53,7 @@ Nell'ordine:
 - Non distingue gli errori (utente duplicato, database giù, posta): messaggio unico.
 - Non cancella né anonimizza i dati già salvati prima dell'errore.
 
-Limite noto (privacy): il log contiene IP, user agent, stack trace e il messaggio dell'eccezione. Per una `QueryException` quel
-messaggio include l'SQL con i valori legati (email, nome) e finisce in chiaro nel log applicativo. Prima di collegare l'Action,
-decidere cosa si può scrivere nel log e per quanto tempo (nel modulo non c'è alcuna retention dei log: la chiave
-`gdpr.config.retention` non è letta da nessun codice). Nel frattempo non imitare questo schema di log in codice nuovo.
+Privacy (quaeris-tv/base_quaeris_fila5#1344, 2026-12-28): il log non contiene IP, user agent né il messaggio dell'eccezione. Per una
+`QueryException` quel messaggio include l'SQL con i valori legati (email, nome). Per la diagnosi restano classe, codice, file, riga e
+percorso delle chiamate senza argomenti (`getTraceAsString()` ne riporta i primi caratteri). Lo stesso vale per i log di `RegisterWidget` e del salvataggio dei
+consensi: l'IP resta solo nel consenso salvato.

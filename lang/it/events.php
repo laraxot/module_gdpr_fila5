@@ -17,18 +17,18 @@ return [
             'label' => 'Azione',
         ],
         'subject_id' => [
-            'label' => 'Soggetto',
+            'label' => 'ID interessato',
         ],
         'consent_id' => [
-            'label' => 'Consenso',
+            'label' => 'ID consenso',
         ],
         'treatment_id' => [
-            'label' => 'Trattamento',
+            'label' => 'ID trattamento',
         ],
         'consent' => [
             'id' => [
-                'label' => 'consent.id',
-            ],
+                'label' => 'ID consenso',
+            ], 'treatment' => ['name' => ['label' => 'Trattamento']],
         ],
     ],
     'actions' => [
@@ -39,13 +39,28 @@ return [
             'label' => 'layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun evento privacy',
+        'empty_description' => 'Non ci sono eventi da mostrare: crea il primo evento o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'action' => [
+            'label' => 'Azione',
+        ],
+        'treatment_id' => [
+            'label' => 'Trattamento (ID)',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-calendar-days',
     ],
 ];

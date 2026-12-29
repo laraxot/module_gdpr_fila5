@@ -16,7 +16,7 @@ related:
   - ./livewire-widget-decision-log.md
   - ./livewire-widget-epics.md
   - ../stories/12.1.gdpr-owns-legal-pages.story.md
-  - ../../../User/docs/bmad/livewire-inventory.md
+  - ../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md
 ---
 
 # Inventario: Livewire HTTP → Filament — modulo Gdpr
@@ -61,7 +61,7 @@ La verifica mostra che lo spostamento **non è mai avvenuto**:
 - Esistono già i widget sostitutivi in User: `Modules/User/app/Filament/Widgets/TermsOfServiceWidget.php:13-15` ("Sostituisce il vecchio Livewire `Modules\User\Http\Livewire\TermsOfService`") e `Modules/User/app/Filament/Widgets/PrivacyPolicyWidget.php:16-18` (analogo per privacy).
 - Il provider Gdpr non registra alcun hook legal: `Modules/Gdpr/app/Providers/Filament/AdminPanelProvider.php` (30 righe) contiene solo `FilamentAsset::register` del CSS cookie-consent (righe 20-26) e `return $panel` (riga 28). Nessun render hook, nessun widget esplicito.
 
-Conclusione: Gdpr non ha "ereditato" `terms-of-service`; l'ownership delle pagine legal resta formalmente in User (componente HTTP orfano + widget gemello già esistente). La decisione BMAD corretta è quella già tracciata: le pagine legal appartengono concettualmente a Gdpr come **pagine/viste**, mai come widget dashboard — vedi story [12.1](../stories/12.1.gdpr-owns-legal-pages.story.md) e il blocco User (Epic 10.4) per il ritiro dell'HTTP.
+Conclusione: Gdpr non ha "ereditato" `terms-of-service`; l'ownership delle pagine legal resta formalmente in User (componente HTTP orfano + widget gemello già esistente). La decisione BMAD corretta è quella già tracciata: le pagine legal appartengono concettualmente a Gdpr come **pagine/viste**, mai come widget dashboard — vedi story [12.1](stories/12.1.gdpr-owns-legal-pages.story.md) e il blocco User (Epic 10.4) per il ritiro dell'HTTP.
 
 ## Widget Filament esistenti nel modulo: 2 (auth/registration)
 
@@ -101,7 +101,7 @@ I due widget `Auth/` non entrano nella classificazione A/B/C perché **non sono 
 
 ## Verdetto
 
-Nessuna story di conversione widget in Gdpr: zero candidati reali nei Cluster A/B/C. Resta valida la story di ownership [12.1](../stories/12.1.gdpr-owns-legal-pages.story.md) (legal pages di pertinenza Gdpr come pagine, non widget) e la dipendenza dal ritiro dei componenti HTTP in User (Epic 10.4). Il riferimento stantio a `Gdpr\...\UserForm` nella pagina Folio register è documentato qui come fatto verificato, non come story.
+Nessuna story di conversione widget in Gdpr: zero candidati reali nei Cluster A/B/C. Resta valida la story di ownership [12.1](stories/12.1.gdpr-owns-legal-pages.story.md) (legal pages di pertinenza Gdpr come pagine, non widget) e la dipendenza dal ritiro dei componenti HTTP in User (Epic 10.4). Il riferimento stantio a `Gdpr\...\UserForm` nella pagina Folio register è documentato qui come fatto verificato, non come story.
 
 ## Riferimenti correlati (non SSoT, coerenti col verdetto)
 

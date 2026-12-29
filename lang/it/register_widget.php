@@ -51,7 +51,7 @@ return [
         ],
     ],
     'label' => 'Register Widget',
-    'plural_label' => 'Register Widget (Plurale)',
+    'plural_label' => 'Register Widget',
     'navigation' => [
         'name' => 'Register Widget',
         'plural' => 'Register Widget',

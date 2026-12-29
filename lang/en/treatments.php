@@ -20,4 +20,19 @@ return [
             'icon' => 'delete',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'No treatments',
+        'empty_description' => 'There are no treatments to show: create the first treatment or clear the active filters.',
+    ],
+    'filters' => [
+        'active' => [
+            'label' => 'Active',
+        ],
+        'required' => [
+            'label' => 'Required',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-shield-check',
+    ],
 ];

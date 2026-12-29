@@ -27,24 +27,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `QMD-SETUP.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "QMD SETUP"
-issues: []
-discussions: []
-title: "QMD Setup — Module Gdpr"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [qmd, search, docs, performance]
-related:
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
 # QMD Setup per Module **Gdpr**
 
 ## Configurazione QMD per Questo Module
@@ -137,22 +119,6 @@ graph TD
 
 Fonte `agent-edit-discipline.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "agent edit discipline"
-issues: []
-discussions: []
-title: agent edit discipline — puntatore
-type: reference
-updated: 2026-05-19
-status: draft
-~~~
-
-</details>
-
 # Disciplina edit e qualità (puntatore)
 
 Stub **DRY**: policy nella wiki di progetto; discussione e ragionamenti in GitHub issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124).
@@ -207,38 +173,12 @@ Sintesi: verificare prima di affermare; riprodurre prima di correggere; document
 
 Fonte `configuration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "configuration"
-type: note
-status: draft
-updated: 2026-10-18
-tags: [docs, gdpr]
-qmd: "configuration gdpr"
-~~~
-
-</details>
-
-
-
 
 <a id="agents-5697e42d78"></a>
 
 ## Agenti: wiki Gdpr
 
 Fonte `llm-wiki/AGENTS.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Gdpr"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
 
 # AGENTS.md — wiki Gdpr
 
@@ -250,22 +190,6 @@ Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../Xot/docs/w
 ## mcp configuration
 
 Fonte `mcp-configuration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp configuration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # MCP Server Configuration - Gdpr Module
 
@@ -453,26 +377,7 @@ Gestione privacy, consensi e compliance GDPR.
 
 ## mcp server recommended
 
-Fonte `mcp_server_recommended.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp server recommended"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp server recommended"
-issues: []
-discussions: []
-module: theme
-topic: mcp_server_recommended
-canonical: ../../../Themes/docs/shared-components/mcp-server-recommended-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `mcp_server_recommended.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/mcp-server-recommended-Modules.md
 
@@ -482,22 +387,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/mcp-server-r
 ## fix
 
 Fonte `prompts/fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 aggiungere
 
@@ -525,17 +414,6 @@ poi git commit e git push
 ## Agenti: wiki Gdpr
 
 Fonte `wiki/AGENTS.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Gdpr"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
 
 # AGENTS.md — wiki Gdpr
 

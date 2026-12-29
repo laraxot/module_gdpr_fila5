@@ -71,7 +71,7 @@ return [
             'tooltip' => '',
             'helper_text' => 'third_party_consent',
             'description' => '',
-            'label' => 'third_party_consent',
+            'label' => 'Third-party consent',
             'placeholder' => 'third_party_consent',
         ],
         'already_registered' => [

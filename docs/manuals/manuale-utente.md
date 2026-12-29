@@ -1,39 +1,155 @@
 ---
-title: "Manuale utente — Gdpr"
-type: user-manual
+title: "Manuale utente — Pannello Gdpr"
+document_type: guide
 status: active
-screenshot: assets/gdpr-dashboard.webp
-created: 2026-11-25
-updated: 2026-12-01
-qmd: "manuale utente gdpr"
+module: Gdpr
+updated: 2026-12-28
+qmd: "manuale utente gdpr pannello admin consensi trattamenti eventi"
 ---
 
-> Screenshot reale del pannello `gdpr/admin`, verificato il 25 novembre 2026.
+# Manuale utente — Pannello Gdpr
 
-![Screenshot reale del pannello GDPR](assets/gdpr-dashboard.webp)
+Questo manuale descrive il pannello del modulo **Gdpr**, su `/gdpr/admin`. Ogni schermata è una cattura reale,
+con data e rotta nella didascalia e la sua impronta in `screenshots.json`. I dati nelle immagini sono inventati.
+Quando un passo è ricavato dal codice e non è stato provato, è scritto.
 
-# Manuale d'uso per attori — Gdpr
+## Scopo
 
-## Scopo e perimetro
+Serve a dimostrare chi ha dato quale consenso, quando e per quale motivo. Il pannello raccoglie i trattamenti (i motivi
+per cui si usano i dati), i consensi, gli eventi e i profili privacy. Nel sito pubblico il modulo mostra il banner dei
+cookie e gestisce la cancellazione dell'account.
 
-Il modulo Gdpr gestisce consensi, finalità di trattamento, eventi di consenso,
-il banner cookie e il flusso di cancellazione account richiesto dal GDPR.
-Il front office non espone una sezione autonoma: le interazioni avvengono nel
-banner cookie, nel modulo di registrazione e nella pagina profilo. La gestione
-amministrativa avviene nel pannello Filament `gdpr/admin`.
+## Accesso
 
-## Attori e capacità effettive
+Pagina di accesso: `/gdpr/admin/login`. I ruoli `gdpr::admin` e `super-admin`
+superano i controlli del modulo; gli altri account entrano solo con i permessi
+assegnati (`consent.*`, `treatment.*`, `profile.*`, `event.*`) e vedono solo le
+sezioni permesse. Le **Impostazioni** restano del solo `super-admin`.
 
-| Attore | Capacità verificabili |
-|---|---|
-| Ospite | Vede il banner cookie (categoria necessarie sempre attive; analytics e marketing richiedono accettazione esplicita) e, in registrazione, il modulo consensi Gdpr. Non ha consensi persistiti né accesso al pannello. |
-| Utente autenticato | Può revocare i consensi dal pannello di profilo (cluster Profile del modulo) e cancellare il proprio account dalla pagina `/{lang}/profile/edit`, che invia `POST /{lang}/account/delete`. |
-| Gruppo/ruolo | Il ruolo `<modulo>::admin` abilita l'area amministrativa del pannello `gdpr/admin`; le policy ereditano la base Xot/User. |
-| Admin | In `gdpr/admin` gestisce le resource Consensi, Finalità (Treatments), Eventi e Profili, più la pagina Impostazioni. |
-| Super-admin | Bypass amministrativo delle policy base e accesso a tutte le schermate del pannello. |
-| Operatore | N/A come ruolo specifico: il modulo non dichiara un CRUD operativo per operatori. |
+![Pagina di accesso al pannello Gdpr con email e password](assets/gdpr-login.webp)
 
-## Flussi operativi
+*Figura: pagina di accesso — schermata reale del 28 dicembre 2026 (`/gdpr/admin/login`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+1. Scrivi **Email** e **Password**. **Mostra password** fa vedere quello che stai scrivendo.
+2. Spunta **Ricordami** solo su un dispositivo tuo.
+3. Premi **Accedi**.
+
+Se hai dimenticato la password usa **Hai smarrito la password?**. Se entri ma non vedi una voce di menu, il tuo account
+non ha il permesso per quella sezione: chiedilo a chi gestisce i ruoli.
+
+## Dashboard
+
+Rotta: `/gdpr/admin`.
+
+![Dashboard del pannello Gdpr con i collegamenti alle sezioni](assets/gdpr-dashboard.webp)
+
+*Figura: dashboard — schermata reale del 28 dicembre 2026 (`/gdpr/admin`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+La **Panoramica pannello** porta a ogni sezione. Le stesse voci sono nel menu, con il numero di elementi.
+
+## Come usare gli elenchi
+
+Gli elenchi funzionano tutti allo stesso modo:
+
+- **Cerca** filtra mentre scrivi; **Filtra** apre i filtri; l'icona a colonne sceglie quali colonne vedere;
+- all'inizio di ogni riga ci sono le icone delle azioni: passaci sopra per leggerne il nome;
+- le caselle a sinistra selezionano più righe insieme;
+- il pulsante verde in alto a destra crea un nuovo elemento.
+
+Nei moduli i campi con l'asterisco sono obbligatori: se ne manca uno il salvataggio si ferma e l'errore compare sotto
+il campo.
+
+## Registro trattamenti
+
+Rotta: `/gdpr/admin/treatments`.
+
+![Registro trattamenti con stato, obbligatorietà e versione](assets/gdpr-treatments-list.webp)
+
+*Figura: registro trattamenti — schermata reale del 28 dicembre 2026 (`/gdpr/admin/treatments`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+Un trattamento è un motivo per cui si usano i dati, per esempio le comunicazioni commerciali. Va creato prima di
+raccogliere i consensi che lo riguardano.
+
+![Modulo per creare un trattamento](assets/gdpr-treatments-create.webp)
+
+*Figura: creazione di un trattamento — schermata reale del 28 dicembre 2026 (`/gdpr/admin/treatments/create`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+1. Premi **Crea trattamento**.
+2. Scegli se è **Attivo** e se è **Obbligatorio**.
+3. Scrivi **Nome** e **Descrizione**; se c'è un documento, indica versione e link.
+4. In **Peso** metti un numero.
+5. Premi **Salva**.
+
+## Consensi
+
+Rotta: `/gdpr/admin/consents`.
+
+![Elenco dei consensi con trattamento, interessato e data](assets/gdpr-consents-list.webp)
+
+*Figura: elenco dei consensi — schermata reale del 28 dicembre 2026 (`/gdpr/admin/consents`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+Ogni riga è un consenso: per quale trattamento, di quale persona e quando. La persona è indicata con un codice (**ID
+interessato**) e non con il nome. Di solito i consensi li registra il sistema: eliminarne uno a mano significa perdere
+una prova.
+
+## Eventi privacy
+
+Rotta: `/gdpr/admin/events`.
+
+![Elenco degli eventi privacy con trattamento e azione](assets/gdpr-events-list.webp)
+
+*Figura: eventi privacy — schermata reale del 28 dicembre 2026 (`/gdpr/admin/events`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+È la storia di ciò che è successo ai consensi. L'indirizzo IP non compare nell'elenco per scelta. Non modificare né
+eliminare gli eventi: sono la prova da conservare.
+
+## Profili privacy
+
+Rotta: `/gdpr/admin/profiles`.
+
+![Elenco dei profili privacy con nome e data](assets/gdpr-profiles-list.webp)
+
+*Figura: profili privacy — schermata reale del 28 dicembre 2026 (`/gdpr/admin/profiles`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+I profili delle persone, con nome completo e data. Le altre colonne si accendono dall'icona a colonne.
+
+## Il tuo account
+
+Rotta: `/gdpr/admin/profile`.
+
+![Pagina del proprio account nel pannello Gdpr](assets/gdpr-profile.webp)
+
+*Figura: il proprio account — schermata reale del 28 dicembre 2026 (`/gdpr/admin/profile`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+Cambia nome, email e, se vuoi, la password; poi premi **Salva modifiche**.
+
+## Impostazioni
+
+Rotta: `/gdpr/admin/setting`. Solo per il **super-admin**: chi ha il ruolo
+`gdpr::admin` non vede questa voce.
+
+![Impostazioni del banner dei cookie](assets/gdpr-setting.webp)
+
+*Figura: impostazioni del modulo — schermata reale del 28 dicembre 2026 (`/gdpr/admin/setting`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+- **Validità della scelta sui cookie**: dopo quanti giorni il banner torna a chiedere; il minimo è 180.
+- **Barra informativa sui cookie tecnici**: se mostrarla quando il sito usa solo cookie tecnici.
+- **Pagina della cookie policy**: il percorso senza la lingua.
+
+Conferma con **Salva**. Il salvataggio non è stato provato per questo manuale.
+
+## Nel sito pubblico
+
+Questa parte è ricavata dal codice: non è stata provata per questo manuale.
 
 ### Banner cookie (front office)
 
@@ -44,49 +160,50 @@ amministrativa avviene nel pannello Filament `gdpr/admin`.
 
 ### Registrazione con consensi
 
-1. Il widget `GdprConsentForm` (e la variante `RegisterWidget`) raccoglie i
-   consensi durante la registrazione.
+1. Il widget `RegisterWidget` raccoglie i consensi durante la registrazione.
 2. `SaveRegistrationConsentsAction` / `CollectGdprConsentsAction` persistono le
    scelte e `ValidateGdprConsentAction` verifica i dati prima del salvataggio.
+
+### Esportazione dei propri dati
+
+`POST /{lang}/account/export` (`ExportPersonalDataAction`): richiede sessione
+con secondo fattore già superato e password attuale, risponde in JSON
+`no-store`, con limite di 5 richieste al minuto. Non è provata per questo
+manuale.
 
 ### Cancellazione account (diritto alla cancellazione)
 
 1. L'utente autenticato apre `/{lang}/profile/edit` e usa il modulo
    "elimina account" (partial `delete-user-form` del tema).
-2. La conferma invia `POST /{lang}/account/delete` con `confirm=cancella`.
+2. La conferma invia `POST /{lang}/account/delete` con `confirm=cancella`
+   e la password corrente (`current_password`): da una sessione lasciata
+   aperta non si può chiudere l'account di un altro. La route richiede
+   inoltre il secondo fattore già superato (middleware
+   `EnsureMultiFactorChallengePassedMiddleware`).
 3. `DeleteAccountAction` autorizza `deleteOwnAccount`, revoca i consensi
    (`RevokeGdprConsentsAction`), esegue la cancellazione lato User
    (`RevokeUserAccessAction`) e registra l'audit trail nel connection `user`.
    La GET sulla stessa route reindirizza alla home localizzata: non esiste una
    pagina di conferma dedicata.
 
-### Backoffice `gdpr/admin`
+## Se qualcosa non va
 
-1. **Dashboard**: vista iniziale del pannello.
-2. **Consensi** (`/gdpr/admin/consents`): elenco e CRUD dei consensi registrati.
-3. **Finalità** (`/gdpr/admin/treatments`): CRUD delle finalità di trattamento
-   (base giuridica, descrizione) a cui i consensi fanno riferimento.
-4. **Eventi** (`/gdpr/admin/events`): registro degli eventi di consenso.
-5. **Profili** (`/gdpr/admin/profiles`): profili di consenso.
-6. **Impostazioni** (`/gdpr/admin/setting`): configurazione del modulo.
-7. **Profilo utente** (`/gdpr/admin/profile/*`): il cluster Profile espone al
-   singolo utente le proprie consents e profiles.
+Ricavato dal codice, come la sezione qui sopra.
 
-## Prerequisiti
+- **Il banner dei cookie ricompare a ogni visita**: il browser cancella i cookie o è una finestra privata, quindi la scelta
+  non resta salvata.
+- **Ho accettato tutto per sbaglio**: riapri le preferenze, oppure cancella i cookie del sito; alla visita dopo il banner
+  chiede di nuovo.
+- **La cancellazione dell'account si ferma**: manca il secondo fattore, la password attuale è sbagliata o non hai scritto
+  `cancella`. La cancellazione è definitiva: non farla per prova.
+- **Vedi i consensi di un'altra persona**: fermati e avvisa subito l'amministratore, senza modificare nulla.
+- **Ho revocato un consenso ma lo vedo ancora nel registro**: la revoca vale da quel momento; la storia resta per poterla
+  dimostrare.
 
-- Moduli User, Xot e Activity caricati (audit trail e policy di base).
-- Utente autenticato per la revoca consensi e la cancellazione account.
-- Ruolo `gdpr::admin` o autorizzazioni equivalenti per la gestione Filament.
-- Banner cookie e widget registrazione attivi via middleware/registrazione view.
+## Tastiera, zoom e telefono
 
-## Limiti
-
-- La route `/{lang}/account/delete` non ha una pagina GET dedicata: la GET
-  reindirizza alla home localizzata; l'azione avviene via POST dal profilo.
-- Il banner cookie è iniettato solo sulle pagine che passano dal middleware
-  `InjectCookieBanner`.
-- La disponibilità delle categorie analytics/marketing dipende dalla
-  configurazione del cookie-consent del progetto.
+Il pannello deve potersi usare anche solo con **Tab** e **Invio** e con lo zoom del browser (Ctrl e +). Se un
+pulsante non si raggiunge o non si legge, segnala pagina e passo: è un difetto da correggere, non un tuo errore.
 
 ## Link a codice/docs
 

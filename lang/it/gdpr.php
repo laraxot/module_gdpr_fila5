@@ -12,7 +12,7 @@ return [
         'already_registered' => 'Hai già un account?',
         'login' => 'Accedi subito',
         'sections' => [
-            'user_info' => 'Informazioni Personali',
+            'user_info' => 'Informazioni personali',
             'user_info_description' => 'Inserisci i tuoi dati per creare l\'account',
             'required_consents' => 'Consensi Obbligatori',
             'required_consents_description' => 'Per procedere con la registrazione, devi accettare le seguenti condizioni per il trattamento dei tuoi dati personali',
@@ -37,7 +37,7 @@ return [
                 'placeholder' => 'Crea una password sicura',
             ],
             'password_confirmation' => [
-                'label' => 'Conferma Password',
+                'label' => 'Conferma password',
                 'placeholder' => 'Ripeti la password',
             ],
         ],
@@ -105,15 +105,15 @@ return [
     ],
     'widgets' => [
         'consent_summary' => 'Riepilogo Consensi',
-        'treatment_status' => 'Stato Trattamenti',
+        'treatment_status' => 'Stato trattamenti',
         'recent_events' => 'Eventi Recenti',
-        'compliance_score' => 'Indice di Conformità',
+        'compliance_score' => 'Indice di conformità',
     ],
     'metrics' => [
         'active_consents' => 'Consensi Attivi',
         'pending_requests' => 'Richieste in Sospeso',
         'data_breaches' => 'Violazioni Dati',
-        'compliance_level' => 'Livello Conformità',
+        'compliance_level' => 'Livello conformità',
     ],
     'status' => [
         'compliant' => 'Conforme',
@@ -122,10 +122,10 @@ return [
         'needs_review' => 'Necessita Revisione',
     ],
     'actions' => [
-        'export_data' => 'Esporta Dati',
-        'generate_report' => 'Genera Report',
+        'export_data' => 'Esporta dati',
+        'generate_report' => 'Genera report',
         'review_compliance' => 'Verifica Conformità',
-        'update_policies' => 'Aggiorna Policies',
+        'update_policies' => 'Aggiorna policies',
     ],
     'reports' => [
         'compliance' => 'Report Conformità',
@@ -140,7 +140,7 @@ return [
         'policy_updated' => 'Policy Aggiornata',
     ],
     'label' => 'Gdpr',
-    'plural_label' => 'Gdpr (Plurale)',
+    'plural_label' => 'Gdpr',
     'fields' => [
         'id' => [
             'label' => 'Identificativo',
@@ -149,13 +149,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

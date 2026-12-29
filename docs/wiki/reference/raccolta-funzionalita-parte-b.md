@@ -10,43 +10,43 @@ updated: 2026-12-23
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [duplicate methods report](#duplicate-methods-report-df117a1fe3) · `duplicate_methods_report.md`
+- [duplicate methods report](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#duplicate-methods-report-df117a1fe3) · `duplicate_methods_report.md`
 - [faq](#faq-08c93eef77) · `faq.md`
-- [file naming rules](#file-naming-rules-775b95674a) · `file-naming-rules.md`
-- [getting started](#getting-started-f007f6cb65) · `getting-started.md`
-- [getting started](#getting-started-21db5afce9) · `getting_started.md`
+- [file naming rules](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#file-naming-rules-775b95674a) · `file-naming-rules.md`
+- [getting started](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#getting-started-f007f6cb65) · `getting-started.md`
+- [getting started](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#getting-started-21db5afce9) · `getting_started.md`
 - [google analytics](#google-analytics-c21d128884) · `google-analytics.md`
 - [google analytics](#google-analytics-e6bb37f736) · `google_analytics.md`
-- [README](#readme-9d3d56c4ff) · `html2pdf/README.md`
-- [GDPR Consent Implementation Guide](#implementation-9f74c1a0c7) · `implementation.md`
-- [integration](#integration-12f4702b8c) · `integration.md`
-- [Investigation Data Subject Requests Automation](#investigation-0eabc71487) · `investigation/investigation.md`
+- [README](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#readme-9d3d56c4ff) · `html2pdf/README.md`
+- [GDPR Consent Implementation Guide](../../../../Geo/docs/wiki/reference/raccolta-funzionalita.md#implementation-9f74c1a0c7) · `implementation.md`
+- [integration](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#integration-12f4702b8c) · `integration.md`
+- [Investigation Data Subject Requests Automation](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#investigation-0eabc71487) · `investigation/investigation.md`
 - [lang link 1](#lang-link-collegamento-alle-a3cb25c53c) · `lang-link-collegamento-alle.md`
-- [lang link](#lang-link-321cd99265) · `lang-link.md`
-- [lang link](#lang-link-26a01fd54d) · `lang_link.md`
-- [laravel 13 upgrade](#laravel-13-upgrade-9bdb8658fb) · `laravel-13-upgrade.md`
-- [launch plan](#launch-plan-022a725e18) · `launch-plan.md`
-- [links](#links-53870392a0) · `links.md`
-- [merge conflict files list](#merge-conflict-files-list-28bba57276) · `merge-conflict-files-list.md`
+- [lang link](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265) · `lang-link.md`
+- [lang link](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#lang-link-26a01fd54d) · `lang_link.md`
+- [laravel 13 upgrade](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#laravel-13-upgrade-9bdb8658fb) · `laravel-13-upgrade.md`
+- [launch plan](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#launch-plan-022a725e18) · `launch-plan.md`
+- [links](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#links-53870392a0) · `links.md`
+- [merge conflict files list](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#merge-conflict-files-list-28bba57276) · `merge-conflict-files-list.md`
 - [conflicts](#conflicts-eafa6de20a) · `merge-conflicts/conflicts.md`
 - [conflitti merge risolti](#conflitti-merge-risolti-03b362534b) · `merge-conflicts/conflitti-merge-risolti.md`
-- [merge conflicts list](#merge-conflicts-list-f2fe391da4) · `merge-conflicts-list.md`
-- [metodi duplicati analisi](#metodi-duplicati-analisi-aba23186d4) · `metodi-duplicati-analisi.md`
-- [metodi duplicati analisi](#metodi-duplicati-analisi-e3cac28e62) · `metodi_duplicati_analisi.md`
-- [metodiuplicati analisi](#metodiuplicati-analisi-4b754ac0c5) · `metodiuplicati-analisi.md`
-- [Gdpr Module Analysis](#module-analysis-987766f69c) · `module-analysis.md`
-- [navigation](#navigation-5486d0e353) · `navigation.md`
-- [Note di codice — Gdpr](#readme-b1b399617f) · `note-codice/README.md`
-- [optimization analysis](#optimization-analysis-ef2845b0e8) · `optimization-analysis.md`
-- [ottimizzazioni correzioni](#ottimizzazioni-correzioni-7ef73e62af) · `ottimizzazioni-correzioni.md`
-- [packages](#packages-e143b3a947) · `packages.md`
-- [prd](#prd-6e41214146) · `prd.md`
-- [product launch plan](#product-launch-plan-bcc5aa03ad) · `product-launch-plan.md`
-- [product requirements](#product-requirements-5109dfdff4) · `product-requirements.md`
-- [product strategy](#product-strategy-cf7b020e8f) · `product-strategy.md`
+- [merge conflicts list](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#merge-conflicts-list-f2fe391da4) · `merge-conflicts-list.md`
+- [metodi duplicati analisi](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#metodi-duplicati-analisi-aba23186d4) · `metodi-duplicati-analisi.md`
+- [metodi duplicati analisi](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#metodi-duplicati-analisi-e3cac28e62) · `metodi_duplicati_analisi.md`
+- [metodiuplicati analisi](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#metodiuplicati-analisi-4b754ac0c5) · `metodiuplicati-analisi.md`
+- [Gdpr Module Analysis](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#module-analysis-987766f69c) · `module-analysis.md`
+- [navigation](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#navigation-5486d0e353) · `navigation.md`
+- [Note di codice — Gdpr](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#readme-b1b399617f) · `note-codice/README.md`
+- [optimization analysis](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#optimization-analysis-ef2845b0e8) · `optimization-analysis.md`
+- [ottimizzazioni correzioni](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#ottimizzazioni-correzioni-7ef73e62af) · `ottimizzazioni-correzioni.md`
+- [packages](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#packages-e143b3a947) · `packages.md`
+- [prd](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#prd-6e41214146) · `prd.md`
+- [product launch plan](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#product-launch-plan-bcc5aa03ad) · `product-launch-plan.md`
+- [product requirements](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#product-requirements-5109dfdff4) · `product-requirements.md`
+- [product strategy](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#product-strategy-cf7b020e8f) · `product-strategy.md`
 - [provider fix](#provider-fix-b9964a82ea) · `provider-fix.md`
-- [readme en](#readme-en-38825943c4) · `readme-en.md`
-- [redundancy report](#redundancy-report-89e175d77a) · `redundancy-report.md`
+- [readme en](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#readme-en-38825943c4) · `readme-en.md`
+- [redundancy report](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#redundancy-report-89e175d77a) · `redundancy-report.md`
 - [register page animations](#register-page-animations-cfd6eaee67) · `register-page-animations.md`
 - [register page color system](#register-page-color-system-4c0a58b206) · `register-page-color-system.md`
 - [register page enhancements](#register-page-enhancements-2662396ce0) · `register-page-enhancements.md`
@@ -159,26 +159,7 @@ Di seguito la classifica dei metodi più frequenti (solo quelli con più di una 
 
 ## faq
 
-Fonte `faq.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "faq"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "faq"
-issues: []
-discussions: []
-module: theme
-topic: faq
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `faq.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -187,26 +168,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## file naming rules
 
-Fonte `file-naming-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file naming rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file naming rules"
-issues: []
-discussions: []
-module: theme
-topic: file-naming-rules
-canonical: ../../../Themes/docs/shared-components/file-naming-rules.md
-status: stub
-~~~
-
-</details>
+Fonte `file-naming-rules.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/file-naming-rules.md
 
@@ -216,22 +178,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/file-naming-
 ## getting started
 
 Fonte `getting-started.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "getting started"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "getting started"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GDPR Module - Getting Started
 
@@ -283,22 +229,6 @@ https://plausible.io/
 
 Fonte `google_analytics.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "google analytics"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "google analytics"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Google Analytics
 
 ---
@@ -315,22 +245,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/google-analy
 ## README
 
 Fonte `html2pdf/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Html2Pdf - Panoramica e Installazione
 
@@ -439,144 +353,21 @@ enum PdfEngineEnum
 
 Fonte `implementation.md`
 
-# GDPR Consent Implementation Guide
+Testo uguale o quasi a [GDPR Consent Implementation Guide](raccolta-conoscenza.md#implementation-guide-d3b399bbac). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
 
-## Overview
-This guide outlines the implementation of GDPR consent management in the application, following the project's architectural patterns and requirements.
+Righe presenti solo qui:
 
-## Prerequisites
 
-- Laravel 10.x
-- PHP 8.2+
-- MySQL 8.0+ or PostgreSQL 13+
+**Documentation**
 
-## Installation
-
-### 1. Install the Package
-
-```bash
-composer require maize-tech/laravel-legal-consent
-```
-
-### 2. Publish Assets
-
-```bash
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="migrations"
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="config"
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="views"
-```
-
-### 3. Run Migrations
-
-```bash
-php artisan migrate
-```
-
-## Configuration
-
-### 1. Update `config/legal-consent.php`
-
-```php
-return [
-    'models' => [
-        'user' => \Modules\User\Models\User::class,
-    ],
-    'tables' => [
-        'users' => 'users',
-    ],
-];
-```
-
-### 2. Update User Model
-
-```php
-use Maize\LegalConsent\CanConsent;
-
-class User extends Authenticatable
-{
-    use CanConsent;
-    // ...
-}
-```
-
-## Usage
-
-### 1. Middleware
-
-Add the middleware to web routes:
-
-```php
-Route::middleware(['web', 'legal.consent'])->group(function () {
-    // Protected routes
-});
-```
-
-### 2. Blade Components
-
-Use the provided Blade components:
-
-```blade
-<x-legal-consent-banner />
-```
-
-## Customization
-
-### 1. Translations
-
-Publish and modify language files:
-
-```bash
-php artisan vendor:publish --tag=lang --force
-```
-
-### 2. Views
-
-Customize views in `resources/views/vendor/legal-consent/`
-
-## Testing
-
-Run the test suite:
-
-```bash
-composer test
-```
-
-## Documentation
-
-For more details, refer to the [official documentation](https://github.com/maize-tech/laravel-legal-consent).
----
-module: theme
 topic: implementation
-canonical: ../../../Themes/docs/shared-components/implementation-guide-1.md
----
-
-See canonical documentation: ../../../Themes/docs/shared-components/implementation-guide-1.md
 
 
 <a id="integration-12f4702b8c"></a>
 
 ## integration
 
-Fonte `integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "integration"
-issues: []
-discussions: []
-module: theme
-topic: integration
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `integration.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -586,20 +377,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## Investigation Data Subject Requests Automation
 
 Fonte `investigation/investigation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: investigation
-title: "Investigation Data Subject Requests Automation"
-links: {github_issue: "#XXX"}
-status: draft
-updated: 2026-10-08
-tags: [docs, gdpr, investigation]
-qmd: "investigation: data subject requests automation gdpr"
-~~~
-
-</details>
 
 # Investigation: Data Subject Requests Automation
 
@@ -637,29 +414,13 @@ Analisi delle feature mancanti nel modulo Gdpr.
 
 Fonte `lang-link-collegamento-alle.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lang link 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lang link 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Collegamento alle Traduzioni del Modulo Gdpr
 
 Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../../../../Lang/docs).
 
 Consulta la documentazione delle traduzioni:
-- [Introduzione alle Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-d.md#structure-762facfb81)
+- [Introduzione alle Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita.md#introduction-f90b081e51)
+- [Struttura delle Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-b.md#structure-762facfb81)
 - [Gestione dei File di Lingua](../../lang/docs/module_lang.md)
 
 ## Collegamento Bidirezionale
@@ -689,26 +450,7 @@ Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in quest
 
 ## lang link
 
-Fonte `lang-link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lang link"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lang link"
-issues: []
-discussions: []
-module: theme
-topic: lang-link
-canonical: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `lang-link.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/algolia-docsearch-Modules.md
 
@@ -717,26 +459,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/algolia-docs
 
 ## lang link
 
-Fonte `lang_link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lang link"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lang link"
-issues: []
-discussions: []
-module: theme
-topic: lang_link
-canonical: ../../../Themes/docs/shared-components/.gitkeep-Modules
-status: stub
-~~~
-
-</details>
+Fonte `lang_link.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules
 
@@ -746,22 +469,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Mod
 ## laravel 13 upgrade
 
 Fonte `laravel-13-upgrade.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laravel 13 upgrade"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laravel 13 upgrade"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Upgrade Laravel 13 - Gdpr 🐄✨
 
@@ -797,22 +504,6 @@ L'aggiornamento richiede l'esecuzione di `composer go` dalla root per consolidar
 
 Fonte `launch-plan.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "launch plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "launch plan"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Product Launch Plan: Gdpr Module
 
 ## 🚀 Launch Overview
@@ -839,26 +530,7 @@ https://github.com/foothing/laravel-gdpr-consent
 
 ## merge conflict files list
 
-Fonte `merge-conflict-files-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "merge conflict files list"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merge conflict files list"
-issues: []
-discussions: []
-module: theme
-topic: merge-conflict-files-list
-canonical: ../../../Themes/docs/shared-components/merge-conflict-files-list.md
-status: stub
-~~~
-
-</details>
+Fonte `merge-conflict-files-list.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/merge-conflict-files-list.md
 
@@ -897,7 +569,7 @@ superseded_by: ../conflicts.md
 
 ## conflitti merge risolti
 
-Fonte `merge-conflicts/conflitti-merge-risolti.md`
+Fonte `merge-conflicts/conflitti-merge-risolti.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -916,133 +588,14 @@ superseded_by: ../conflitti-merge-risolti.md
 
 </details>
 
-# Risoluzione Conflitti di Merge in Modulo GDPR
-
-## Problema
-
-Durante lo sviluppo del modulo GDPR, sono stati identificati diversi file con conflitti di merge non risolti. Questi conflitti erano indicati dalla presenza di marcatori  nel codice sorgente. I conflitti non risolti impedivano la corretta esecuzione del codice e causavano errori durante l'analisi statica con PHPStan.
-
-I file principali con conflitti erano:
-- `Modules/Gdpr/app/Models/Treatment.php`
-- `Modules/Gdpr/app/Models/Profile.php`
-
-## Analisi
-
-L'analisi dei file ha rivelato molteplici conflitti di merge non risolti, principalmente riguardanti:
-
-1. Annotazioni PHPDoc dei modelli
-2. Definizione delle proprietà
-3. Documentazione delle relazioni
-
-### Tipologie di Conflitti Riscontrati
-
-#### 1. Conflitti nelle Annotazioni PHPDoc
-
-In `Treatment.php`, c'erano conflitti nelle annotazioni PHPDoc delle proprietà:
-
-```php
- * @property string $id
- * @property int                             $active
- * @property int                             $required
- * @property string $name
- * @property string $description
- * @property string|null                     $documentVersion
- * @property string|null                     $documentUrl
- * @property int                             $weight
-```
-
-#### 2. Conflitti nelle Definizioni di Proprietà
-
-In `Profile.php`, c'erano conflitti nelle definizioni delle proprietà e dei metodi:
-
-```php
- * @property int                                                                                                           $id
- * @property string|null                                                                                                   $type
- * @property string|null                                                                                                   $first_name
- * @property string|null                                                                                                   $last_name
- * @property string|null                                                                                                   $full_name
- * @property string|null                                                                                                   $email
-```
-
-## Soluzione Implementata
-
-Per risolvere i conflitti, è stato necessario:
-
-1. Analizzare attentamente entrambe le versioni del codice
-2. Mantenere la versione più completa e aggiornata delle dichiarazioni
-3. Preservare le annotazioni PHPDoc più dettagliate
-4. Rimuovere tutti i marcatori di conflitto
-
-La soluzione ha privilegiato:
-- Mantenere la documentazione più completa e aggiornata
-- Eliminare duplicazioni di proprietà
-- Mantenere la coerenza con il resto del codice
-- Garantire la compatibilità con PHPStan a livello massimo
-
-### Esempi di Correzioni Implementate
-
-#### 1. Correzione delle Annotazioni PHPDoc in Treatment.php
-
-```php
- * @property string $id
- * @property int                             $active
- * @property int                             $required
- * @property string $name
- * @property string $description
- * @property string|null                     $documentVersion
- * @property string|null                     $documentUrl
- * @property int                             $weight
- * @property \Illuminate\Support\Carbon|null $created_at
- * @property \Illuminate\Support\Carbon|null $updated_at
- * @property string|null                     $updated_by
- * @property string|null                     $created_by
- * @property \Illuminate\Support\Carbon|null $deleted_at
-```
-
-#### 2. Correzione delle Definizioni di Proprietà in Profile.php
-
-```php
- * @property int                                                                                                           $id
- * @property string|null                                                                                                   $type
- * @property string|null                                                                                                   $first_name
- * @property string|null                                                                                                   $last_name
- * @property string|null                                                                                                   $full_name
- * @property string|null                                                                                                   $email
-```
-
-## Test e Verifica
-
-Per verificare la correttezza della soluzione, sono stati creati test Pest che verificano:
-
-1. L'assenza di marcatori di conflitto nei file corretti
-2. L'istanziazione corretta delle classi
-3. L'accesso alle proprietà delle classi
+Testo uguale o quasi a [conflitti merge risolti](raccolta-funzionalita-parte-a.md#conflitti-merge-risolti-5ceb89afd9). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
 
 
 <a id="merge-conflicts-list-f2fe391da4"></a>
 
 ## merge conflicts list
 
-Fonte `merge-conflicts-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "merge conflicts list"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merge conflicts list"
-issues: []
-discussions: []
-module: theme
-topic: merge-conflicts-list
-canonical: ../../../Themes/docs/shared-components/merge-conflicts-list.md
-status: stub
-~~~
-
-</details>
+Fonte `merge-conflicts-list.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/merge-conflicts-list.md
 
@@ -1080,26 +633,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/metodi-dupli
 
 ## metodi duplicati analisi
 
-Fonte `metodi_duplicati_analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "metodi duplicati analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metodi duplicati analisi"
-issues: []
-discussions: []
-module: theme
-topic: metodi_duplicati_analisi
-canonical: ../../../Themes/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-status: stub
-~~~
-
-</details>
+Fonte `metodi_duplicati_analisi.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/METODI_DUPLICATI_ANALISI.md
 
@@ -1108,26 +642,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/METODI_DUPLI
 
 ## metodiuplicati analisi
 
-Fonte `metodiuplicati-analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "metodiuplicati analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metodiuplicati analisi"
-issues: []
-discussions: []
-module: theme
-topic: metodiuplicati-analisi
-canonical: ../../../Themes/docs/shared-components/metodi-duplicati-analisi-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `metodiuplicati-analisi.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/metodi-duplicati-analisi-Modules.md
 
@@ -1137,27 +652,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/metodi-dupli
 ## Gdpr Module Analysis
 
 Fonte `module-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: Gdpr Module Analysis
-type: concept
-tags: [gdpr, privacy, personal-data, consent]
-created: 2026-09-05
-updated: 2026-09-05
-qmd: "gdpr module-analysis scopo religione filosofia politica zen"
-module: Gdpr
-related:
-  - ./README.md
-  - ../../User/docs/README.md
-  - ../../Activity/docs/README.md
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module Analysis
 
@@ -1218,26 +712,7 @@ Il consenso dato, il consenso revocato, il dato cancellato - tutto tracciato, nu
 
 ## navigation
 
-Fonte `navigation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "navigation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "navigation"
-issues: []
-discussions: []
-module: theme
-topic: navigation
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `navigation.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1302,26 +777,7 @@ intero prima di fidarsene.
 
 ## optimization analysis
 
-Fonte `optimization-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "optimization analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "optimization analysis"
-issues: []
-discussions: []
-module: theme
-topic: optimization-analysis
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `optimization-analysis.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1330,26 +786,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## ottimizzazioni correzioni
 
-Fonte `ottimizzazioni-correzioni.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ottimizzazioni correzioni"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ottimizzazioni correzioni"
-issues: []
-discussions: []
-module: theme
-topic: ottimizzazioni-correzioni
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `ottimizzazioni-correzioni.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1358,26 +795,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## packages
 
-Fonte `packages.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "packages"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "packages"
-issues: []
-discussions: []
-module: theme
-topic: packages
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `packages.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1387,22 +805,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## prd
 
 Fonte `prd.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "prd"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "prd"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # PRD: Gdpr Module
 
@@ -1424,22 +826,6 @@ Specialized logic for Gdpr needs a dedicated, type-safe Module to ensure maintai
 ## product launch plan
 
 Fonte `product-launch-plan.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "product launch plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "product launch plan"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr - Product Launch Plan
 
@@ -1504,22 +890,6 @@ Rilasciare **Gdpr** in modo controllato, misurabile e coerente con il suo ruolo:
 ## product requirements
 
 Fonte `product-requirements.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "product requirements"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "product requirements"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Product Requirements Document (PRD)
 
@@ -1698,22 +1068,6 @@ Xot, User, Activity, Tenant
 
 Fonte `product-strategy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "product strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "product strategy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Gdpr - Product Strategy
 
 > Strategia prodotto. Modulo.
@@ -1775,22 +1129,6 @@ Portare **Gdpr** a uno stato in cui il progetto ottiene un vantaggio netto e mis
 
 Fonte `provider-fix.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "provider fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "provider fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # GdprServiceProvider fix - 2026-03-02
 
 ## Problem
@@ -1845,22 +1183,6 @@ This error blocked `composer dump-autoload` from completing successfully via its
 ## readme en
 
 Fonte `readme-en.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "readme en"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "readme en"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🔒 Gdpr — English presentation
 
@@ -1924,22 +1246,6 @@ Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filamen
 ## redundancy report
 
 Fonte `redundancy-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "redundancy report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "redundancy report"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 - Inventario [ridondanze cross-modulo](raccolta-funzionalita-parte-b.md#redundancy-report-89e175d77a)
 - Concetti [ridondanze cross-cutting](../Xot/docs/wiki/concepts/ridondanze-cross-cutting-codebase.md)
@@ -2010,22 +1316,6 @@ La duplicazione Cluster vs Standalone genera circa **14 file PHP duplicati** sol
 ## register page animations
 
 Fonte `register-page-animations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page animations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page animations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Register Page Animations System
 
@@ -2493,22 +1783,6 @@ const frame = requestAnimationFrame(() => {
 
 Fonte `register-page-color-system.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page color system"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page color system"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Register Page Color System
 
 ## Overview
@@ -2820,22 +2094,6 @@ module.exports = {
 
 Fonte `register-page-enhancements.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page enhancements"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page enhancements"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Register Page Enhancements: Super Clickbait Strategy
 
 This document outlines the enhancements made to the registration page to improve user experience, increase conversion rates, and apply "super clickbait" strategies.
@@ -2904,22 +2162,6 @@ The main registration Blade view was enhanced to incorporate social proof.
 ## register page seo
 
 Fonte `register-page-seo.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page seo"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page seo"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Register Page SEO
 

@@ -25,7 +25,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 ## consent packages research 1
 
-Fonte `consent/consent-packages-research-gdpr-legal.md`
+Fonte `consent/consent-packages-research-gdpr-legal.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -44,88 +44,7 @@ superseded_by: ../consent-packages-research-gdpr-legal.md
 
 </details>
 
-# Research: GDPR & Legal Consent Packages
-
-This document analyzes two popular Laravel consent packages, capturing technical logic and deeper philosophical considerations.
-
----
-## 1. MaizeTech Laravel Legal Consent
-
-### Overview
-- Provides flexible, database-driven legal consent management.
-- Supports multiple consent types (privacy, terms, marketing).
-- Tracks versioned consents and user acceptance.
-
-### Key Concepts & Logic
-- **Models**: `LegalConsent`, `ConsentRecord` representing templates and user agreements.
-- **Migrations**: Tables for consent templates and user logs.
-- **Middleware**: `RequireLegalConsent` ensures users accept latest version.
-- **Services**: `ConsentManager` facade to fetch active templates and record responses.
-- **Views & Stubs**: Blade templates for banners, modals.
-
-### Usage Pattern
-1. **Install & Publish**: `composer require maize-tech/laravel-legal-consent` + `artisan vendor:publish`.
-2. **Configure**: Define `LEGAL_CONSENT_TYPES`, set `consent_version` tables.
-3. **Middleware**: Protect routes until consent given.
-4. **Record**: `ConsentManager::accept('privacy');`
-5. **Events**: `ConsentAccepted` for audit and notifications.
-
-### Philosophical Alignment
-- **Transparency & Accountability**: Clear versioning and user logs.
-- **Governance & Ethics**: Enforces consent flow, minimizes legal risk.
-- **Inclusivity**: Multi-language support for user comprehension.
-
----
-
-## 2. Foothing Laravel GDPR Consent
-
-### Overview
-- Cookie banner and consent storage for GDPR compliance.
-- Lightweight, relies on config + middleware.
-
-### Key Concepts & Logic
-- **Config**: `gdpr-consent.php` for banner options and cookie groups.
-- **Middleware**: `CheckCookieConsent` injects banner and enforces opt-in.
-- **Controller & Views**: Blade component for banner UI.
-- **Cookie Storage**: JSON payload in a cookie named `gdpr_consent`.
-- **Helpers**: `hasConsent('analytics')` to conditionally load scripts.
-
-### Usage Pattern
-1. **Install**: `composer require foothing/laravel-gdpr-consent`.
-2. **Publish Config**: customize cookie categories, labels.
-3. **Add Middleware**: in `web` group for banner injection.
-4. **Blade**: `@gdprBanner()` to render consent UI.
-5. **Check**: `if (gdpr_consent()->analytics) { /* load analytics */ }
-
-### Philosophical Alignment
-- **User Autonomy**: explicit opt-in for cookie categories.
-- **Ethical Design**: minimize data collection until consent.
-- **Behavioral Insight**: clear feedback to shape trust.
-
----
-
-## Comparative Insights
-
-| Aspect                | MaizeTech Legal Consent                | Foothing GDPR Consent         |
-|-----------------------|----------------------------------------|-------------------------------|
-| Focus                 | Generic legal agreements               | Cookie and script consent     |
-| Storage               | Database (versioned)                   | Cookie (client-side)          |
-| Middleware Enforcement| Route protection                       | Banner injection              |
-| UI                    | Custom blade templates                 | Blade directive & config      |
-| Extension Points      | Events, facades, models                | Helpers, config, middleware   |
-
----
-
-## Deeper Reflections
-- **Epistemology**: codifies legal knowledge into templates and logs.
-- **Ethics & Accountability**: records decisions, creates audit trail.
-- **User Experience**: balance persuasion vs informed consent.
-- **Technical Debt**: DB vs cookie trade-offs, maintainability.
-- **Sustainability**: aligns with regulatory changes, version control.
-
----
-
-*Generated: 2025-06-06*
+Testo uguale o quasi a [consent packages research 1](#consent-packages-research-gdpr-legal-09dcba6e40). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-sicurezza.md`.
 
 
 <a id="consent-packages-research-gdpr-legal-09dcba6e40"></a>
@@ -133,22 +52,6 @@ This document analyzes two popular Laravel consent packages, capturing technical
 ## consent packages research 1
 
 Fonte `consent-packages-research-gdpr-legal.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "consent packages research 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "consent packages research 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Research: GDPR & Legal Consent Packages
 
@@ -1089,127 +992,7 @@ public function generateWithErrorHandling(array $options = []): string
 
 Fonte `implementation-guide-gdpr-consent.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "implementation guide 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "implementation guide 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# GDPR Consent Implementation Guide
-
-## Overview
-This guide outlines the implementation of GDPR consent management in the application, following the project's architectural patterns and requirements.
-
-## Prerequisites
-
-- Laravel 10.x
-- PHP 8.2+
-- MySQL 8.0+ or PostgreSQL 13+
-
-## Installation
-
-### 1. Install the Package
-
-```bash
-composer require maize-tech/laravel-legal-consent
-```
-
-### 2. Publish Assets
-
-```bash
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="migrations"
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="config"
-php artisan vendor:publish --provider="Maize\LegalConsent\LegalConsentServiceProvider" --tag="views"
-```
-
-### 3. Run Migrations
-
-```bash
-php artisan migrate
-```
-
-## Configuration
-
-### 1. Update `config/legal-consent.php`
-
-```php
-return [
-    'models' => [
-        'user' => \Modules\User\Models\User::class,
-    ],
-    'tables' => [
-        'users' => 'users',
-    ],
-];
-```
-
-### 2. Update User Model
-
-```php
-use Maize\LegalConsent\CanConsent;
-
-class User extends Authenticatable
-{
-    use CanConsent;
-    // ...
-}
-```
-
-## Usage
-
-### 1. Middleware
-
-Add the middleware to web routes:
-
-```php
-Route::middleware(['web', 'legal.consent'])->group(function () {
-    // Protected routes
-});
-```
-
-### 2. Blade Components
-
-Use the provided Blade components:
-
-```blade
-<x-legal-consent-banner />
-```
-
-## Customization
-
-### 1. Translations
-
-Publish and modify language files:
-
-```bash
-php artisan vendor:publish --tag=lang --force
-```
-
-### 2. Views
-
-Customize views in `resources/views/vendor/legal-consent/`
-
-## Testing
-
-Run the test suite:
-
-```bash
-composer test
-```
-
-## Documentation
-
-For more details, refer to the [official documentation](https://github.com/maize-tech/laravel-legal-consent).
+Testo uguale o quasi a [GDPR Consent Implementation Guide](raccolta-conoscenza.md#implementation-guide-d3b399bbac). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-sicurezza.md`.
 
 
 <a id="module-gdpr-modulo-c4d5d0f496"></a>
@@ -1217,22 +1000,6 @@ For more details, refer to the [official documentation](https://github.com/maize
 ## module gdpr 1
 
 Fonte `module-gdpr-modulo.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "module gdpr 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module gdpr 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modulo GDPR
 
@@ -1371,26 +1138,7 @@ Le modifiche vengono tracciate nel repository GitHub.
 
 ## module gdpr
 
-Fonte `module-gdpr.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "module gdpr"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module gdpr"
-issues: []
-discussions: []
-module: theme
-topic: module-gdpr
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `module-gdpr.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1400,22 +1148,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 ## ottimizzazioni gdpr
 
 Fonte `ottimizzazioni-gdpr.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ottimizzazioni gdpr"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ottimizzazioni gdpr"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Ottimizzazioni Modulo Gdpr
 
@@ -1811,7 +1543,7 @@ voce 6 e' il punto 10 dello stesso testo: una sola richiesta da inviare, non due
 ## Cosa resta da fare
 
 - Inviare la richiesta, archiviare la risposta scritta e allineare questa matrice e lo
-  stato REQ-33 in `docs/contracts/002-matrice-requisiti-gara.md`.
+  stato REQ-33 in `docs/architettura/contracts/002-matrice-requisiti-gara.md`.
 - Chiudere il residuo #76 (10%): giro browser CSP/HSTS su staging/sito reale e cookie di sessione in produzione; i test in suite sono gia' verdi.
 - Decisione DPO sulla cifratura applicativa oltre `Event` (punto sopra).
 - Aprire issue di codice solo per le voci «da fare» che la gara richiede davvero.
@@ -1822,25 +1554,6 @@ voce 6 e' il punto 10 dello stesso testo: una sola richiesta da inviare, non due
 
 ## security
 
-Fonte `security.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "security"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "security"
-issues: []
-discussions: []
-module: theme
-topic: security
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `security.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep

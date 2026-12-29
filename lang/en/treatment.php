@@ -10,7 +10,7 @@ return [
             'name' => 'GDPR',
             'description' => 'Data processing register',
         ],
-        'label' => 'Processing Register',
+        'label' => 'Processing register',
         'sort' => '76',
         'icon' => 'gdpr-treatment',
     ],

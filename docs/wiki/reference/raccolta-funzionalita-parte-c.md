@@ -1,4 +1,5 @@
 ---
+created: 2026-12-23
 title: "Gdpr · Funzionalita parte c"
 type: reference
 qmd: "Gdpr Funzionalita parte c indice delle fonti consolidate"
@@ -13,42 +14,26 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [register page typography](#register-page-typography-a83c5b523f) · `register-page-typography.md`
 - [register page wcag](#register-page-wcag-8f3fa73681) · `register-page-wcag.md`
 - [repo](#repo-3efbeeee5b) · `repo.md`
-- [rules index](#rules-index-f0aca9f681) · `rules-index.md`
-- [Module Schema](#schema-f52e28bb16) · `schema.md`
-- [second brain](#second-brain-b687e71ed3) · `second-brain.md`
-- [strategy](#strategy-1c10ef2578) · `strategy.md`
-- [structure](#structure-762facfb81) · `structure.md`
-- [Sostenibilità — responsabilità Gdpr](#sustainability-and-funding-df458da2ac) · `sustainability-and-funding.md`
-- [task consolidare documentazione](#task-consolidare-documentazione-1646e9da81) · `task-consolidare-documentazione.md`
+- [rules index](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#rules-index-f0aca9f681) · `rules-index.md`
+- [Module Schema](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#schema-f52e28bb16) · `schema.md`
+- [second brain](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#second-brain-b687e71ed3) · `second-brain.md`
+- [strategy](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#strategy-1c10ef2578) · `strategy.md`
+- [structure](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81) · `structure.md`
+- [Sostenibilità — responsabilità Gdpr](../../../../UI/docs/wiki/reference/raccolta-funzionalita-parte-a.md#sustainability-and-funding-df458da2ac) · `sustainability-and-funding.md`
+- [task consolidare documentazione](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#task-consolidare-documentazione-1646e9da81) · `task-consolidare-documentazione.md`
 - [task export dati utente](#task-export-dati-utente-715bd0da31) · `task-export-dati-utente.md`
 - [terms conditions 1](#terms-conditions-collegamenti-versioni-5dd7281e3a) · `terms-conditions-collegamenti-versioni.md`
 - [Condizioni d'uso](#terms-conditions-b5d5a1ce19) · `terms-conditions.md`
-- [translations](#translations-103e91a802) · `translations.md`
-- [user interface](#user-interface-b674bf1314) · `user-interface.md`
+- [translations](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802) · `translations.md`
+- [user interface](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#user-interface-b674bf1314) · `user-interface.md`
 - [user registration integration](#user-registration-integration-4d40dbccc0) · `user-registration-integration.md`
-- [user research](#user-research-5e269cacf7) · `user-research.md`
+- [user research](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-research-5e269cacf7) · `user-research.md`
 
 <a id="register-page-typography-a83c5b523f"></a>
 
 ## register page typography
 
 Fonte `register-page-typography.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page typography"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page typography"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Register Page Typography System
 
@@ -475,22 +460,6 @@ system-ui → -apple-system → BlinkMacSystemFont → 'Segoe UI' → Roboto →
 ## register page wcag
 
 Fonte `register-page-wcag.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "register page wcag"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "register page wcag"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Register Page WCAG Compliance
 
@@ -952,22 +921,6 @@ axe https://127.0.0.1:8000/it/auth/register --tags wcag2a,wcag2aa,wcag2.1a,wcag2
 
 Fonte `repo.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "repo"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "repo"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 https://github.com/aymanalhattami/filament-page-with-sidebar
 
 
@@ -975,26 +928,7 @@ https://github.com/aymanalhattami/filament-page-with-sidebar
 
 ## rules index
 
-Fonte `rules-index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "rules index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "rules index"
-issues: []
-discussions: []
-module: theme
-topic: rules-index
-canonical: ../../../Themes/docs/shared-components/rules-index.md
-status: stub
-~~~
-
-</details>
+Fonte `rules-index.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/rules-index.md
 
@@ -1004,23 +938,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/rules-index.
 ## Module Schema
 
 Fonte `schema.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-updated: 2026-09-26
-qmd: "schema"
-issues: []
-discussions: []
-title: "Module Schema"
-module: "Gdpr"
-created: "2026-04-15T08:28:42Z"
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module Schema
 
@@ -1099,26 +1016,7 @@ confidence: high|medium|low
 
 ## second brain
 
-Fonte `second-brain.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "second brain"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "second brain"
-issues: []
-discussions: []
-module: theme
-topic: second-brain
-canonical: ../../../Themes/docs/shared-components/second-brain.md
-status: stub
-~~~
-
-</details>
+Fonte `second-brain.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/second-brain.md
 
@@ -1128,22 +1026,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/second-brain
 ## strategy
 
 Fonte `strategy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "strategy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Product Strategy: Gdpr Module
 
@@ -1159,22 +1041,6 @@ Agnostic, modular, and type-safe implementation of Gdpr logic.
 ## structure
 
 Fonte `structure.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modulo Gdpr
 
@@ -1440,7 +1306,7 @@ docs/PHPStan
 docs/packages
 docs/performance
 docs/phpstan
-docs/roadmap
+docs/bmad/roadmap
 lang
 lang/en
 lang/it
@@ -1601,22 +1467,6 @@ Scelta del modello economico, design footer, CMS content, diritti logo.
 
 Fonte `task-consolidare-documentazione.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "task consolidare documentazione"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "task consolidare documentazione"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Task: Consolidare Documentazione - Gdpr
 
 **Modulo**: Gdpr
@@ -1634,23 +1484,7 @@ status: draft
 
 ## task export dati utente
 
-Fonte `task-export-dati-utente.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "task export dati utente"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "task export dati utente"
-issues: []
-discussions: []
-status: stale
-~~~
-
-</details>
+Fonte `task-export-dati-utente.md` · stato stale
 
 > Nota 2026-10-14 (docs-audit): Segna come fatti (50%) 'Action base per export dati' e 'Integrazione Spatie personal-data-export'; in Modules/Gdpr/app non esiste alcuna Action di export ne' l'uso del pacchetto (verificato 2026-10-14). Vedi DCP-140. Contenuto non riscritto, verificare prima di usarlo.
 
@@ -1683,22 +1517,6 @@ status: stale
 
 Fonte `terms-conditions-collegamenti-versioni.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "terms conditions 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "terms conditions 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 https://julienboyer.re/en/posts/how-to-add-terms-and-conditions-checkbox-on-filament-registration-page
 
 https://julienboyer.re/en/posts/how-to-generate-terms-and-conditions-pdf-and-send-it-to-user-after-consent
@@ -1715,25 +1533,6 @@ https://julienboyer.re/plugins/filament-terms-guard/readme
 ## Condizioni d'uso
 
 Fonte `terms-conditions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Condizioni d'uso"
-type: note
-tags: [documentation, legal, terms, registration]
-created: 2026-09-26
-updated: 2026-10-14
-qmd: "condizioni d'uso termini e condizioni terms.md terms.index legal-document registrazione gate LEG-04"
-issues: []
-discussions: []
-status: draft
-related:
-  - ./register-widget.md
-  - ./stories/dcp-178-registrazione-e-disiscrizione-a-norma.story.md
-~~~
-
-</details>
 
 # Condizioni d'uso
 
@@ -1756,22 +1555,6 @@ Titolare, oggetto del servizio, regole di uso e contenuti inviati (cfr. note leg
 ## translations
 
 Fonte `translations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "translations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "translations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Traduzioni del Modulo Gdpr
 
@@ -1851,26 +1634,7 @@ return [
 
 ## user interface
 
-Fonte `user-interface.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "user interface"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "user interface"
-issues: []
-discussions: []
-module: theme
-topic: user-interface
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `user-interface.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -1879,23 +1643,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 ## user registration integration
 
-Fonte `user-registration-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "user registration integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "user registration integration"
-issues: []
-discussions: []
-status: stale
-~~~
-
-</details>
+Fonte `user-registration-integration.md` · stato stale
 
 > Nota 2026-10-14 (docs-audit): Descrive il RegisterWidget di Modules/User che dispatcha UserRegistered e un GdprRegistrationListener registrato in User; nel codice la registrazione e' gestita da Modules/Gdpr/app/Filament/Widgets/Auth/RegisterWidget.php, che chiama direttamente le Actions; nessun codice dispatcha UserRegistered e GdprRegistrationListener non esiste (verificato 2026-10-14). Contenuto non riscritto, verificare prima di usarlo.
 
@@ -2489,22 +2237,6 @@ test('user registration saves gdpr consents', function () {
 ## user research
 
 Fonte `user-research.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "user research"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "user research"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # User Research: Gdpr Module
 

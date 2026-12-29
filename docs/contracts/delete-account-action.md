@@ -13,7 +13,7 @@ related:
 
 # DeleteAccountAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Account/DeleteAccountAction.php`. Perché disattiva invece di cancellare:
 [ADR cancellazione dell'account](../adr/0001-account-deletion-deactivates-and-keeps-proof.md).
 

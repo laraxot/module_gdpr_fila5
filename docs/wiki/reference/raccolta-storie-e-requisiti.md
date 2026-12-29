@@ -1,4 +1,5 @@
 ---
+created: 2026-12-23
 title: "Gdpr · Storie e requisiti"
 type: reference
 qmd: "Gdpr Storie e requisiti indice delle fonti consolidate"
@@ -12,37 +13,37 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 - [PRODUCT ROADMAP](#product-roadmap-fbc086303a) · `PRODUCT_ROADMAP.md`
 - [SPRINT PLANNING](#sprint-planning-cdbcc9006c) · `SPRINT_PLANNING.md`
-- [Project context — Gdpr](#project-context-ea3f0ed968) · `bmad/project-context.md`
-- [BMAD Brainstorming — Gdpr](#bmad-brainstorming-e796c49dcf) · `bmad-brainstorming.md`
+- [Project context — Gdpr](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#project-context-ea3f0ed968) · `bmad/project-context.md`
+- [BMAD Brainstorming — Gdpr](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#bmad-brainstorming-e796c49dcf) · `bmad-brainstorming.md`
 - [BMAD Planning — Gdpr](#bmad-planning-225477bf64) · `bmad-planning.md`
-- [Gdpr Module — BMAD Stories & Remaining Work](#bmad-remaining-work-1595bb0913) · `bmad-remaining-work.md`
-- [Gdpr — completion backlog](#completion-backlog-ccc3d56ca6) · `completion-backlog.md`
+- [Gdpr Module — BMAD Stories & Remaining Work](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#bmad-remaining-work-1595bb0913) · `bmad-remaining-work.md`
+- [Gdpr — completion backlog](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#completion-backlog-ccc3d56ca6) · `completion-backlog.md`
 - [log attivita](#log-attivita-e7df5052c8) · `development/roadmap/log-attivita.md`
-- [Overflow history (ceiling 100)](#overflow-history-551bb2d4b6) · `digests/overflow-history.md`
+- [Overflow history (ceiling 100)](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#overflow-history-551bb2d4b6) · `digests/overflow-history.md`
 - [gdpr compliance roadmap](#gdpr-compliance-roadmap-2b31e54baf) · `gdpr-compliance-roadmap.md`
 - [phpstan merge conflicts roadmap](#phpstan-merge-conflicts-roadmap-97917fe895) · `phpstan-merge-conflicts-roadmap.md`
 - [phpstan phpdoc migration errors roadmap](#phpstan-phpdoc-migration-errors-roadmap-401af65451) · `phpstan-phpdoc-migration-errors-roadmap.md`
-- [phpstan roadmap](#phpstan-roadmap-e804b07b50) · `phpstan-roadmap.md`
-- [product roadmap](#product-roadmap-9f2205f37a) · `product-roadmap.md`
+- [phpstan roadmap](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#phpstan-roadmap-e804b07b50) · `phpstan-roadmap.md`
+- [product roadmap](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#product-roadmap-9f2205f37a) · `product-roadmap.md`
 - [q4 roadmap](#q4-roadmap-5d4c8f8f21) · `roadmap/-q4-roadmap.md`
-- [00 Index](#00-index-a264386d1e) · `roadmap/00-index.md`
-- [00 overview](#00-overview-dcc3613ee3) · `roadmap/00-overview.md`
-- [01 current state](#01-current-state-811aadb00c) · `roadmap/01-current-state.md`
-- [01 now](#01-now-dee90f209c) · `roadmap/01-now.md`
-- [02 goals](#02-goals-7e5101f2fd) · `roadmap/02-goals.md`
-- [02 next](#02-next-634f0127ec) · `roadmap/02-next.md`
-- [03 later](#03-later-7b00a20828) · `roadmap/03-later.md`
-- [03 workstreams](#03-workstreams-054ff2df00) · `roadmap/03-workstreams.md`
-- [04 milestones](#04-milestones-43de9a6aa3) · `roadmap/04-milestones.md`
-- [04 risks](#04-risks-c98ea1e40c) · `roadmap/04-risks.md`
-- [README](#readme-c274e4859c) · `roadmap/README.md`
-- [index](#index-acff0ed550) · `roadmap/index.md`
+- [00 Index](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti.md#00-index-a264386d1e) · `roadmap/00-index.md`
+- [00 overview](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti.md#00-overview-dcc3613ee3) · `roadmap/00-overview.md`
+- [01 current state](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#01-current-state-811aadb00c) · `roadmap/01-current-state.md`
+- [01 now](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti.md#01-now-dee90f209c) · `roadmap/01-now.md`
+- [02 goals](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#02-goals-7e5101f2fd) · `roadmap/02-goals.md`
+- [02 next](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#02-next-634f0127ec) · `roadmap/02-next.md`
+- [03 later](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#03-later-7b00a20828) · `roadmap/03-later.md`
+- [03 workstreams](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#03-workstreams-054ff2df00) · `roadmap/03-workstreams.md`
+- [04 milestones](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#04-milestones-43de9a6aa3) · `roadmap/04-milestones.md`
+- [04 risks](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#04-risks-c98ea1e40c) · `roadmap/04-risks.md`
+- [README](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#readme-c274e4859c) · `roadmap/README.md`
+- [index](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#index-acff0ed550) · `roadmap/index.md`
 - [GDPR Module Roadmap (2025 Q4)](#roadmap-gdpr-module-q4-b3c1660f59) · `roadmap/roadmap-gdpr-module-q4.md`
 - [2025 q4 roadmap](#roadmap-gdpr-module-0f0eb871c8) · `roadmap/roadmap-gdpr-module.md`
-- [roadmap](#roadmap-51abe96bc4) · `roadmap.md`
-- [sprint planning meeting](#sprint-planning-meeting-44941cb7d2) · `sprint-planning-meeting.md`
-- [sprint planning](#sprint-planning-cea677b2e9) · `sprint-planning.md`
-- [bmad method](#bmad-method-58f06866a8) · `wiki/bmad-method.md`
+- [roadmap](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) · `roadmap.md`
+- [sprint planning meeting](../../../../Activity/docs/wiki/reference/raccolta-storie-e-requisiti.md#sprint-planning-meeting-44941cb7d2) · `sprint-planning-meeting.md`
+- [sprint planning](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#sprint-planning-cea677b2e9) · `sprint-planning.md`
+- [bmad method](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#bmad-method-58f06866a8) · `wiki/bmad-method.md`
 
 <a id="product-roadmap-fbc086303a"></a>
 
@@ -2083,7 +2084,7 @@ superseded_by: milestones.md
 
 ## M1 Documentation Baseline
 
-- `roadmap.md` allineato e `docs/roadmap/` completo.
+- `roadmap.md` allineato e `docs/bmad/roadmap/` completo.
 - Link relativi verificati.
 
 ## M2 Operational Readiness

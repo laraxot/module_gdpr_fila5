@@ -17,7 +17,6 @@ use Modules\Gdpr\Actions\Validation\ValidateUserDataAction;
 use Modules\User\Actions\Activity\LogRegistrationAction;
 use Modules\User\Actions\Auth\IsPublicRegistrationEnabledAction;
 use Modules\User\Actions\User\CreateUserAction;
-use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Modules\Xot\Filament\Widgets\XotBaseWidget;
 
 /**
@@ -149,7 +148,7 @@ class RegisterWidget extends XotBaseWidget
         $validatedData = app(ValidateUserDataAction::class)->execute($formData);
         // `name` e' il nome mostrato in testata, nei commenti e nelle email: senza, la testata mostrava l'indirizzo email.
         $validatedData['name'] = trim($this->first_name.' '.$this->last_name);
-        $this->logRegistrationAttempt($formData);
+        $this->logRegistrationAttempt();
 
         $user = DB::connection('user')->transaction(function () use ($validatedData) {
             $user = app(CreateUserAction::class)->execute($validatedData);
@@ -165,16 +164,12 @@ class RegisterWidget extends XotBaseWidget
     }
 
     /**
-     * @param  array<string, mixed>  $formData
+     * Solo le scelte sui consensi (#1344): l'impronta SHA-256 dell'email si ricava provando gli indirizzi, e IP e user
+     * agent sono gia' conservati col consenso, dove servono a dimostrarlo.
      */
-    protected function logRegistrationAttempt(array $formData): void
+    protected function logRegistrationAttempt(): void
     {
-        $email = app(SafeStringCastAction::class)->execute($formData['email']);
-
         Log::debug('Registration attempt', [
-            'email_hash' => hash('sha256', $email),
-            'ip' => request()->ip(),
-            'user_agent' => request()->userAgent(),
             'gdpr_consents' => app(CollectGdprConsentsAction::class)->execute($this->privacy_accepted, $this->terms_accepted, $this->marketing_consent),
         ]);
     }

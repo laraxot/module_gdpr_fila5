@@ -13,11 +13,21 @@ return [
         'updated_at' => [
             'label' => 'Updated on',
         ],
+        'subject_id' => ['label' => 'Data subject ID'],
     ],
     'actions' => [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'No consents',
+        'empty_description' => 'There are no consents to show: create the first consent or clear the active filters.',
+    ],
+    'filters' => [
+        'treatment' => [
+            'label' => 'Treatment',
         ],
     ],
 ];

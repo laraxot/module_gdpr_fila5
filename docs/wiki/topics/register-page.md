@@ -1,4 +1,6 @@
 ---
+created: 2026-11-30
+updated: 2026-12-28
 title: "Topic register-page"
 type: digest
 status: active

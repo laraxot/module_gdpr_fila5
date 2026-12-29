@@ -1,4 +1,5 @@
 ---
+created: 2026-12-14
 document_type: story
 updated: 2026-12-16
 title: "Issue #112 — Evidenze di sicurezza per l'offerta (REQ-33)"
@@ -50,7 +51,7 @@ domande al fornitore: #105; dipendenze #76 (header), #79/#74 (hosting).
 ## Verifica
 
 - Integrazione centrale: inviare la richiesta al fornitore, allegare la risposta scritta
-  alla matrice e aggiornare lo stato REQ-33 in `docs/contracts/002-matrice-requisiti-gara.md`.
+  alla matrice e aggiornare lo stato REQ-33 in `docs/architettura/contracts/002-matrice-requisiti-gara.md`.
 - Completamento quando: risposte del fornitore archiviate, tabella allineata alle
   dichiarazioni effettive in offerta, verifica browser CSP/HSTS chiusa con #76.
 
@@ -67,6 +68,6 @@ domande al fornitore: #105; dipendenze #76 (header), #79/#74 (hosting).
 - Archivio backup: cifrato solo se `BACKUP_ARCHIVE_PASSWORD` e' impostata nell'ambiente
   vivo (`config/backup.php:103-105`); dal repo non e' verificabile.
 - Richiesta al fornitore: una sola email pronta in
-  `Modules/Quaeris/docs/gara/richieste-scritte-hosting-e-github.md` (punti 6-10 per
+  `Modules/Quaeris/docs/wiki/argomenti/gara-sicurezza-e-privacy.md#richieste-scritte-hosting-e-github-e42e9a83c7` (punti 6-10 per
   #112). Invio, risposta scritta e decisione DPO restano esterni: issue non chiudibile
   dal repository.

@@ -33,14 +33,14 @@ Il modulo Gdpr (registrazione, consensi, cookie) è condiviso da tutti i progett
 
 | Difetto | Effetto | Correzione |
 |---|---|---|
-| `consents` senza `revoked_at`, `revoked_ip_address`, `metadata` | `RevokeGdprConsentsAction`, `HasGdpr::revokeConsent()` e quindi **la cancellazione dell'account** (`DeleteAccountAction`) fallivano con "Unknown column 'revoked_at'" | Migrazione forward-only `2026_11_18_000002_update_consents_table`; fillable e cast (`metadata` array, `accepted_at`/`revoked_at` datetime) sul modello |
+| `consents` senza `revoked_at`, `revoked_ip_address`, `metadata` | `RevokeGdprConsentsAction`, `HasGdpr::revokeConsent()` e quindi **la cancellazione dell'account** (`DeleteAccountAction`) fallivano con "Unknown column 'revoked_at'" | Migrazione forward-only `2026_12_24_140000_create_consents_table`; fillable e cast (`metadata` array, `accepted_at`/`revoked_at` datetime) sul modello |
 | `ConsentFactory` scriveva `subject_type`, `consent_type`, `accepted` | Colonne inesistenti: ogni test con la factory falliva | Factory sulle colonne vere (`user_id`, `user_type` da XotData, `type`, `accepted_at`) |
 | `Event`: IP cifrato in una colonna `string(191)` | Il testo cifrato supera i 191 caratteri: MySQL lo troncava e non era più decifrabile | Migrazione `2026_11_18_000003_update_gdpr_events_table` (`ip` → `text`) |
 | `Event`: solo mutator `Crypt::encrypt`, nessun accessor; `ip` non fillable | In lettura arrivava il testo cifrato; l'IP non veniva mai salvato | Cast `encrypted` per `ip` e `payload` (cifrati nel database, in chiaro sul modello); `ip` fillable |
 | Traduzioni `cookie-consent` del modulo sovrascritte dal pacchetto | Il pacchetto registra il namespace dopo il modulo: nell'inventario cookie la durata usciva come `cookie-consent::texts.duration_days` | `GdprServiceProvider::registerCookieConsentTranslations()`: a app avviata carica i testi del pacchetto e sovrappone quelli del modulo, lingua per lingua |
 | Chiavi del banner del pacchetto mancanti in italiano e tedesco | Titolo e pulsanti del banner come chiavi grezze (il pacchetto non ha `it` né `de`) | Aggiunte in `lang/cookie-consent/{it,de}/texts.php` |
 | `gdpr::register.consents.privacy_checkbox_html` mancante in italiano | Chiave grezza | Aggiunta (con `terms_checkbox_html`) |
-| Migrazioni doppie di `consents` (000001, 000002) e `treatments` (000001) | Due owner per la stessa tabella (regola "una sola migrazione di creazione") | Rinominate `.bak`; restano canoniche `2024_01_01_000005_create_consents_table` e `2024_01_01_000002_create_treatments_table` |
+| Migrazioni doppie di `consents` (000001, 000002) e `treatments` (000001) | Due owner per la stessa tabella (regola "una sola migrazione di creazione") | Rinominate `.bak`; restano canoniche `2026_12_24_140000_create_consents_table` (era `2024_01_01_000005`, #1312) e `2024_01_01_000002_create_treatments_table` |
 
 Su Predict il banner cookie è spento (`cookie_banner_on => false`) e la pagina `/it/cookies` è statica, quindi gli
 ultimi tre difetti si vedevano solo negli altri progetti. La revoca dei consensi e la cancellazione dell'account

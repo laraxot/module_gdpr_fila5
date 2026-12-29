@@ -38,7 +38,9 @@ function gdprScopeWithVisibleIds(?array $visibleIds): ScopeGdprRecordsToViewerAc
         /**
          * @param  list<string>|null  $visibleIds
          */
-        public function __construct(private readonly ?array $visibleIds) {}
+        public function __construct(private readonly ?array $visibleIds)
+        {
+        }
 
         /**
          * @return list<string>|null

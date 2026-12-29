@@ -6,7 +6,8 @@ return [
     'name' => 'Gdpr',
     'description' => 'Modulo per il Gdpr',
     // 'icon' => 'heroicon-o-clock',
-    'icon' => 'gdpr-icon',
+    'icon' => 'heroicon-o-shield-check', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 150,
     'navigation' => [
         'enabled' => true,
         'sort' => 20,

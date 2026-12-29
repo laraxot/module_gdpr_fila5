@@ -19,7 +19,7 @@ return [
             ],
         ],
         'subject_id' => [
-            'label' => 'Soggetto',
+            'label' => 'ID interessato',
         ],
         'accepted_at' => [
             'label' => 'Accettato il',
@@ -32,7 +32,7 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'create' => [
             'label' => 'create',
@@ -41,10 +41,19 @@ return [
             'label' => 'layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun consenso',
+        'empty_description' => 'Non ci sono consensi da mostrare: crea il primo consenso o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'treatment' => [
+            'label' => 'Trattamento',
         ],
     ],
 ];

@@ -10,25 +10,25 @@ updated: 2026-12-23
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [best practices](#best-practices-85c42c903f) · `best-practices.md`
-- [confidence guidelines](#confidence-guidelines-610b14ddfd) · `confidence-guidelines.md`
-- [confidence guidelines](#confidence-guidelines-84640a1bd6) · `confidence_guidelines.md`
-- [Decision Log — Gdpr](#decision-log-bb8b5a454e) · `decision-log.md`
-- [folio volt best practices](#folio-volt-best-practices-c484da2994) · `folio-volt-best-practices.md`
-- [guida migrazione step by step](#guida-migrazione-step-by-step-43b16640f8) · `guida-migrazione-step-by-step.md`
+- [best practices](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#best-practices-85c42c903f) · `best-practices.md`
+- [confidence guidelines](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#confidence-guidelines-610b14ddfd) · `confidence-guidelines.md`
+- [confidence guidelines](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#confidence-guidelines-84640a1bd6) · `confidence_guidelines.md`
+- [Decision Log — Gdpr](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#decision-log-bb8b5a454e) · `decision-log.md`
+- [folio volt best practices](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#folio-volt-best-practices-c484da2994) · `folio-volt-best-practices.md`
+- [guida migrazione step by step](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#guida-migrazione-step-by-step-43b16640f8) · `guida-migrazione-step-by-step.md`
 - [GDPR Consent Implementation Guide](#implementation-guide-d3b399bbac) · `implementation-guide.md`
 - [implementation guide](#implementation-guide-a613c39493) · `implementation_guide.md`
 - [multi language translation guidelines](#multi-language-translation-guidelines-94e5759b4a) · `multi-language-translation-guidelines.md`
 - [GDPR Module Philosophy](#philosophy-religion-cbc0b11f52) · `philosophy-religion.md`
-- [philosophy](#philosophy-7b0270b522) · `philosophy.md`
-- [concept](#concept-edb7cbf03a) · `wiki/_templates/concept.md`
-- [entity](#entity-922e32c903) · `wiki/_templates/entity.md`
-- [source](#source-5f481e8442) · `wiki/_templates/source.md`
+- [philosophy](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#philosophy-7b0270b522) · `philosophy.md`
+- [concept](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#concept-edb7cbf03a) · `wiki/_templates/concept.md`
+- [entity](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#entity-922e32c903) · `wiki/_templates/entity.md`
+- [source](../../../../Activity/docs/wiki/reference/raccolta-conoscenza-parte-a.md#source-5f481e8442) · `wiki/_templates/source.md`
 - [index](#index-a9e785de64) · `wiki/commands/index.md`
 - [context overflow prevention](#context-overflow-prevention-4338d12e44) · `wiki/concepts/context-overflow-prevention.md`
 - [Index](#index-8b9cfb3d76) · `wiki/concepts/index.md`
-- [index](#index-ea9abe25cb) · `wiki/memories/index.md`
-- [index](#index-fb08723a83) · `wiki/rules/index.md`
+- [index](../../../../Lang/docs/wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#index-ea9abe25cb) · `wiki/memories/index.md`
+- [index](../../../../Lang/docs/wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#index-fb08723a83) · `wiki/rules/index.md`
 - [index](#index-2816e1273d) · `wiki/skills/index.md`
 - [Topic algolia-docsearch](#algolia-docsearch-2e10ad9a78) · `wiki/topics/algolia-docsearch.md`
 
@@ -37,22 +37,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## best practices
 
 Fonte `best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GDPR Best Practices
 
@@ -170,22 +154,6 @@ public function test_user_can_withdraw_consent()
 
 Fonte `confidence-guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "confidence guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "confidence guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Massimizzare il livello di confidenza
 
 1. **Test automatizzati**: copertura >90%, includi test unitari, integrazione, e fine‑to‑end.
@@ -201,7 +169,7 @@ status: draft
 
 ## confidence guidelines
 
-Fonte `confidence_guidelines.md`
+Fonte `confidence_guidelines.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -220,15 +188,7 @@ superseded_by: confidence-guidelines.md
 
 </details>
 
-# Massimizzare il livello di confidenza
-
-1. **Test automatizzati**: copertura >90%, includi test unitari, integrazione, e fine‑to‑end.
-2. **CI/CD**: esegui tutti i test su ogni commit, blocca merge se falliscono.
-3. **Analisi statica**: PHPStan, Psalm e Laravel Pint al livello massimo.
-4. **Revisione del codice**: code‑review obbligatoria con checklist di qualità.
-5. **Monitoraggio in produzione**: New Relic / Sentry per errori e performance.
-6. **Documentazione**: mantieni aggiornati doc e changelog.
-7. **Rollback rapido**: feature flags e versioni per tornare indietro.
+Testo uguale o quasi a [confidence guidelines](#confidence-guidelines-610b14ddfd). Originale: `git show f6c6bfbc93:laravel/Modules/Gdpr/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="decision-log-bb8b5a454e"></a>
@@ -286,26 +246,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/folio-volt-b
 
 ## guida migrazione step by step
 
-Fonte `guida-migrazione-step-by-step.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guida migrazione step by step"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guida migrazione step by step"
-issues: []
-discussions: []
-module: theme
-topic: guida-migrazione-step-by-step
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-status: stub
-~~~
-
-</details>
+Fonte `guida-migrazione-step-by-step.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -464,22 +405,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/implementati
 ## multi language translation guidelines
 
 Fonte `multi-language-translation-guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "multi language translation guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "multi language translation guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Multi-Language Translation Guidelines for Laravel Pizza
 
@@ -885,24 +810,6 @@ php artisan trans:missing
 ## GDPR Module Philosophy
 
 Fonte `philosophy-religion.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-title: "GDPR Module Philosophy"
-description: "Core principles, architecture, and compliance philosophy of the FixCity GDPR module"
-type: philosophy
-domain: gdpr
-tags: [gdpr, privacy, compliance, consent, philosophy]
-created: 2026-09-06
-updated: 2026-09-06
-status: draft
-~~~
-
-</details>
 
 # GDPR Module Philosophy
 
@@ -1718,22 +1625,6 @@ That is the philosophy.
 
 Fonte `philosophy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Gdpr Module: Privacy & Compliance
 
 > **Data Protection & Cookie Consent** — GDPR, CCPA, consent tracking, data export/deletion.
@@ -1832,26 +1723,7 @@ Fire analytics/tracking only if granted
 
 ## concept
 
-Fonte `wiki/_templates/concept.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "concept"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "concept"
-issues: []
-discussions: []
-module: theme
-topic: concept
-canonical: ../../../../../Themes/docs/shared-components/concept.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/concept.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/concept.md
 
@@ -1860,26 +1732,7 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/concep
 
 ## entity
 
-Fonte `wiki/_templates/entity.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "entity"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "entity"
-issues: []
-discussions: []
-module: theme
-topic: entity
-canonical: ../../../../../Themes/docs/shared-components/entity-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/entity.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/entity-Modules.md
 
@@ -1888,26 +1741,7 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/entity
 
 ## source
 
-Fonte `wiki/_templates/source.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "source"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "source"
-issues: []
-discussions: []
-module: theme
-topic: source
-canonical: ../../../../../Themes/docs/shared-components/source.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/source.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/source.md
 
@@ -1917,21 +1751,6 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/source
 ## index
 
 Fonte `wiki/commands/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-~~~
-
-</details>
 
 # Gdpr Module - commands Index
 
@@ -1966,22 +1785,6 @@ discussions: []
 
 Fonte `wiki/concepts/context-overflow-prevention.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "context overflow prevention"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "context overflow prevention"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ## Context Overflow Prevention
 
 context-mode MCP v1.0.121 comprime il 98% del contesto automaticamente.
@@ -2001,21 +1804,6 @@ context-mode MCP v1.0.121 comprime il 98% del contesto automaticamente.
 
 Fonte `wiki/concepts/index.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "Index"
-issues: []
-discussions: []
-title: "Index"
-type: index
-tags: [concepts, Gdpr]
-created: 2026-05-11
-updated: 2026-05-11
-~~~
-
-</details>
-
 # concepts Index — Gdpr
 
 Concetti specifici del modulo Gdpr. Carica on-demand via `qmd search` o consulta il [trigger map root](/docs/wiki/rules/00-TRIGGER_MAP.md).
@@ -2026,22 +1814,6 @@ Concetti specifici del modulo Gdpr. Carica on-demand via `qmd search` o consulta
 ## index
 
 Fonte `wiki/memories/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module - memories Index
 
@@ -2065,22 +1837,6 @@ qmd search "Gdpr memories" --limit 5
 
 Fonte `wiki/rules/index.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Gdpr Module - rules Index
 
 ## Purpose
@@ -2102,22 +1858,6 @@ qmd search "Gdpr rules" --limit 5
 ## index
 
 Fonte `wiki/skills/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gdpr Module - skills Index
 

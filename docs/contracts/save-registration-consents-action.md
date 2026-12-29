@@ -14,7 +14,7 @@ related:
 
 # SaveRegistrationConsentsAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Consent/SaveRegistrationConsentsAction.php`. Chiamante: il listener `Listeners/SaveGdprConsents` (evento
 `Modules\User\Events\UserRegistered`).
 

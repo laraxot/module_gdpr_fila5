@@ -71,4 +71,4 @@ Il modulo User e' owner della decisione `IsPublicRegistrationEnabledAction` (`au
 
 Quaeris imposta `registration_enabled => false` nella configurazione radice per VIV-NT-A06-01 (REQ-01); la creazione autorizzata da parte del fornitore/amministratore e la decisione SSO restano indipendenti. La semantica condivisa esplicita `true` o assente/null rimane compatibile. Le fixture dedicate alla registrazione aperta la abilitano esplicitamente, mai nell'intero TestCase. La prova di regressione in `tests/Feature/RegisterPageTest.php` carica il form con switch aperto, chiude lo switch e controlla HTTP 404 e assenza dell'utente sintetico. La verifica runtime e' ancora da eseguire.
 
-Vedi [checkpoint di verifica](../../../../docs/stories/phpstan-toolchain-verification.story.md#registrazione-pubblica-viv-nt-a06-01).
+Vedi [checkpoint di verifica](../../../../docs/progetto/stories/phpstan-toolchain-verification.story.md#registrazione-pubblica-viv-nt-a06-01).

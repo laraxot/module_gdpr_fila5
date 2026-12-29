@@ -14,7 +14,7 @@ related:
 
 # UpdateGdprConsentsAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/UpdateGdprConsentsAction.php`. Cambiare idea sul consenso (dal profilo) **aggiunge** righe: perché è nell'
 [ADR prova del consenso](../adr/0002-consent-proof-is-append-only.md).
 

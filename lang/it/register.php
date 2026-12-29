@@ -54,7 +54,7 @@ return [
             'description' => '',
         ],
         'password_confirmation' => [
-            'label' => 'Conferma Password',
+            'label' => 'Conferma password',
             'placeholder' => '••••••••••••',
             'helper_text' => 'Ripeti la password per confermare',
             'tooltip' => '',
@@ -75,6 +75,8 @@ return [
         'privacy_policy_label' => 'Ho letto e accetto l\'Informativa Privacy',
         'privacy_policy_hint' => 'Ai sensi degli artt. 13 e 14 GDPR',
         'privacy_policy_required' => 'Devi accettare la privacy policy',
+        'privacy_checkbox_html' => 'Ho letto l\'<a href=":privacy_url" target="_blank" class="text-primary-600 dark:text-primary-400 underline font-semibold hover:text-primary-700">informativa sulla privacy</a>',
+        'terms_checkbox_html' => 'Accetto i <a href=":terms_url" target="_blank" class="text-primary-600 dark:text-primary-400 underline font-semibold hover:text-primary-700">termini e condizioni</a>',
         'terms_label' => 'Ho letto e accetto i Termini e Condizioni',
         'privacy_policy_link' => 'Leggi l\'informativa privacy',
         'terms_link' => 'Leggi le condizioni d\'uso',
@@ -104,7 +106,7 @@ return [
     'error' => 'Errore di registrazione',
     'error_message' => 'Si è verificato un errore durante la registrazione. Riprova più tardi; se il problema persiste, contatta l\'assistenza.',
     'label' => 'Register',
-    'plural_label' => 'Register (Plurale)',
+    'plural_label' => 'Register',
     'navigation' => [
         'name' => 'Register',
         'plural' => 'Register',

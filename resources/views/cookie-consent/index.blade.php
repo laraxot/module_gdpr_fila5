@@ -23,7 +23,11 @@
     $inventory = app(GetCookieInventoryAction::class)->execute();
     $withConsent = $inventory->requiresConsent();
     $settings = GdprConfigData::make();
-    $policyUrl = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::localizeURL($settings->policy_path);
+    // La pagina puo' essere in una lingua senza percorso proprio (disiscrizione in tedesco, #632): il link usa allora quella predefinita,
+    // altrimenti localizeURL solleva UnsupportedLocaleException e la barra fa fallire tutta la pagina.
+    $localization = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getFacadeRoot();
+    $policyLocale = $localization->checkLocaleInSupportedLocales(app()->getLocale()) ? app()->getLocale() : $localization->getDefaultLocale();
+    $policyUrl = $localization->localizeURL($settings->policy_path, $policyLocale);
     $t = static fn (string $key): string => (string) trans('cookie-consent::texts.'.$key);
     $categories = [
         ['id' => 'analytics', 'case' => CookieCategory::Analytics, 'label' => 'setting_analytics', 'text' => 'setting_analytics_text'],
@@ -42,8 +46,8 @@
     @media print { .gdpr-cookiebar { display: none; } }
     /* In flusso (data-layout="flow", deciso da place() nello script): la barra sta in cima alla pagina e scorre via, senza coprire nulla.
        Succede quando la barra fissa coprirebbe un controllo del primo schermo e sui viewport bassi (400% di zoom, 320x256: alta 255 px
-       riempiva lo schermo). Un tema con header fisso la sposta sotto l'header con `margin-top`. */
-    .gdpr-cookiebar[data-layout="flow"] { position: static; border-top-width: 0; border-bottom: 3px solid var(--bs-primary, #0057ad); box-shadow: none; padding-bottom: var(--gdpr-pad-y); }
+       riempiva lo schermo). `z-index: auto`: figlia di un body flex, lo z-index varrebbe anche da statica e coprirebbe lo skip link. Un tema con header fisso la sposta sotto l'header con `margin-top`. */
+    .gdpr-cookiebar[data-layout="flow"] { position: static; z-index: auto; border-top-width: 0; border-bottom: 3px solid var(--bs-primary, #0057ad); box-shadow: none; padding-bottom: var(--gdpr-pad-y); }
     .gdpr-cookiebar__inner { position: relative; max-width: 72rem; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; padding-right: 2rem; }
     .gdpr-cookiebar__text { flex: 1 1 24rem; min-width: 0; }
     .gdpr-cookiebar__title { margin: 0 0 .25rem; font-weight: 700; }
@@ -57,7 +61,7 @@
     .gdpr-cookiedialog { width: min(40rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); padding: 1.5rem; border: 0; border-radius: .5rem; background: #fff; box-shadow: 0 8px 32px rgba(0, 0, 0, .35); }
     .gdpr-cookiedialog::backdrop { background: rgba(0, 0, 0, .55); }
     .gdpr-cookiedialog h2 { margin: 0 2rem .75rem 0; font-size: 1.5rem; }
-    .gdpr-cookiedialog fieldset { margin: 1rem 0 0; padding: 0 0 1rem; border: 0; border-bottom: 1px solid #d9d9d9; }
+    .gdpr-cookiedialog .gdpr-cookie-category { margin: 1rem 0 0; padding: 0 0 1rem; border: 0; border-bottom: 1px solid #d9d9d9; }
     .gdpr-cookiedialog label { display: flex; align-items: center; gap: .75rem; font-weight: 700; cursor: pointer; }
     /* Casella disegnata qui: il CSS del tema azzera `appearance` e il bordo, e una casella nativa risulterebbe invisibile. */
     .gdpr-cookiedialog input.gdpr-check.gdpr-check { appearance: none; -webkit-appearance: none; box-sizing: border-box; flex: none; width: 1.5rem; height: 1.5rem; margin: 0; padding: 0; border: 2px solid #1a1a1a; border-radius: .25rem; background: #fff center / 80% no-repeat; cursor: pointer; }
@@ -65,7 +69,7 @@
     .gdpr-cookiedialog input.gdpr-check.gdpr-check:disabled { cursor: not-allowed; opacity: .55; }
     .gdpr-cookiedialog input.gdpr-check.gdpr-check:focus-visible { outline: 3px solid #1a1a1a; outline-offset: 2px; }
     .gdpr-cookiedialog h2:focus { outline: none; }
-    .gdpr-cookiedialog fieldset p { margin: .35rem 0 0 2.25rem; }
+    .gdpr-cookiedialog .gdpr-cookie-category p { margin: .35rem 0 0 2.25rem; }
     .gdpr-cookiedialog .gdpr-cookiedialog__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
     @media (max-width: 575.98px) {
         .gdpr-cookiebar { --gdpr-pad-y: .5rem; --gdpr-pad-x: .75rem; }
@@ -120,15 +124,16 @@
     <button type="button" class="gdpr-close" data-cookie-action="close" aria-label="{{ $t('settings_close') }}"><span aria-hidden="true">&times;</span></button>
     <h2 id="gdpr-cookie-dialog-title" tabindex="-1">{{ $t('settings_title') }}</h2>
     <p>{{ $t('settings_text') }} <a href="{{ $policyUrl }}">{{ $t('settings_policy_link') }}</a></p>
-    <fieldset>
+    {{-- div e non fieldset: ogni categoria e una sola casella con la sua etichetta, un fieldset senza legend viola WCAG H71 (pa11y 2026-12-25). --}}
+    <div class="gdpr-cookie-category">
         <label for="gdpr-cookie-necessary"><input type="checkbox" class="gdpr-check" id="gdpr-cookie-necessary" checked disabled aria-describedby="gdpr-cookie-necessary-d"> {{ $t('setting_essential') }}</label>
         <p id="gdpr-cookie-necessary-d">{{ $t('setting_essential_text') }}</p>
-    </fieldset>
+    </div>
     @foreach ($categories as $category)
-        <fieldset>
+        <div class="gdpr-cookie-category">
             <label for="gdpr-cookie-{{ $category['id'] }}"><input type="checkbox" class="gdpr-check" id="gdpr-cookie-{{ $category['id'] }}" data-cookie-category="{{ $category['id'] }}" @disabled(! $inventory->has($category['case'])) aria-describedby="gdpr-cookie-{{ $category['id'] }}-d"> {{ $t($category['label']) }}</label>
             <p id="gdpr-cookie-{{ $category['id'] }}-d">{{ $inventory->has($category['case']) ? $t($category['text']) : $t('setting_unused') }}</p>
-        </fieldset>
+        </div>
     @endforeach
     <div class="gdpr-cookiedialog__actions">
         @if ($withConsent)
@@ -140,7 +145,7 @@
     </div>
 </dialog>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 (() => {
     const bar = document.querySelector('.gdpr-cookiebar');
     const dialog = document.getElementById('gdpr-cookie-dialog');
@@ -221,3 +226,5 @@
 })();
 </script>
 @endif
+{{-- Il layout attende questo segno prima di dipingere: cosi' lo script qui sopra sposta il banner senza salti (#1296). --}}
+<span id="cookie-banner-ready" hidden></span>

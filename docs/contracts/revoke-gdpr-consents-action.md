@@ -13,7 +13,7 @@ related:
 
 # RevokeGdprConsentsAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Consent/RevokeGdprConsentsAction.php` (GDPR art. 7 par. 3). Perché la revoca non cancella righe:
 [ADR prova del consenso](../adr/0002-consent-proof-is-append-only.md).
 

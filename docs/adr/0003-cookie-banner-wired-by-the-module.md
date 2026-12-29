@@ -5,7 +5,7 @@ status: accepted
 module: Gdpr
 tags: [adr, gdpr, cookie, banner, provider, middleware]
 created: 2026-11-24
-updated: 2026-11-26
+updated: 2026-12-24
 decision-makers: Gdpr module owner
 related:
   - ../stories/0018-dcp-445-guardia-del-cablaggio-del-banner-cookie.story.md
@@ -41,7 +41,9 @@ In `app/Providers/GdprServiceProvider.php::boot()`:
   registra il suo namespace dopo il provider e altrimenti vincerebbe;
 - `View::prependNamespace('cookie-consent', resources/views/cookie-consent)`: la vista del modulo prevale (DCP-153);
 - `InjectCookieBanner` sempre aggiunto al gruppo `web`, sul kernel HTTP (il kernel risincronizza i gruppi sul router);
-- il middleware (`app/Http/Middleware/InjectCookieBanner.php`) valuta `GdprData::make()->cookie_banner_on` **a ogni richiesta**.
+- il middleware (`app/Http/Middleware/InjectCookieBanner.php`) valuta `GdprData::make()->cookie_banner_on` **a ogni richiesta**;
+- un layout puo' riservare il posto con `<!-- cookie-banner -->` prima dei suoi script; senza segnaposto il banner va prima di
+  `</body>`. Serve perche' con `livewire.min.js` in mezzo il primo disegno partiva senza banner e poi la pagina scendeva (CLS 0,19).
 
 ## Alternative scartate
 

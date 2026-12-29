@@ -13,6 +13,7 @@ use Modules\Activity\Models\Activity;
 use Modules\Gdpr\Actions\Consent\RevokeGdprConsentsAction;
 use Modules\Gdpr\Models\Consent;
 use Modules\Gdpr\Models\Treatment;
+use Modules\User\Actions\Auth\ConfirmCurrentPasswordAction;
 use Modules\User\Actions\Auth\RevokeUserAccessAction;
 use Modules\User\Models\BaseUser;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
@@ -55,6 +56,13 @@ class DeleteAccountAction
             'confirm' => ['required', 'in:cancella'],
         ]);
         $reason = (string) ($validated['reason'] ?? '');
+
+        // Come dal profilo: da una sessione lasciata aperta non si chiude l'account di un altro (#1310).
+        app(ConfirmCurrentPasswordAction::class)->execute(
+            $user,
+            $request->string('current_password', '', true)->toString(),
+            'current_password',
+        );
 
         $this->execute($user, $reason);
 

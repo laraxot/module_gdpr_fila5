@@ -24,7 +24,7 @@ return [
     'settings_title' => 'Impostazioni cookie',
     'settings_text' => 'Il nostro sito web memorizza quattro tipi di cookie. In qualsiasi momento puoi scegliere quali cookie accettare e quali rifiutare. Puoi leggere di più su cosa sono i cookie e quali tipi di cookie memorizziamo nella nostra <a href=":policyUrl" target="_blank" class="underline hover:no-underline">Cookie Policy</a>.',
     'label' => 'Texts',
-    'plural_label' => 'Texts (Plurale)',
+    'plural_label' => 'Texts',
     'navigation' => [
         'name' => 'Texts',
         'plural' => 'Texts',
@@ -44,13 +44,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -58,13 +58,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Texts',
+            'label' => 'Crea texts',
         ],
         'edit' => [
-            'label' => 'Modifica Texts',
+            'label' => 'Modifica texts',
         ],
         'delete' => [
-            'label' => 'Elimina Texts',
+            'label' => 'Elimina texts',
         ],
     ],
 ];

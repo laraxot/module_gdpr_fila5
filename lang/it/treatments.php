@@ -36,7 +36,7 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'create' => [
             'label' => 'create',
@@ -45,10 +45,25 @@ return [
             'label' => 'layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun trattamento',
+        'empty_description' => 'Non ci sono trattamenti da mostrare: crea il primo trattamento o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'active' => [
+            'label' => 'Attivo',
+        ],
+        'required' => [
+            'label' => 'Obbligatorio',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-shield-check',
     ],
 ];

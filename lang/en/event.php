@@ -10,7 +10,7 @@ return [
             'name' => 'GDPR',
             'description' => 'Privacy events register',
         ],
-        'label' => 'Privacy Events',
+        'label' => 'Privacy events',
         'sort' => '27',
         'icon' => 'gdpr-event',
     ],

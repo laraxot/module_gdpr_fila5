@@ -13,7 +13,7 @@ related:
 
 # SaveGdprConsentsAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/SaveGdprConsentsAction.php`. Perché le righe non si sovrascrivono mai:
 [ADR prova del consenso](../adr/0002-consent-proof-is-append-only.md).
 

@@ -48,6 +48,15 @@ declare(strict_types=1);
                         <x-input-error :messages="$errors->get('confirm')" class="mt-2" />
                     </div>
 
+                    <div>
+                        <label for="current_password" class="block text-sm font-medium text-gray-700 dark:text-gray-300">
+                            {{ __('gdpr::account.delete.current_password.label') }}
+                        </label>
+                        <input id="current_password" name="current_password" type="password" required autocomplete="current-password"
+                               class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm" />
+                        <x-input-error :messages="$errors->get('current_password')" class="mt-2" />
+                    </div>
+
                     <div class="flex items-center justify-between">
                         <a href="{{ url()->previous() }}" class="text-sm font-medium text-blue-600 hover:text-blue-500">
                             {{ __('gdpr::account.delete.cancel.label') }}

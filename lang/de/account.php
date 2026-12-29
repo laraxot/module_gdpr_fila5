@@ -36,6 +36,9 @@ return [
         'confirm_word' => [
             'label' => 'loeschen',
         ],
+        'current_password' => [
+            'label' => 'Aktuelles Passwort',
+        ],
         'cancel' => [
             'label' => 'Abbrechen',
         ],
